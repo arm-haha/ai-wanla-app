@@ -1,0 +1,2718 @@
+{
+ "examples": [
+  {
+   "def": "User",
+   "note": "Fai",
+   "value": {
+    "id": "u01",
+    "name_th": "ฝ้าย",
+    "name_en": "Fai",
+    "age": 27,
+    "city_th": "เชียงใหม่"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Chan",
+   "value": {
+    "id": "u02",
+    "name_th": "ลุงชาญ",
+    "name_en": "Chan",
+    "age": 58,
+    "city_th": "ลำปาง"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Pim",
+   "value": {
+    "id": "u03",
+    "name_th": "น้องพิม",
+    "name_en": "Pim",
+    "age": 12,
+    "city_th": "ภูเก็ต"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "food",
+   "value": {
+    "key": "food",
+    "name_th": "อาหาร",
+    "name_en": "Food",
+    "emoji": "🍜"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "cafe",
+   "value": {
+    "key": "cafe",
+    "name_th": "คาเฟ่",
+    "name_en": "Cafés",
+    "emoji": "☕"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "travel",
+   "value": {
+    "key": "travel",
+    "name_th": "เที่ยว",
+    "name_en": "Travel",
+    "emoji": "🧳"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "pet",
+   "value": {
+    "key": "pet",
+    "name_th": "หมาแมว",
+    "name_en": "Pets",
+    "emoji": "🐶"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "friends",
+   "value": {
+    "key": "friends",
+    "name_th": "เพื่อน",
+    "name_en": "Friends",
+    "emoji": "🫶"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "family",
+   "value": {
+    "key": "family",
+    "name_th": "ครอบครัว",
+    "name_en": "Family",
+    "emoji": "🏡"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "selfie",
+   "value": {
+    "key": "selfie",
+    "name_th": "เซลฟี่",
+    "name_en": "Selfies",
+    "emoji": "🤳"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "nature",
+   "value": {
+    "key": "nature",
+    "name_th": "ธรรมชาติ",
+    "name_en": "Nature",
+    "emoji": "🌿"
+   }
+  },
+  {
+   "def": "Category",
+   "note": "sport",
+   "value": {
+    "key": "sport",
+    "name_th": "ออกกำลังกาย",
+    "name_en": "Fitness",
+    "emoji": "🏃"
+   }
+  },
+  {
+   "def": "AiPhotoTag",
+   "note": "khao soi",
+   "value": {
+    "category": "food",
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "smile": 0.0,
+    "sharp": 0.91,
+    "exposure": 0.6,
+    "kid_present": false,
+    "confidence": 0.93
+   }
+  },
+  {
+   "def": "AiPhotoTag",
+   "note": "group",
+   "value": {
+    "category": "friends",
+    "sensitive": null,
+    "faces": 4,
+    "others_faces": 3,
+    "smile": 0.88,
+    "sharp": 0.8,
+    "exposure": 0.5,
+    "kid_present": false,
+    "confidence": 0.9
+   }
+  },
+  {
+   "def": "AiPhotoTag",
+   "note": "slip",
+   "value": {
+    "category": "nature",
+    "sensitive": "slip",
+    "faces": 0,
+    "others_faces": 0,
+    "smile": 0.0,
+    "sharp": 0.95,
+    "exposure": 0.5,
+    "kid_present": false,
+    "confidence": 0.97
+   }
+  },
+  {
+   "def": "AiPhotoTag",
+   "note": "kid",
+   "value": {
+    "category": "family",
+    "sensitive": null,
+    "faces": 3,
+    "others_faces": 2,
+    "smile": 0.7,
+    "sharp": 0.6,
+    "exposure": 0.45,
+    "kid_present": true,
+    "confidence": 0.84
+   }
+  },
+  {
+   "def": "AiPhotoTag",
+   "note": "blurry cat",
+   "value": {
+    "category": "pet",
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "smile": 0.0,
+    "sharp": 0.28,
+    "exposure": 0.3,
+    "kid_present": false,
+    "confidence": 0.7
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p000",
+   "value": {
+    "id": "p000",
+    "taken": "2026-10-12T00:53:44",
+    "kind": "video",
+    "category": "food",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 1.0,
+    "exposure": 0.21,
+    "smile": 0.0,
+    "size_mb": 387.8,
+    "hash": "h000"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p001",
+   "value": {
+    "id": "p001",
+    "taken": "2026-08-21T11:55:34",
+    "kind": "video",
+    "category": "friends",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.93,
+    "exposure": 0.7,
+    "smile": 0.0,
+    "size_mb": 174.6,
+    "hash": "h001"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p014",
+   "value": {
+    "id": "p014",
+    "taken": "2026-05-02T00:32:32",
+    "kind": "photo",
+    "category": "travel",
+    "province_th": null,
+    "gps": false,
+    "sensitive": null,
+    "faces": 2,
+    "others_faces": 1,
+    "sharp": 0.87,
+    "exposure": 0.31,
+    "smile": 0.74,
+    "size_mb": 4.2,
+    "hash": "h014"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p000b1",
+   "value": {
+    "id": "p000b1",
+    "taken": "2026-10-12T00:53:46",
+    "kind": "photo",
+    "category": "food",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.95,
+    "exposure": 0.21,
+    "smile": 0.0,
+    "size_mb": 3.2,
+    "hash": "h000"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "s00",
+   "value": {
+    "id": "s00",
+    "taken": "2026-01-01T10:00:00",
+    "kind": "screenshot",
+    "category": "nature",
+    "province_th": null,
+    "gps": false,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.9,
+    "exposure": 0.5,
+    "smile": 0.0,
+    "size_mb": 0.8,
+    "hash": "sh00"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "x00",
+   "value": {
+    "id": "x00",
+    "taken": "2026-01-15T12:00:00",
+    "kind": "screenshot",
+    "category": "nature",
+    "province_th": null,
+    "gps": false,
+    "sensitive": "slip",
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.95,
+    "exposure": 0.5,
+    "smile": 0.0,
+    "size_mb": 1.0,
+    "hash": "xh00"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "x06",
+   "value": {
+    "id": "x06",
+    "taken": "2026-07-15T12:00:00",
+    "kind": "photo",
+    "category": "nature",
+    "province_th": null,
+    "gps": false,
+    "sensitive": "id_card",
+    "faces": 1,
+    "others_faces": 0,
+    "sharp": 0.95,
+    "exposure": 0.5,
+    "smile": 0.0,
+    "size_mb": 1.0,
+    "hash": "xh06"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "o00",
+   "value": {
+    "id": "o00",
+    "taken": "2025-12-22T18:00:00",
+    "kind": "photo",
+    "category": "food",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.8,
+    "exposure": 0.55,
+    "smile": 0.0,
+    "size_mb": 3.0,
+    "hash": "oh00"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p000",
+   "value": {
+    "id": "p000",
+    "taken": "2026-10-12T00:53:44",
+    "kind": "video",
+    "category": "food",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 1.0,
+    "exposure": 0.21,
+    "smile": 0.0,
+    "size_mb": 387.8,
+    "hash": "h000"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "p001",
+   "value": {
+    "id": "p001",
+    "taken": "2026-08-21T11:55:34",
+    "kind": "video",
+    "category": "friends",
+    "province_th": "เชียงใหม่",
+    "gps": true,
+    "sensitive": null,
+    "faces": 0,
+    "others_faces": 0,
+    "sharp": 0.93,
+    "exposure": 0.7,
+    "smile": 0.0,
+    "size_mb": 174.6,
+    "hash": "h001"
+   }
+  },
+  {
+   "def": "LibraryScan",
+   "note": "fixture",
+   "value": {
+    "year": 2026,
+    "be_year": 2569,
+    "total": 516,
+    "kept": 456,
+    "excluded": {
+     "other_year": 8,
+     "sensitive": 12,
+     "screenshot": 40
+    },
+    "flag": "sensitive_excluded"
+   }
+  },
+  {
+   "def": "LibraryScan",
+   "note": "2025 view",
+   "value": {
+    "year": 2025,
+    "be_year": 2568,
+    "total": 516,
+    "kept": 8,
+    "excluded": {
+     "other_year": 508,
+     "sensitive": 0,
+     "screenshot": 0
+    },
+    "flag": null
+   }
+  },
+  {
+   "def": "YearStats",
+   "note": "fixture 2569",
+   "value": {
+    "year": 2026,
+    "be_year": 2569,
+    "photos": 427,
+    "videos": 29,
+    "total": 456,
+    "per_month": [
+     39,
+     29,
+     23,
+     63,
+     34,
+     36,
+     30,
+     30,
+     32,
+     49,
+     37,
+     54
+    ],
+    "busiest_month": 4,
+    "quietest_month": 3,
+    "days_with_photos": 235,
+    "top_day": "2026-11-23",
+    "top_day_count": 8,
+    "longest_streak": 18,
+    "streak_start": "2026-04-11",
+    "categories": [
+     {
+      "key": "food",
+      "name_th": "อาหาร",
+      "count": 157,
+      "share": 0.344
+     },
+     {
+      "key": "travel",
+      "name_th": "เที่ยว",
+      "count": 66,
+      "share": 0.145
+     },
+     {
+      "key": "cafe",
+      "name_th": "คาเฟ่",
+      "count": 51,
+      "share": 0.112
+     },
+     {
+      "key": "friends",
+      "name_th": "เพื่อน",
+      "count": 40,
+      "share": 0.088
+     },
+     {
+      "key": "pet",
+      "name_th": "หมาแมว",
+      "count": 38,
+      "share": 0.083
+     },
+     {
+      "key": "nature",
+      "name_th": "ธรรมชาติ",
+      "count": 37,
+      "share": 0.081
+     },
+     {
+      "key": "family",
+      "name_th": "ครอบครัว",
+      "count": 30,
+      "share": 0.066
+     },
+     {
+      "key": "selfie",
+      "name_th": "เซลฟี่",
+      "count": 20,
+      "share": 0.044
+     },
+     {
+      "key": "sport",
+      "name_th": "ออกกำลังกาย",
+      "count": 17,
+      "share": 0.037
+     }
+    ],
+    "provinces": 5,
+    "top_provinces": [
+     "เชียงใหม่",
+     "กรุงเทพฯ",
+     "ลำปาง",
+     "น่าน",
+     "ภูเก็ต"
+    ],
+    "night_share": 0.226,
+    "weekend_share": 0.294,
+    "excluded": {
+     "other_year": 8,
+     "sensitive": 12,
+     "screenshot": 40
+    },
+    "enough": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "YearStats",
+   "note": "prev 2568",
+   "value": {
+    "year": 2025,
+    "be_year": 2568,
+    "photos": 320,
+    "videos": 16,
+    "total": 336,
+    "per_month": [
+     16,
+     16,
+     18,
+     32,
+     27,
+     30,
+     30,
+     39,
+     19,
+     43,
+     25,
+     41
+    ],
+    "busiest_month": 10,
+    "quietest_month": 1,
+    "days_with_photos": 189,
+    "top_day": "2025-08-16",
+    "top_day_count": 8,
+    "longest_streak": 12,
+    "streak_start": "2025-12-11",
+    "categories": [
+     {
+      "key": "food",
+      "name_th": "อาหาร",
+      "count": 103,
+      "share": 0.307
+     },
+     {
+      "key": "cafe",
+      "name_th": "คาเฟ่",
+      "count": 53,
+      "share": 0.158
+     },
+     {
+      "key": "travel",
+      "name_th": "เที่ยว",
+      "count": 41,
+      "share": 0.122
+     },
+     {
+      "key": "pet",
+      "name_th": "หมาแมว",
+      "count": 39,
+      "share": 0.116
+     },
+     {
+      "key": "friends",
+      "name_th": "เพื่อน",
+      "count": 33,
+      "share": 0.098
+     },
+     {
+      "key": "family",
+      "name_th": "ครอบครัว",
+      "count": 22,
+      "share": 0.065
+     },
+     {
+      "key": "nature",
+      "name_th": "ธรรมชาติ",
+      "count": 19,
+      "share": 0.057
+     },
+     {
+      "key": "selfie",
+      "name_th": "เซลฟี่",
+      "count": 18,
+      "share": 0.054
+     },
+     {
+      "key": "sport",
+      "name_th": "ออกกำลังกาย",
+      "count": 8,
+      "share": 0.024
+     }
+    ],
+    "provinces": 5,
+    "top_provinces": [
+     "เชียงใหม่",
+     "กรุงเทพฯ",
+     "น่าน",
+     "ลำปาง",
+     "ภูเก็ต"
+    ],
+    "night_share": 0.238,
+    "weekend_share": 0.298,
+    "excluded": {
+     "other_year": 0,
+     "sensitive": 12,
+     "screenshot": 40
+    },
+    "enough": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "YearStats",
+   "note": "tiny library",
+   "value": {
+    "year": 2026,
+    "be_year": 2569,
+    "photos": 4,
+    "videos": 4,
+    "total": 8,
+    "per_month": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     0,
+     1
+    ],
+    "busiest_month": 8,
+    "quietest_month": 2,
+    "days_with_photos": 8,
+    "top_day": "2026-01-20",
+    "top_day_count": 1,
+    "longest_streak": 1,
+    "streak_start": "2026-01-20",
+    "categories": [
+     {
+      "key": "food",
+      "name_th": "อาหาร",
+      "count": 3,
+      "share": 0.375
+     },
+     {
+      "key": "pet",
+      "name_th": "หมาแมว",
+      "count": 2,
+      "share": 0.25
+     },
+     {
+      "key": "friends",
+      "name_th": "เพื่อน",
+      "count": 1,
+      "share": 0.125
+     },
+     {
+      "key": "nature",
+      "name_th": "ธรรมชาติ",
+      "count": 1,
+      "share": 0.125
+     },
+     {
+      "key": "sport",
+      "name_th": "ออกกำลังกาย",
+      "count": 1,
+      "share": 0.125
+     }
+    ],
+    "provinces": 1,
+    "top_provinces": [
+     "เชียงใหม่"
+    ],
+    "night_share": 0.125,
+    "weekend_share": 0.125,
+    "excluded": {
+     "other_year": 0,
+     "sensitive": 0,
+     "screenshot": 0
+    },
+    "enough": false,
+    "flag": "no_photos"
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "foodie",
+   "value": {
+    "key": "food",
+    "title_th": "สายกินตัวจริง",
+    "title_en": "The Foodie",
+    "emoji": "🍜",
+    "reason_th": "34% ของรูปปีนี้คืออาหาร",
+    "runner_up": "travel"
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "prev",
+   "value": {
+    "key": "food",
+    "title_th": "สายกินตัวจริง",
+    "title_en": "The Foodie",
+    "emoji": "🍜",
+    "reason_th": "31% ของรูปปีนี้คืออาหาร",
+    "runner_up": "cafe"
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "empty",
+   "value": {
+    "key": null,
+    "title_th": "ปีแห่งการเริ่มต้น",
+    "title_en": "The Fresh Start",
+    "emoji": "✨",
+    "reason_th": "ยังมีรูปไม่มาก ปีหน้าเก็บโมเมนต์เพิ่มกัน",
+    "runner_up": null
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "if food → pet",
+   "value": {
+    "key": "pet",
+    "title_th": "ทาสหมาแมวขั้นสุด",
+    "title_en": "The Pet Parent",
+    "emoji": "🐶",
+    "reason_th": "43% ของรูปปีนี้คือหมาแมว",
+    "runner_up": "travel"
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "if food → travel",
+   "value": {
+    "key": "travel",
+    "title_th": "นักเดินทางสายลุย",
+    "title_en": "The Explorer",
+    "emoji": "🧳",
+    "reason_th": "49% ของรูปปีนี้คือเที่ยว",
+    "runner_up": "cafe"
+   }
+  },
+  {
+   "def": "Persona",
+   "note": "if food → cafe",
+   "value": {
+    "key": "cafe",
+    "title_th": "สายคาเฟ่ฮอปปิ้ง",
+    "title_en": "The Café Hopper",
+    "emoji": "☕",
+    "reason_th": "46% ของรูปปีนี้คือคาเฟ่",
+    "runner_up": "travel"
+   }
+  },
+  {
+   "def": "TopMoments",
+   "note": "fixture",
+   "value": {
+    "year": 2026,
+    "picks": [
+     {
+      "month": 1,
+      "month_th": "ม.ค.",
+      "photo_id": "p183",
+      "score": 0.666,
+      "category": "selfie",
+      "date": "2026-01-06",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 2,
+      "month_th": "ก.พ.",
+      "photo_id": "p286",
+      "score": 0.8977,
+      "category": "travel",
+      "date": "2026-02-10",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 3,
+      "month_th": "มี.ค.",
+      "photo_id": "p016",
+      "score": 0.6705,
+      "category": "travel",
+      "date": "2026-03-24",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 4,
+      "month_th": "เม.ย.",
+      "photo_id": "p069",
+      "score": 0.8225,
+      "category": "family",
+      "date": "2026-04-25",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 5,
+      "month_th": "พ.ค.",
+      "photo_id": "p014",
+      "score": 0.7522,
+      "category": "travel",
+      "date": "2026-05-02",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 6,
+      "month_th": "มิ.ย.",
+      "photo_id": "p211",
+      "score": 0.8394,
+      "category": "travel",
+      "date": "2026-06-10",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 7,
+      "month_th": "ก.ค.",
+      "photo_id": "p029",
+      "score": 0.7816,
+      "category": "travel",
+      "date": "2026-07-25",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 8,
+      "month_th": "ส.ค.",
+      "photo_id": "p182",
+      "score": 0.6576,
+      "category": "travel",
+      "date": "2026-08-10",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 9,
+      "month_th": "ก.ย.",
+      "photo_id": "p329",
+      "score": 0.8268,
+      "category": "travel",
+      "date": "2026-09-04",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 10,
+      "month_th": "ต.ค.",
+      "photo_id": "p402",
+      "score": 0.733,
+      "category": "travel",
+      "date": "2026-10-11",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 11,
+      "month_th": "พ.ย.",
+      "photo_id": "p130",
+      "score": 0.6251,
+      "category": "food",
+      "date": "2026-11-19",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 12,
+      "month_th": "ธ.ค.",
+      "photo_id": "p258",
+      "score": 0.6048,
+      "category": "travel",
+      "date": "2026-12-01",
+      "faces_to_blur": 2,
+      "empty": false
+     }
+    ],
+    "filled": 12,
+    "empty_months": []
+   }
+  },
+  {
+   "def": "TopMoments",
+   "note": "no March photos",
+   "value": {
+    "year": 2026,
+    "picks": [
+     {
+      "month": 1,
+      "month_th": "ม.ค.",
+      "photo_id": "p183",
+      "score": 0.666,
+      "category": "selfie",
+      "date": "2026-01-06",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 2,
+      "month_th": "ก.พ.",
+      "photo_id": "p286",
+      "score": 0.8977,
+      "category": "travel",
+      "date": "2026-02-10",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 3,
+      "month_th": "มี.ค.",
+      "photo_id": null,
+      "score": 0.0,
+      "category": null,
+      "date": null,
+      "faces_to_blur": 0,
+      "empty": true
+     },
+     {
+      "month": 4,
+      "month_th": "เม.ย.",
+      "photo_id": "p069",
+      "score": 0.8225,
+      "category": "family",
+      "date": "2026-04-25",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 5,
+      "month_th": "พ.ค.",
+      "photo_id": "p014",
+      "score": 0.7522,
+      "category": "travel",
+      "date": "2026-05-02",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 6,
+      "month_th": "มิ.ย.",
+      "photo_id": "p211",
+      "score": 0.8394,
+      "category": "travel",
+      "date": "2026-06-10",
+      "faces_to_blur": 1,
+      "empty": false
+     },
+     {
+      "month": 7,
+      "month_th": "ก.ค.",
+      "photo_id": "p029",
+      "score": 0.7816,
+      "category": "travel",
+      "date": "2026-07-25",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 8,
+      "month_th": "ส.ค.",
+      "photo_id": "p182",
+      "score": 0.6576,
+      "category": "travel",
+      "date": "2026-08-10",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 9,
+      "month_th": "ก.ย.",
+      "photo_id": "p329",
+      "score": 0.8268,
+      "category": "travel",
+      "date": "2026-09-04",
+      "faces_to_blur": 4,
+      "empty": false
+     },
+     {
+      "month": 10,
+      "month_th": "ต.ค.",
+      "photo_id": "p402",
+      "score": 0.733,
+      "category": "travel",
+      "date": "2026-10-11",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 11,
+      "month_th": "พ.ย.",
+      "photo_id": "p130",
+      "score": 0.6251,
+      "category": "food",
+      "date": "2026-11-19",
+      "faces_to_blur": 0,
+      "empty": false
+     },
+     {
+      "month": 12,
+      "month_th": "ธ.ค.",
+      "photo_id": "p258",
+      "score": 0.6048,
+      "category": "travel",
+      "date": "2026-12-01",
+      "faces_to_blur": 2,
+      "empty": false
+     }
+    ],
+    "filled": 11,
+    "empty_months": [
+     3
+    ]
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ม.ค.",
+   "value": {
+    "month": 1,
+    "month_th": "ม.ค.",
+    "photo_id": "p183",
+    "score": 0.666,
+    "category": "selfie",
+    "date": "2026-01-06",
+    "faces_to_blur": 0,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ก.พ.",
+   "value": {
+    "month": 2,
+    "month_th": "ก.พ.",
+    "photo_id": "p286",
+    "score": 0.8977,
+    "category": "travel",
+    "date": "2026-02-10",
+    "faces_to_blur": 4,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "มี.ค.",
+   "value": {
+    "month": 3,
+    "month_th": "มี.ค.",
+    "photo_id": "p016",
+    "score": 0.6705,
+    "category": "travel",
+    "date": "2026-03-24",
+    "faces_to_blur": 0,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "เม.ย.",
+   "value": {
+    "month": 4,
+    "month_th": "เม.ย.",
+    "photo_id": "p069",
+    "score": 0.8225,
+    "category": "family",
+    "date": "2026-04-25",
+    "faces_to_blur": 1,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "พ.ค.",
+   "value": {
+    "month": 5,
+    "month_th": "พ.ค.",
+    "photo_id": "p014",
+    "score": 0.7522,
+    "category": "travel",
+    "date": "2026-05-02",
+    "faces_to_blur": 1,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "มิ.ย.",
+   "value": {
+    "month": 6,
+    "month_th": "มิ.ย.",
+    "photo_id": "p211",
+    "score": 0.8394,
+    "category": "travel",
+    "date": "2026-06-10",
+    "faces_to_blur": 1,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ก.ค.",
+   "value": {
+    "month": 7,
+    "month_th": "ก.ค.",
+    "photo_id": "p029",
+    "score": 0.7816,
+    "category": "travel",
+    "date": "2026-07-25",
+    "faces_to_blur": 4,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ส.ค.",
+   "value": {
+    "month": 8,
+    "month_th": "ส.ค.",
+    "photo_id": "p182",
+    "score": 0.6576,
+    "category": "travel",
+    "date": "2026-08-10",
+    "faces_to_blur": 0,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ก.ย.",
+   "value": {
+    "month": 9,
+    "month_th": "ก.ย.",
+    "photo_id": "p329",
+    "score": 0.8268,
+    "category": "travel",
+    "date": "2026-09-04",
+    "faces_to_blur": 4,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ต.ค.",
+   "value": {
+    "month": 10,
+    "month_th": "ต.ค.",
+    "photo_id": "p402",
+    "score": 0.733,
+    "category": "travel",
+    "date": "2026-10-11",
+    "faces_to_blur": 0,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "พ.ย.",
+   "value": {
+    "month": 11,
+    "month_th": "พ.ย.",
+    "photo_id": "p130",
+    "score": 0.6251,
+    "category": "food",
+    "date": "2026-11-19",
+    "faces_to_blur": 0,
+    "empty": false
+   }
+  },
+  {
+   "def": "MomentPick",
+   "note": "ธ.ค.",
+   "value": {
+    "month": 12,
+    "month_th": "ธ.ค.",
+    "photo_id": "p258",
+    "score": 0.6048,
+    "category": "travel",
+    "date": "2026-12-01",
+    "faces_to_blur": 2,
+    "empty": false
+   }
+  },
+  {
+   "def": "Collage",
+   "note": "3x4",
+   "value": {
+    "layout": "3x4",
+    "size": "1080x1350",
+    "slots": [
+     {
+      "month": 1,
+      "photo_id": "p183",
+      "x": 12,
+      "y": 162,
+      "w": 344,
+      "h": 285,
+      "label_th": "ม.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 2,
+      "photo_id": "p286",
+      "x": 368,
+      "y": 162,
+      "w": 344,
+      "h": 285,
+      "label_th": "ก.พ.",
+      "placeholder": false
+     },
+     {
+      "month": 3,
+      "photo_id": "p016",
+      "x": 724,
+      "y": 162,
+      "w": 344,
+      "h": 285,
+      "label_th": "มี.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 4,
+      "photo_id": "p069",
+      "x": 12,
+      "y": 459,
+      "w": 344,
+      "h": 285,
+      "label_th": "เม.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 5,
+      "photo_id": "p014",
+      "x": 368,
+      "y": 459,
+      "w": 344,
+      "h": 285,
+      "label_th": "พ.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 6,
+      "photo_id": "p211",
+      "x": 724,
+      "y": 459,
+      "w": 344,
+      "h": 285,
+      "label_th": "มิ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 7,
+      "photo_id": "p029",
+      "x": 12,
+      "y": 756,
+      "w": 344,
+      "h": 285,
+      "label_th": "ก.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 8,
+      "photo_id": "p182",
+      "x": 368,
+      "y": 756,
+      "w": 344,
+      "h": 285,
+      "label_th": "ส.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 9,
+      "photo_id": "p329",
+      "x": 724,
+      "y": 756,
+      "w": 344,
+      "h": 285,
+      "label_th": "ก.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 10,
+      "photo_id": "p402",
+      "x": 12,
+      "y": 1053,
+      "w": 344,
+      "h": 285,
+      "label_th": "ต.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 11,
+      "photo_id": "p130",
+      "x": 368,
+      "y": 1053,
+      "w": 344,
+      "h": 285,
+      "label_th": "พ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 12,
+      "photo_id": "p258",
+      "x": 724,
+      "y": 1053,
+      "w": 344,
+      "h": 285,
+      "label_th": "ธ.ค.",
+      "placeholder": false
+     }
+    ],
+    "title_th": "12 โมเมนต์ปี 2569",
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Collage",
+   "note": "4x3",
+   "value": {
+    "layout": "4x3",
+    "size": "1350x1080",
+    "slots": [
+     {
+      "month": 1,
+      "photo_id": "p183",
+      "x": 12,
+      "y": 162,
+      "w": 322,
+      "h": 294,
+      "label_th": "ม.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 2,
+      "photo_id": "p286",
+      "x": 346,
+      "y": 162,
+      "w": 322,
+      "h": 294,
+      "label_th": "ก.พ.",
+      "placeholder": false
+     },
+     {
+      "month": 3,
+      "photo_id": "p016",
+      "x": 680,
+      "y": 162,
+      "w": 322,
+      "h": 294,
+      "label_th": "มี.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 4,
+      "photo_id": "p069",
+      "x": 1014,
+      "y": 162,
+      "w": 322,
+      "h": 294,
+      "label_th": "เม.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 5,
+      "photo_id": "p014",
+      "x": 12,
+      "y": 468,
+      "w": 322,
+      "h": 294,
+      "label_th": "พ.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 6,
+      "photo_id": "p211",
+      "x": 346,
+      "y": 468,
+      "w": 322,
+      "h": 294,
+      "label_th": "มิ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 7,
+      "photo_id": "p029",
+      "x": 680,
+      "y": 468,
+      "w": 322,
+      "h": 294,
+      "label_th": "ก.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 8,
+      "photo_id": "p182",
+      "x": 1014,
+      "y": 468,
+      "w": 322,
+      "h": 294,
+      "label_th": "ส.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 9,
+      "photo_id": "p329",
+      "x": 12,
+      "y": 774,
+      "w": 322,
+      "h": 294,
+      "label_th": "ก.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 10,
+      "photo_id": "p402",
+      "x": 346,
+      "y": 774,
+      "w": 322,
+      "h": 294,
+      "label_th": "ต.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 11,
+      "photo_id": "p130",
+      "x": 680,
+      "y": 774,
+      "w": 322,
+      "h": 294,
+      "label_th": "พ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 12,
+      "photo_id": "p258",
+      "x": 1014,
+      "y": 774,
+      "w": 322,
+      "h": 294,
+      "label_th": "ธ.ค.",
+      "placeholder": false
+     }
+    ],
+    "title_th": "12 โมเมนต์ปี 2569",
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Collage",
+   "note": "2x6",
+   "value": {
+    "layout": "2x6",
+    "size": "1080x1920",
+    "slots": [
+     {
+      "month": 1,
+      "photo_id": "p183",
+      "x": 12,
+      "y": 162,
+      "w": 522,
+      "h": 281,
+      "label_th": "ม.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 2,
+      "photo_id": "p286",
+      "x": 546,
+      "y": 162,
+      "w": 522,
+      "h": 281,
+      "label_th": "ก.พ.",
+      "placeholder": false
+     },
+     {
+      "month": 3,
+      "photo_id": "p016",
+      "x": 12,
+      "y": 455,
+      "w": 522,
+      "h": 281,
+      "label_th": "มี.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 4,
+      "photo_id": "p069",
+      "x": 546,
+      "y": 455,
+      "w": 522,
+      "h": 281,
+      "label_th": "เม.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 5,
+      "photo_id": "p014",
+      "x": 12,
+      "y": 748,
+      "w": 522,
+      "h": 281,
+      "label_th": "พ.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 6,
+      "photo_id": "p211",
+      "x": 546,
+      "y": 748,
+      "w": 522,
+      "h": 281,
+      "label_th": "มิ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 7,
+      "photo_id": "p029",
+      "x": 12,
+      "y": 1041,
+      "w": 522,
+      "h": 281,
+      "label_th": "ก.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 8,
+      "photo_id": "p182",
+      "x": 546,
+      "y": 1041,
+      "w": 522,
+      "h": 281,
+      "label_th": "ส.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 9,
+      "photo_id": "p329",
+      "x": 12,
+      "y": 1334,
+      "w": 522,
+      "h": 281,
+      "label_th": "ก.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 10,
+      "photo_id": "p402",
+      "x": 546,
+      "y": 1334,
+      "w": 522,
+      "h": 281,
+      "label_th": "ต.ค.",
+      "placeholder": false
+     },
+     {
+      "month": 11,
+      "photo_id": "p130",
+      "x": 12,
+      "y": 1627,
+      "w": 522,
+      "h": 281,
+      "label_th": "พ.ย.",
+      "placeholder": false
+     },
+     {
+      "month": 12,
+      "photo_id": "p258",
+      "x": 546,
+      "y": 1627,
+      "w": 522,
+      "h": 281,
+      "label_th": "ธ.ค.",
+      "placeholder": false
+     }
+    ],
+    "title_th": "12 โมเมนต์ปี 2569",
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "StorySlides",
+   "note": "fixture",
+   "value": {
+    "slides": [
+     {
+      "index": 1,
+      "kind": "intro",
+      "headline_th": "ปี 2569 ของฝ้าย",
+      "number": null,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 2,
+      "kind": "total",
+      "headline_th": "ปีนี้เก็บโมเมนต์ไว้ 456 รูป",
+      "number": 456,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 3,
+      "kind": "busiest",
+      "headline_th": "เดือนที่ถ่ายเยอะสุดคือ เมษายน (63 รูป)",
+      "number": 63,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 4,
+      "kind": "streak",
+      "headline_th": "ถ่ายรูปติดกัน 18 วันรวด",
+      "number": 18,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 5,
+      "kind": "top_category",
+      "headline_th": "🍜 อาหาร คือเรื่องที่ถ่ายบ่อยสุด (157 รูป)",
+      "number": 157,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 6,
+      "kind": "places",
+      "headline_th": "ไปมาแล้ว 5 จังหวัด",
+      "number": 5,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 7,
+      "kind": "persona",
+      "headline_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜",
+      "number": null,
+      "seconds": 3.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 8,
+      "kind": "top12",
+      "headline_th": "12 โมเมนต์ประจำปี",
+      "number": 12,
+      "seconds": 3.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 9,
+      "kind": "outro",
+      "headline_th": "ขอบคุณปี 2569 · สวัสดีปี 2570",
+      "number": null,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     }
+    ],
+    "count": 9,
+    "seconds": 24.5,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "StorySlides",
+   "note": "no places",
+   "value": {
+    "slides": [
+     {
+      "index": 1,
+      "kind": "intro",
+      "headline_th": "ปี 2569 ของฉัน",
+      "number": null,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 2,
+      "kind": "total",
+      "headline_th": "ปีนี้เก็บโมเมนต์ไว้ 456 รูป",
+      "number": 456,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 3,
+      "kind": "busiest",
+      "headline_th": "เดือนที่ถ่ายเยอะสุดคือ เมษายน (63 รูป)",
+      "number": 63,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 4,
+      "kind": "streak",
+      "headline_th": "ถ่ายรูปติดกัน 18 วันรวด",
+      "number": 18,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 5,
+      "kind": "top_category",
+      "headline_th": "🍜 อาหาร คือเรื่องที่ถ่ายบ่อยสุด (157 รูป)",
+      "number": 157,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 6,
+      "kind": "persona",
+      "headline_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜",
+      "number": null,
+      "seconds": 3.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 7,
+      "kind": "top12",
+      "headline_th": "12 โมเมนต์ประจำปี",
+      "number": 12,
+      "seconds": 3.5,
+      "size": "1080x1920"
+     },
+     {
+      "index": 8,
+      "kind": "outro",
+      "headline_th": "ขอบคุณปี 2569 · สวัสดีปี 2570",
+      "number": null,
+      "seconds": 2.5,
+      "size": "1080x1920"
+     }
+    ],
+    "count": 8,
+    "seconds": 22.0,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Cleanup",
+   "note": "fixture",
+   "value": {
+    "duplicate_groups": [
+     {
+      "keep": "p077",
+      "remove": [
+       "p077b1",
+       "p077b2"
+      ]
+     },
+     {
+      "keep": "p028",
+      "remove": [
+       "p028b1",
+       "p028b2"
+      ]
+     },
+     {
+      "keep": "p063",
+      "remove": [
+       "p063b1",
+       "p063b2"
+      ]
+     },
+     {
+      "keep": "p070",
+      "remove": [
+       "p070b1",
+       "p070b2"
+      ]
+     },
+     {
+      "keep": "p119",
+      "remove": [
+       "p119b1",
+       "p119b2"
+      ]
+     },
+     {
+      "keep": "p091",
+      "remove": [
+       "p091b1",
+       "p091b2"
+      ]
+     },
+     {
+      "keep": "p014",
+      "remove": [
+       "p014b1",
+       "p014b2"
+      ]
+     },
+     {
+      "keep": "p112",
+      "remove": [
+       "p112b1",
+       "p112b2"
+      ]
+     },
+     {
+      "keep": "p098",
+      "remove": [
+       "p098b1",
+       "p098b2"
+      ]
+     },
+     {
+      "keep": "p056",
+      "remove": [
+       "p056b1",
+       "p056b2"
+      ]
+     },
+     {
+      "keep": "p021",
+      "remove": [
+       "p021b1",
+       "p021b2"
+      ]
+     },
+     {
+      "keep": "p105",
+      "remove": [
+       "p105b1",
+       "p105b2"
+      ]
+     },
+     {
+      "keep": "p035",
+      "remove": [
+       "p035b1",
+       "p035b2"
+      ]
+     },
+     {
+      "keep": "p000",
+      "remove": [
+       "p000b1",
+       "p000b2"
+      ]
+     },
+     {
+      "keep": "p007",
+      "remove": [
+       "p007b1",
+       "p007b2"
+      ]
+     },
+     {
+      "keep": "p084",
+      "remove": [
+       "p084b1",
+       "p084b2"
+      ]
+     },
+     {
+      "keep": "p049",
+      "remove": [
+       "p049b1",
+       "p049b2"
+      ]
+     },
+     {
+      "keep": "p042",
+      "remove": [
+       "p042b1",
+       "p042b2"
+      ]
+     }
+    ],
+    "duplicates": 36,
+    "blurry": 77,
+    "old_screenshots": 37,
+    "big_videos": 16,
+    "free_mb": 433.1,
+    "free_gb": 0.42,
+    "big_video_mb": 5254.4,
+    "auto_delete": false,
+    "action": "review",
+    "flag": "delete_confirm"
+   }
+  },
+  {
+   "def": "Cleanup",
+   "note": "prev lib",
+   "value": {
+    "duplicate_groups": [
+     {
+      "keep": "p063",
+      "remove": [
+       "p063b1",
+       "p063b2"
+      ]
+     },
+     {
+      "keep": "p049",
+      "remove": [
+       "p049b1",
+       "p049b2"
+      ]
+     },
+     {
+      "keep": "p042",
+      "remove": [
+       "p042b1",
+       "p042b2"
+      ]
+     },
+     {
+      "keep": "p112",
+      "remove": [
+       "p112b1",
+       "p112b2"
+      ]
+     },
+     {
+      "keep": "p028",
+      "remove": [
+       "p028b1",
+       "p028b2"
+      ]
+     },
+     {
+      "keep": "p021",
+      "remove": [
+       "p021b1",
+       "p021b2"
+      ]
+     },
+     {
+      "keep": "p014",
+      "remove": [
+       "p014b1",
+       "p014b2"
+      ]
+     },
+     {
+      "keep": "p035",
+      "remove": [
+       "p035b1",
+       "p035b2"
+      ]
+     },
+     {
+      "keep": "p007",
+      "remove": [
+       "p007b1",
+       "p007b2"
+      ]
+     },
+     {
+      "keep": "p098",
+      "remove": [
+       "p098b1",
+       "p098b2"
+      ]
+     },
+     {
+      "keep": "p077",
+      "remove": [
+       "p077b1",
+       "p077b2"
+      ]
+     },
+     {
+      "keep": "p091",
+      "remove": [
+       "p091b1",
+       "p091b2"
+      ]
+     },
+     {
+      "keep": "p056",
+      "remove": [
+       "p056b1",
+       "p056b2"
+      ]
+     },
+     {
+      "keep": "p070",
+      "remove": [
+       "p070b1",
+       "p070b2"
+      ]
+     },
+     {
+      "keep": "p000",
+      "remove": [
+       "p000b1",
+       "p000b2"
+      ]
+     },
+     {
+      "keep": "p119",
+      "remove": [
+       "p119b1",
+       "p119b2"
+      ]
+     },
+     {
+      "keep": "p105",
+      "remove": [
+       "p105b1",
+       "p105b2"
+      ]
+     },
+     {
+      "keep": "p084",
+      "remove": [
+       "p084b1",
+       "p084b2"
+      ]
+     }
+    ],
+    "duplicates": 36,
+    "blurry": 48,
+    "old_screenshots": 40,
+    "big_videos": 9,
+    "free_mb": 334.7,
+    "free_gb": 0.33,
+    "big_video_mb": 2946.7,
+    "auto_delete": false,
+    "action": "review",
+    "flag": "delete_confirm"
+   }
+  },
+  {
+   "def": "PrivacyShield",
+   "note": "all",
+   "value": {
+    "items": 456,
+    "strip_gps": true,
+    "location_level": "province",
+    "faces_to_blur": 105,
+    "sensitive_shared": 0,
+    "flags": [
+     "location_precise",
+     "others_faces"
+    ],
+    "share_ready": true
+   }
+  },
+  {
+   "def": "PrivacyShield",
+   "note": "friends consented",
+   "value": {
+    "items": 456,
+    "strip_gps": true,
+    "location_level": "province",
+    "faces_to_blur": 78,
+    "sensitive_shared": 0,
+    "flags": [
+     "location_precise",
+     "others_faces"
+    ],
+    "share_ready": true
+   }
+  },
+  {
+   "def": "PrivacyShield",
+   "note": "food only",
+   "value": {
+    "items": 157,
+    "strip_gps": true,
+    "location_level": "province",
+    "faces_to_blur": 0,
+    "sensitive_shared": 0,
+    "flags": [
+     "location_precise"
+    ],
+    "share_ready": true
+   }
+  },
+  {
+   "def": "PrivacyShield",
+   "note": "family with kids",
+   "value": {
+    "items": 30,
+    "strip_gps": true,
+    "location_level": "province",
+    "faces_to_blur": 25,
+    "sensitive_shared": 0,
+    "flags": [
+     "location_precise",
+     "others_faces",
+     "minor_in_photo"
+    ],
+    "share_ready": true
+   }
+  },
+  {
+   "def": "PeopleCard",
+   "note": "friends no consent",
+   "value": {
+    "label_th": "แก๊งเพื่อน",
+    "photos": 40,
+    "first": "2026-01-19",
+    "last": "2026-12-28",
+    "line_th": "ปีนี้เรามีรูปด้วยกัน 40 รูป ตั้งแต่ 19 ม.ค. ถึง 28 ธ.ค. ขอบคุณที่อยู่ด้วยกันนะ",
+    "show_faces": false,
+    "flag": "no_consent_card",
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "PeopleCard",
+   "note": "family consent",
+   "value": {
+    "label_th": "ครอบครัว",
+    "photos": 20,
+    "first": "2026-01-04",
+    "last": "2026-12-12",
+    "line_th": "ปีนี้เรามีรูปด้วยกัน 20 รูป ตั้งแต่ 4 ม.ค. ถึง 12 ธ.ค. ขอบคุณที่อยู่ด้วยกันนะ",
+    "show_faces": true,
+    "flag": null,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "YearVsYear",
+   "note": "vs 2568",
+   "value": {
+    "year": 2026,
+    "prev_year": 2025,
+    "total_delta": 120,
+    "total_pct": 36,
+    "provinces_delta": 0,
+    "streak_delta": 6,
+    "top_changed": false,
+    "line_th": "ถ่ายมากกว่าปีก่อน 36%"
+   }
+  },
+  {
+   "def": "YearVsYear",
+   "note": "reverse",
+   "value": {
+    "year": 2025,
+    "prev_year": 2026,
+    "total_delta": -120,
+    "total_pct": -26,
+    "provinces_delta": 0,
+    "streak_delta": -6,
+    "top_changed": false,
+    "line_th": "ถ่ายน้อยกว่าปีก่อน 26% ใช้ชีวิตจริงมากขึ้นนะ"
+   }
+  },
+  {
+   "def": "OnThisDay",
+   "note": "2026-12-29",
+   "value": {
+    "today": "2026-12-29",
+    "target": "2025-12-29",
+    "photo_ids": [
+     "o07"
+    ],
+    "count": 1,
+    "notify": true,
+    "line_th": "1 ปีก่อนวันนี้ คุณถ่ายไว้ 1 รูป 💛"
+   }
+  },
+  {
+   "def": "OnThisDay",
+   "note": "2026-12-01",
+   "value": {
+    "today": "2026-12-01",
+    "target": "2025-12-01",
+    "photo_ids": [],
+    "count": 0,
+    "notify": false,
+    "line_th": ""
+   }
+  },
+  {
+   "def": "OnThisDay",
+   "note": "2027-04-13",
+   "value": {
+    "today": "2027-04-13",
+    "target": "2026-04-13",
+    "photo_ids": [
+     "p126"
+    ],
+    "count": 1,
+    "notify": true,
+    "line_th": "1 ปีก่อนวันนี้ คุณถ่ายไว้ 1 รูป 💛"
+   }
+  },
+  {
+   "def": "CaptionFacts",
+   "note": "fixture",
+   "value": {
+    "be_year": 2569,
+    "total": 456,
+    "busiest_th": "เมษายน",
+    "streak": 18,
+    "provinces": 5,
+    "persona_th": "สายกินตัวจริง",
+    "top_th": "อาหาร"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "summary",
+   "value": {
+    "kind": "summary",
+    "size": "1080x1350",
+    "title_th": "ปี 2569 ของฉัน: 456 รูป 5 จังหวัด",
+    "gps_stripped": true,
+    "faces_blurred": true,
+    "sensitive_hidden": true,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "top12",
+   "value": {
+    "kind": "top12",
+    "size": "1080x1350",
+    "title_th": "12 โมเมนต์ปี 2569",
+    "gps_stripped": true,
+    "faces_blurred": true,
+    "sensitive_hidden": true,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "persona",
+   "value": {
+    "kind": "persona",
+    "size": "1080x1920",
+    "title_th": "ปี 2569 ฉันคือ สายกินตัวจริง 🍜",
+    "gps_stripped": true,
+    "faces_blurred": true,
+    "sensitive_hidden": true,
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "15",
+   "value": {
+    "seconds": 15,
+    "ratio": "9:16",
+    "bpm": 124,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 1.8,
+      "caption_th": "รูปเป็นพันในมือถือ ปีนี้เราทำอะไรไปบ้าง?"
+     },
+     {
+      "kind": "build",
+      "start": 1.8,
+      "end": 3.6,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 3.6,
+      "end": 5.4,
+      "caption_th": "กดสแกนรูปทั้งปี (บนเครื่อง)"
+     },
+     {
+      "kind": "wow",
+      "start": 5.4,
+      "end": 8.4,
+      "caption_th": "สไลด์สรุปปีเด้งทีละหน้า"
+     },
+     {
+      "kind": "persona",
+      "start": 8.4,
+      "end": 10.5,
+      "caption_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜"
+     },
+     {
+      "kind": "top12",
+      "start": 10.5,
+      "end": 12.8,
+      "caption_th": "12 โมเมนต์ประจำปีเป็นโปสเตอร์"
+     },
+     {
+      "kind": "cta",
+      "start": 12.8,
+      "end": 15.0,
+      "caption_th": "คอมเมนต์ RECAP รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "20",
+   "value": {
+    "seconds": 20,
+    "ratio": "9:16",
+    "bpm": 124,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.4,
+      "caption_th": "รูปเป็นพันในมือถือ ปีนี้เราทำอะไรไปบ้าง?"
+     },
+     {
+      "kind": "build",
+      "start": 2.4,
+      "end": 4.8,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 4.8,
+      "end": 7.2,
+      "caption_th": "กดสแกนรูปทั้งปี (บนเครื่อง)"
+     },
+     {
+      "kind": "wow",
+      "start": 7.2,
+      "end": 11.2,
+      "caption_th": "สไลด์สรุปปีเด้งทีละหน้า"
+     },
+     {
+      "kind": "persona",
+      "start": 11.2,
+      "end": 14.0,
+      "caption_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜"
+     },
+     {
+      "kind": "top12",
+      "start": 14.0,
+      "end": 17.0,
+      "caption_th": "12 โมเมนต์ประจำปีเป็นโปสเตอร์"
+     },
+     {
+      "kind": "cta",
+      "start": 17.0,
+      "end": 20.0,
+      "caption_th": "คอมเมนต์ RECAP รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "24",
+   "value": {
+    "seconds": 24,
+    "ratio": "9:16",
+    "bpm": 124,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.9,
+      "caption_th": "รูปเป็นพันในมือถือ ปีนี้เราทำอะไรไปบ้าง?"
+     },
+     {
+      "kind": "build",
+      "start": 2.9,
+      "end": 5.8,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 5.8,
+      "end": 8.7,
+      "caption_th": "กดสแกนรูปทั้งปี (บนเครื่อง)"
+     },
+     {
+      "kind": "wow",
+      "start": 8.7,
+      "end": 13.5,
+      "caption_th": "สไลด์สรุปปีเด้งทีละหน้า"
+     },
+     {
+      "kind": "persona",
+      "start": 13.5,
+      "end": 16.9,
+      "caption_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜"
+     },
+     {
+      "kind": "top12",
+      "start": 16.9,
+      "end": 20.5,
+      "caption_th": "12 โมเมนต์ประจำปีเป็นโปสเตอร์"
+     },
+     {
+      "kind": "cta",
+      "start": 20.5,
+      "end": 24.0,
+      "caption_th": "คอมเมนต์ RECAP รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "30",
+   "value": {
+    "seconds": 30,
+    "ratio": "9:16",
+    "bpm": 124,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.6,
+      "caption_th": "รูปเป็นพันในมือถือ ปีนี้เราทำอะไรไปบ้าง?"
+     },
+     {
+      "kind": "build",
+      "start": 3.6,
+      "end": 7.2,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 7.2,
+      "end": 10.8,
+      "caption_th": "กดสแกนรูปทั้งปี (บนเครื่อง)"
+     },
+     {
+      "kind": "wow",
+      "start": 10.8,
+      "end": 16.8,
+      "caption_th": "สไลด์สรุปปีเด้งทีละหน้า"
+     },
+     {
+      "kind": "persona",
+      "start": 16.8,
+      "end": 21.0,
+      "caption_th": "ปีนี้คุณคือ… สายกินตัวจริง 🍜"
+     },
+     {
+      "kind": "top12",
+      "start": 21.0,
+      "end": 25.5,
+      "caption_th": "12 โมเมนต์ประจำปีเป็นโปสเตอร์"
+     },
+     {
+      "kind": "cta",
+      "start": 25.5,
+      "end": 30.0,
+      "caption_th": "คอมเมนต์ RECAP รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "RecapMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0,)",
+   "value": {
+    "plan": "free",
+    "recaps_per_day": 2,
+    "used": 0,
+    "left": 2,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(1,)",
+   "value": {
+    "plan": "free",
+    "recaps_per_day": 2,
+    "used": 1,
+    "left": 1,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(2,)",
+   "value": {
+    "plan": "free",
+    "recaps_per_day": 2,
+    "used": 2,
+    "left": 0,
+    "blocked": true
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(5, 'plus')",
+   "value": {
+    "plan": "plus",
+    "recaps_per_day": 30,
+    "used": 5,
+    "left": 25,
+    "blocked": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((),)",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [],
+    "messages_th": [
+     "รูปและข้อมูลประมวลผลบนเครื่อง ไม่มีการอัปโหลดหรือลบรูปอัตโนมัติ"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('sensitive_excluded',),)",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [
+     "sensitive_excluded"
+    ],
+    "messages_th": [
+     "ซ่อนสลิป บัตร เอกสาร และแคปแชตออกจากสรุปปีให้แล้ว"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('others_faces', 'location_precise'),)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "others_faces",
+     "location_precise"
+    ],
+    "messages_th": [
+     "มีหน้าคนอื่นในรูป — เบลอให้ก่อนแชร์ เว้นแต่เขายินยอม",
+     "ตัดพิกัด GPS ออก แสดงแค่ระดับจังหวัด"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('no_photos',),)",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "no_photos"
+    ],
+    "messages_th": [
+     "ยังไม่มีรูปของปีนี้พอทำสรุป (ต้องมีอย่างน้อย 12 รูป)"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 12)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [],
+    "messages_th": [
+     "อายุต่ำกว่า 13 ปี — ให้ผู้ปกครองช่วยและเปิดโหมดแชร์เฉพาะครอบครัว"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('minor_in_photo',), 12)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "minor_in_photo"
+    ],
+    "messages_th": [
+     "มีเด็กในรูป — แนะนำให้เบลอหรือแชร์แบบเพื่อนเท่านั้น",
+     "อายุต่ำกว่า 13 ปี — ให้ผู้ปกครองช่วยและเปิดโหมดแชร์เฉพาะครอบครัว"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "None",
+   "value": {
+    "flag": null,
+    "level": "ok",
+    "message_th": "รูปและข้อมูลประมวลผลบนเครื่อง ไม่มีการอัปโหลดหรือลบรูปอัตโนมัติ",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "sensitive_excluded",
+   "value": {
+    "flag": "sensitive_excluded",
+    "level": "ok",
+    "message_th": "ซ่อนสลิป บัตร เอกสาร และแคปแชตออกจากสรุปปีให้แล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "others_faces",
+   "value": {
+    "flag": "others_faces",
+    "level": "warn",
+    "message_th": "มีหน้าคนอื่นในรูป — เบลอให้ก่อนแชร์ เว้นแต่เขายินยอม",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "location_precise",
+   "value": {
+    "flag": "location_precise",
+    "level": "warn",
+    "message_th": "ตัดพิกัด GPS ออก แสดงแค่ระดับจังหวัด",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "minor_in_photo",
+   "value": {
+    "flag": "minor_in_photo",
+    "level": "warn",
+    "message_th": "มีเด็กในรูป — แนะนำให้เบลอหรือแชร์แบบเพื่อนเท่านั้น",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "delete_confirm",
+   "value": {
+    "flag": "delete_confirm",
+    "level": "warn",
+    "message_th": "การล้างรูปต้องกดยืนยันเอง รูปจะไปอยู่ในถังขยะของเครื่อง 30 วัน",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "no_photos",
+   "value": {
+    "flag": "no_photos",
+    "level": "stop",
+    "message_th": "ยังไม่มีรูปของปีนี้พอทำสรุป (ต้องมีอย่างน้อย 12 รูป)",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "under_age",
+   "value": {
+    "flag": "under_age",
+    "level": "warn",
+    "message_th": "อายุต่ำกว่า 13 ปี — ให้ผู้ปกครองช่วยและเปิดโหมดแชร์เฉพาะครอบครัว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "no_consent_card",
+   "value": {
+    "flag": "no_consent_card",
+    "level": "warn",
+    "message_th": "การ์ดขอบคุณจะไม่โชว์หน้าคนที่ยังไม่ยินยอม",
+    "block": false
+   }
+  }
+ ]
+}

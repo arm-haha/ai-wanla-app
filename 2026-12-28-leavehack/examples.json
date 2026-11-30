@@ -1,0 +1,3740 @@
+{
+ "examples": [
+  {
+   "def": "User",
+   "note": "Mind",
+   "value": {
+    "id": "u01",
+    "name_th": "พี่มายด์",
+    "name_en": "Mind",
+    "age": 29,
+    "job_th": "พนักงานออฟฟิศ",
+    "city_th": "กรุงเทพฯ"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Oat",
+   "value": {
+    "id": "u02",
+    "name_th": "คุณโอ๊ต",
+    "name_en": "Oat",
+    "age": 34,
+    "job_th": "ร้านค้าปลีก ทำงาน จ.–ส.",
+    "city_th": "ขอนแก่น"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Fern",
+   "value": {
+    "id": "u03",
+    "name_th": "น้องเฟิร์น",
+    "name_en": "Fern",
+    "age": 23,
+    "job_th": "พนักงานใหม่ปีแรก",
+    "city_th": "ชลบุรี"
+   }
+  },
+  {
+   "def": "HolidayCalendar",
+   "note": "bank",
+   "value": {
+    "source": "bank",
+    "status": "official",
+    "year": 2027,
+    "be_year": 2570,
+    "note_th": "ประกาศ ธปท. ที่ 37/2569 (วันหยุดสถาบันการเงิน 2570)",
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่",
+      "name_en": "New Year's Day",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-02-21",
+      "name_th": "วันมาฆบูชา",
+      "name_en": "Makha Bucha",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "name_en": "Makha Bucha (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี",
+      "name_en": "Chakri Day",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-01",
+      "name_th": "วันแรงงานแห่งชาติ",
+      "name_en": "Labour Day",
+      "weekday_th": "เสาร์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-05-03",
+      "name_th": "ชดเชยวันแรงงานแห่งชาติ",
+      "name_en": "Labour Day (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-04",
+      "name_th": "วันฉัตรมงคล",
+      "name_en": "Coronation Day",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-20",
+      "name_th": "วันวิสาขบูชา",
+      "name_en": "Visakha Bucha",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-06-03",
+      "name_th": "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี",
+      "name_en": "H.M. the Queen's Birthday",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-18",
+      "name_th": "วันอาสาฬหบูชา",
+      "name_en": "Asahna Bucha",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-07-19",
+      "name_th": "ชดเชยวันอาสาฬหบูชา",
+      "name_en": "Asahna Bucha (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-28",
+      "name_th": "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว",
+      "name_en": "H.M. the King's Birthday",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-08-12",
+      "name_th": "วันแม่แห่งชาติ",
+      "name_en": "Mother's Day",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-13",
+      "name_th": "วันนวมินทรมหาราช",
+      "name_en": "King Bhumibol Memorial Day",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-23",
+      "name_th": "วันปิยมหาราช",
+      "name_en": "Chulalongkorn Day",
+      "weekday_th": "เสาร์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-10-25",
+      "name_th": "ชดเชยวันปิยมหาราช",
+      "name_en": "Chulalongkorn Day (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-05",
+      "name_th": "วันพ่อแห่งชาติ",
+      "name_en": "Father's Day",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-12-06",
+      "name_th": "ชดเชยวันพ่อแห่งชาติ",
+      "name_en": "Father's Day (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-10",
+      "name_th": "วันรัฐธรรมนูญ",
+      "name_en": "Constitution Day",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี",
+      "name_en": "New Year's Eve",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     }
+    ],
+    "weekday_count": 18,
+    "pending_th": [],
+    "flag": null
+   }
+  },
+  {
+   "def": "HolidayCalendar",
+   "note": "gov_draft",
+   "value": {
+    "source": "gov_draft",
+    "status": "draft",
+    "year": 2027,
+    "be_year": 2570,
+    "note_th": "ร่างตามหลักเกณฑ์ รอมติ ครม. วันหยุดราชการ 2570",
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่",
+      "name_en": "New Year's Day",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-02-21",
+      "name_th": "วันมาฆบูชา",
+      "name_en": "Makha Bucha",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "name_en": "Makha Bucha (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี",
+      "name_en": "Chakri Day",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "วันสงกรานต์",
+      "name_en": "Songkran",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-01",
+      "name_th": "วันแรงงานแห่งชาติ",
+      "name_en": "Labour Day",
+      "weekday_th": "เสาร์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-05-04",
+      "name_th": "วันฉัตรมงคล",
+      "name_en": "Coronation Day",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-20",
+      "name_th": "วันวิสาขบูชา",
+      "name_en": "Visakha Bucha",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-06-03",
+      "name_th": "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี",
+      "name_en": "H.M. the Queen's Birthday",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-18",
+      "name_th": "วันอาสาฬหบูชา",
+      "name_en": "Asahna Bucha",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-07-19",
+      "name_th": "ชดเชยวันอาสาฬหบูชา",
+      "name_en": "Asahna Bucha (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-28",
+      "name_th": "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว",
+      "name_en": "H.M. the King's Birthday",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-08-12",
+      "name_th": "วันแม่แห่งชาติ",
+      "name_en": "Mother's Day",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-13",
+      "name_th": "วันนวมินทรมหาราช",
+      "name_en": "King Bhumibol Memorial Day",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-23",
+      "name_th": "วันปิยมหาราช",
+      "name_en": "Chulalongkorn Day",
+      "weekday_th": "เสาร์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-10-25",
+      "name_th": "ชดเชยวันปิยมหาราช",
+      "name_en": "Chulalongkorn Day (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-05",
+      "name_th": "วันพ่อแห่งชาติ",
+      "name_en": "Father's Day",
+      "weekday_th": "อาทิตย์",
+      "on_weekend": true
+     },
+     {
+      "date": "2027-12-06",
+      "name_th": "ชดเชยวันพ่อแห่งชาติ",
+      "name_en": "Father's Day (substitute)",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-10",
+      "name_th": "วันรัฐธรรมนูญ",
+      "name_en": "Constitution Day",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี",
+      "name_en": "New Year's Eve",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     }
+    ],
+    "weekday_count": 17,
+    "pending_th": [
+     "วันพืชมงคล (รอประกาศสำนักพระราชวัง)",
+     "วันหยุดพิเศษ (ถ้ามี) รอมติ ครม."
+    ],
+    "flag": "draft_calendar"
+   }
+  },
+  {
+   "def": "HolidayCalendar",
+   "note": "custom",
+   "value": {
+    "source": "custom",
+    "status": "custom",
+    "year": 2027,
+    "be_year": 2570,
+    "note_th": "ปฏิทินบริษัทของฉัน (แก้เอง/สแกนประกาศ)",
+    "holidays": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่",
+      "name_en": "วันขึ้นปีใหม่",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "name_en": "ชดเชยวันมาฆบูชา",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี",
+      "name_en": "วันจักรี",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "สงกรานต์",
+      "name_en": "สงกรานต์",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "สงกรานต์",
+      "name_en": "สงกรานต์",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "สงกรานต์",
+      "name_en": "สงกรานต์",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-16",
+      "name_th": "สงกรานต์ (บริษัทให้เพิ่ม)",
+      "name_en": "สงกรานต์ (บริษัทให้เพิ่ม)",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-03",
+      "name_th": "ชดเชยวันแรงงาน",
+      "name_en": "ชดเชยวันแรงงาน",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-04",
+      "name_th": "วันฉัตรมงคล",
+      "name_en": "วันฉัตรมงคล",
+      "weekday_th": "อังคาร",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-28",
+      "name_th": "วันเฉลิมฯ ร.10",
+      "name_en": "วันเฉลิมฯ ร.10",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-08-12",
+      "name_th": "วันแม่",
+      "name_en": "วันแม่",
+      "weekday_th": "พฤหัสบดี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-13",
+      "name_th": "วันนวมินทรมหาราช",
+      "name_en": "วันนวมินทรมหาราช",
+      "weekday_th": "พุธ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-06",
+      "name_th": "ชดเชยวันพ่อ",
+      "name_en": "ชดเชยวันพ่อ",
+      "weekday_th": "จันทร์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี",
+      "name_en": "วันสิ้นปี",
+      "weekday_th": "ศุกร์",
+      "on_weekend": false
+     }
+    ],
+    "weekday_count": 14,
+    "pending_th": [],
+    "flag": null
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-01-01",
+   "value": {
+    "date": "2027-01-01",
+    "name_th": "วันขึ้นปีใหม่",
+    "name_en": "New Year's Day",
+    "weekday_th": "ศุกร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-02-21",
+   "value": {
+    "date": "2027-02-21",
+    "name_th": "วันมาฆบูชา",
+    "name_en": "Makha Bucha",
+    "weekday_th": "อาทิตย์",
+    "on_weekend": true
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-02-22",
+   "value": {
+    "date": "2027-02-22",
+    "name_th": "ชดเชยวันมาฆบูชา",
+    "name_en": "Makha Bucha (substitute)",
+    "weekday_th": "จันทร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-04-06",
+   "value": {
+    "date": "2027-04-06",
+    "name_th": "วันจักรี",
+    "name_en": "Chakri Day",
+    "weekday_th": "อังคาร",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-04-13",
+   "value": {
+    "date": "2027-04-13",
+    "name_th": "วันสงกรานต์",
+    "name_en": "Songkran",
+    "weekday_th": "อังคาร",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-04-14",
+   "value": {
+    "date": "2027-04-14",
+    "name_th": "วันสงกรานต์",
+    "name_en": "Songkran",
+    "weekday_th": "พุธ",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-04-15",
+   "value": {
+    "date": "2027-04-15",
+    "name_th": "วันสงกรานต์",
+    "name_en": "Songkran",
+    "weekday_th": "พฤหัสบดี",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-05-01",
+   "value": {
+    "date": "2027-05-01",
+    "name_th": "วันแรงงานแห่งชาติ",
+    "name_en": "Labour Day",
+    "weekday_th": "เสาร์",
+    "on_weekend": true
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-05-03",
+   "value": {
+    "date": "2027-05-03",
+    "name_th": "ชดเชยวันแรงงานแห่งชาติ",
+    "name_en": "Labour Day (substitute)",
+    "weekday_th": "จันทร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-05-04",
+   "value": {
+    "date": "2027-05-04",
+    "name_th": "วันฉัตรมงคล",
+    "name_en": "Coronation Day",
+    "weekday_th": "อังคาร",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-05-20",
+   "value": {
+    "date": "2027-05-20",
+    "name_th": "วันวิสาขบูชา",
+    "name_en": "Visakha Bucha",
+    "weekday_th": "พฤหัสบดี",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-06-03",
+   "value": {
+    "date": "2027-06-03",
+    "name_th": "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี",
+    "name_en": "H.M. the Queen's Birthday",
+    "weekday_th": "พฤหัสบดี",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-07-18",
+   "value": {
+    "date": "2027-07-18",
+    "name_th": "วันอาสาฬหบูชา",
+    "name_en": "Asahna Bucha",
+    "weekday_th": "อาทิตย์",
+    "on_weekend": true
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-07-19",
+   "value": {
+    "date": "2027-07-19",
+    "name_th": "ชดเชยวันอาสาฬหบูชา",
+    "name_en": "Asahna Bucha (substitute)",
+    "weekday_th": "จันทร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-07-28",
+   "value": {
+    "date": "2027-07-28",
+    "name_th": "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว",
+    "name_en": "H.M. the King's Birthday",
+    "weekday_th": "พุธ",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-08-12",
+   "value": {
+    "date": "2027-08-12",
+    "name_th": "วันแม่แห่งชาติ",
+    "name_en": "Mother's Day",
+    "weekday_th": "พฤหัสบดี",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-10-13",
+   "value": {
+    "date": "2027-10-13",
+    "name_th": "วันนวมินทรมหาราช",
+    "name_en": "King Bhumibol Memorial Day",
+    "weekday_th": "พุธ",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-10-23",
+   "value": {
+    "date": "2027-10-23",
+    "name_th": "วันปิยมหาราช",
+    "name_en": "Chulalongkorn Day",
+    "weekday_th": "เสาร์",
+    "on_weekend": true
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-10-25",
+   "value": {
+    "date": "2027-10-25",
+    "name_th": "ชดเชยวันปิยมหาราช",
+    "name_en": "Chulalongkorn Day (substitute)",
+    "weekday_th": "จันทร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-12-05",
+   "value": {
+    "date": "2027-12-05",
+    "name_th": "วันพ่อแห่งชาติ",
+    "name_en": "Father's Day",
+    "weekday_th": "อาทิตย์",
+    "on_weekend": true
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-12-06",
+   "value": {
+    "date": "2027-12-06",
+    "name_th": "ชดเชยวันพ่อแห่งชาติ",
+    "name_en": "Father's Day (substitute)",
+    "weekday_th": "จันทร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-12-10",
+   "value": {
+    "date": "2027-12-10",
+    "name_th": "วันรัฐธรรมนูญ",
+    "name_en": "Constitution Day",
+    "weekday_th": "ศุกร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "Holiday",
+   "note": "2027-12-31",
+   "value": {
+    "date": "2027-12-31",
+    "name_th": "วันสิ้นปี",
+    "name_en": "New Year's Eve",
+    "weekday_th": "ศุกร์",
+    "on_weekend": false
+   }
+  },
+  {
+   "def": "AiHolidayScan",
+   "note": "company notice",
+   "value": {
+    "source_th": "ประกาศวันหยุดบริษัทสมมติ จำกัด ปี 2570",
+    "confidence": 0.86,
+    "rows": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่"
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา"
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี"
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "สงกรานต์"
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "สงกรานต์"
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "สงกรานต์"
+     },
+     {
+      "date": "2027-04-16",
+      "name_th": "สงกรานต์ (บริษัทให้เพิ่ม)"
+     },
+     {
+      "date": "2027-05-03",
+      "name_th": "ชดเชยวันแรงงาน"
+     },
+     {
+      "date": "2027-05-04",
+      "name_th": "วันฉัตรมงคล"
+     },
+     {
+      "date": "2027-07-28",
+      "name_th": "วันเฉลิมฯ ร.10"
+     },
+     {
+      "date": "2027-08-12",
+      "name_th": "วันแม่"
+     },
+     {
+      "date": "2027-10-13",
+      "name_th": "วันนวมินทรมหาราช"
+     },
+     {
+      "date": "2027-12-06",
+      "name_th": "ชดเชยวันพ่อ"
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี"
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี (ซ้ำ)"
+     },
+     {
+      "date": "2027-13-01",
+      "name_th": "อ่านผิด"
+     }
+    ]
+   }
+  },
+  {
+   "def": "AiHolidayScan",
+   "note": "blurry",
+   "value": {
+    "source_th": "รูปเบลอ",
+    "confidence": 0.52,
+    "rows": [
+     {
+      "date": "2027-01-01",
+      "name_th": "ปีใหม่"
+     },
+     {
+      "date": "2026-12-31",
+      "name_th": "สิ้นปี"
+     }
+    ]
+   }
+  },
+  {
+   "def": "ScanResult",
+   "note": "company notice",
+   "value": {
+    "rows": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-16",
+      "name_th": "สงกรานต์ (บริษัทให้เพิ่ม)",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-03",
+      "name_th": "ชดเชยวันแรงงาน",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-05-04",
+      "name_th": "วันฉัตรมงคล",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-07-28",
+      "name_th": "วันเฉลิมฯ ร.10",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-08-12",
+      "name_th": "วันแม่",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-10-13",
+      "name_th": "วันนวมินทรมหาราช",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-06",
+      "name_th": "ชดเชยวันพ่อ",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-12-31",
+      "name_th": "วันสิ้นปี",
+      "on_weekend": false
+     }
+    ],
+    "rejected": [
+     {
+      "raw": "2027-12-31",
+      "reason": "duplicate"
+     },
+     {
+      "raw": "2027-13-01",
+      "reason": "bad_date"
+     }
+    ],
+    "count": 14,
+    "weekday_count": 14,
+    "meets_law_13": true,
+    "needs_review": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "ScanResult",
+   "note": "blurry",
+   "value": {
+    "rows": [
+     {
+      "date": "2027-01-01",
+      "name_th": "ปีใหม่",
+      "on_weekend": false
+     }
+    ],
+    "rejected": [
+     {
+      "raw": "2026-12-31",
+      "reason": "wrong_year"
+     }
+    ],
+    "count": 1,
+    "weekday_count": 1,
+    "meets_law_13": false,
+    "needs_review": true,
+    "flag": "low_confidence_scan"
+   }
+  },
+  {
+   "def": "ScanResult",
+   "note": "only 6 rows",
+   "value": {
+    "rows": [
+     {
+      "date": "2027-01-01",
+      "name_th": "วันขึ้นปีใหม่",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-02-22",
+      "name_th": "ชดเชยวันมาฆบูชา",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-06",
+      "name_th": "วันจักรี",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-13",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-14",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     },
+     {
+      "date": "2027-04-15",
+      "name_th": "สงกรานต์",
+      "on_weekend": false
+     }
+    ],
+    "rejected": [],
+    "count": 6,
+    "weekday_count": 6,
+    "meets_law_13": false,
+    "needs_review": false,
+    "flag": "below_law_minimum"
+   }
+  },
+  {
+   "def": "WorkPattern",
+   "note": "mon_fri",
+   "value": {
+    "key": "mon_fri",
+    "name_th": "จันทร์–ศุกร์",
+    "off_weekdays": [
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "def": "WorkPattern",
+   "note": "mon_sat",
+   "value": {
+    "key": "mon_sat",
+    "name_th": "จันทร์–เสาร์",
+    "off_weekdays": [
+     6
+    ]
+   }
+  },
+  {
+   "def": "WorkPattern",
+   "note": "tue_sat",
+   "value": {
+    "key": "tue_sat",
+    "name_th": "อังคาร–เสาร์",
+    "off_weekdays": [
+     6,
+     0
+    ]
+   }
+  },
+  {
+   "def": "BridgeList",
+   "note": "mon_fri ≤4",
+   "value": {
+    "pattern": "mon_fri",
+    "max_leave": 4,
+    "bridges": [
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-15",
+      "days_off": 6,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 6.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+     },
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-09",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-05-05",
+       "2027-05-06",
+       "2027-05-07"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (1–9 พ.ค.)"
+     },
+     {
+      "start": "2027-12-04",
+      "end": "2027-12-12",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     }
+    ]
+   }
+  },
+  {
+   "def": "BridgeList",
+   "note": "mon_fri ≤2",
+   "value": {
+    "pattern": "mon_fri",
+    "max_leave": 2,
+    "bridges": [
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-15",
+      "days_off": 6,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 6.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+     },
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     },
+     {
+      "start": "2027-10-09",
+      "end": "2027-10-13",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-10-11",
+       "2027-10-12"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันนวมินทรมหาราช"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (9–13 ต.ค.)"
+     }
+    ]
+   }
+  },
+  {
+   "def": "BridgeList",
+   "note": "mon_sat ≤3",
+   "value": {
+    "pattern": "mon_sat",
+    "max_leave": 3,
+    "bridges": [
+     {
+      "start": "2027-04-11",
+      "end": "2027-04-15",
+      "days_off": 5,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 5.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 5 วัน (11–15 เม.ย.)"
+     },
+     {
+      "start": "2027-12-05",
+      "end": "2027-12-10",
+      "days_off": 6,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 6 วัน (5–10 ธ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-05-21",
+       "2027-05-22"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-06-04",
+       "2027-06-05"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-07-25",
+      "end": "2027-07-28",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (25–28 ก.ค.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-08-13",
+       "2027-08-14"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-10-10",
+      "end": "2027-10-13",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-10-11",
+       "2027-10-12"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันนวมินทรมหาราช"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (10–13 ต.ค.)"
+     }
+    ]
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)",
+   "value": {
+    "start": "2027-04-10",
+    "end": "2027-04-15",
+    "days_off": 6,
+    "leave_count": 1,
+    "leave_dates": [
+     "2027-04-12"
+    ],
+    "ratio": 6.0,
+    "holidays_th": [
+     "วันสงกรานต์"
+    ],
+    "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)",
+   "value": {
+    "start": "2027-04-03",
+    "end": "2027-04-06",
+    "days_off": 4,
+    "leave_count": 1,
+    "leave_dates": [
+     "2027-04-05"
+    ],
+    "ratio": 4.0,
+    "holidays_th": [
+     "วันจักรี"
+    ],
+    "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)",
+   "value": {
+    "start": "2027-05-20",
+    "end": "2027-05-23",
+    "days_off": 4,
+    "leave_count": 1,
+    "leave_dates": [
+     "2027-05-21"
+    ],
+    "ratio": 4.0,
+    "holidays_th": [
+     "วันวิสาขบูชา"
+    ],
+    "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)",
+   "value": {
+    "start": "2027-06-03",
+    "end": "2027-06-06",
+    "days_off": 4,
+    "leave_count": 1,
+    "leave_dates": [
+     "2027-06-04"
+    ],
+    "ratio": 4.0,
+    "holidays_th": [
+     "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+    ],
+    "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)",
+   "value": {
+    "start": "2027-08-12",
+    "end": "2027-08-15",
+    "days_off": 4,
+    "leave_count": 1,
+    "leave_dates": [
+     "2027-08-13"
+    ],
+    "ratio": 4.0,
+    "holidays_th": [
+     "วันแม่แห่งชาติ"
+    ],
+    "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 3 วัน หยุด 9 วัน (1–9 พ.ค.)",
+   "value": {
+    "start": "2027-05-01",
+    "end": "2027-05-09",
+    "days_off": 9,
+    "leave_count": 3,
+    "leave_dates": [
+     "2027-05-05",
+     "2027-05-06",
+     "2027-05-07"
+    ],
+    "ratio": 3.0,
+    "holidays_th": [
+     "วันแรงงานแห่งชาติ",
+     "ชดเชยวันแรงงานแห่งชาติ",
+     "วันฉัตรมงคล"
+    ],
+    "label_th": "ลา 3 วัน หยุด 9 วัน (1–9 พ.ค.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)",
+   "value": {
+    "start": "2027-12-04",
+    "end": "2027-12-12",
+    "days_off": 9,
+    "leave_count": 3,
+    "leave_dates": [
+     "2027-12-07",
+     "2027-12-08",
+     "2027-12-09"
+    ],
+    "ratio": 3.0,
+    "holidays_th": [
+     "วันพ่อแห่งชาติ",
+     "ชดเชยวันพ่อแห่งชาติ",
+     "วันรัฐธรรมนูญ"
+    ],
+    "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+   }
+  },
+  {
+   "def": "Break",
+   "note": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)",
+   "value": {
+    "start": "2027-07-24",
+    "end": "2027-07-28",
+    "days_off": 5,
+    "leave_count": 2,
+    "leave_dates": [
+     "2027-07-26",
+     "2027-07-27"
+    ],
+    "ratio": 2.5,
+    "holidays_th": [
+     "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+    ],
+    "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+   }
+  },
+  {
+   "def": "MegaBreak",
+   "note": "2",
+   "value": {
+    "leave": 2,
+    "break": {
+     "start": "2027-04-10",
+     "end": "2027-04-18",
+     "days_off": 9,
+     "leave_count": 2,
+     "leave_dates": [
+      "2027-04-12",
+      "2027-04-16"
+     ],
+     "ratio": 4.5,
+     "holidays_th": [
+      "วันสงกรานต์"
+     ],
+     "label_th": "ลา 2 วัน หยุด 9 วัน (10–18 เม.ย.)"
+    }
+   }
+  },
+  {
+   "def": "MegaBreak",
+   "note": "4",
+   "value": {
+    "leave": 4,
+    "break": {
+     "start": "2027-04-06",
+     "end": "2027-04-15",
+     "days_off": 10,
+     "leave_count": 4,
+     "leave_dates": [
+      "2027-04-07",
+      "2027-04-08",
+      "2027-04-09",
+      "2027-04-12"
+     ],
+     "ratio": 2.5,
+     "holidays_th": [
+      "วันจักรี",
+      "วันสงกรานต์"
+     ],
+     "label_th": "ลา 4 วัน หยุด 10 วัน (6–15 เม.ย.)"
+    }
+   }
+  },
+  {
+   "def": "MegaBreak",
+   "note": "6",
+   "value": {
+    "leave": 6,
+    "break": {
+     "start": "2027-04-03",
+     "end": "2027-04-18",
+     "days_off": 16,
+     "leave_count": 6,
+     "leave_dates": [
+      "2027-04-05",
+      "2027-04-07",
+      "2027-04-08",
+      "2027-04-09",
+      "2027-04-12",
+      "2027-04-16"
+     ],
+     "ratio": 2.67,
+     "holidays_th": [
+      "วันจักรี",
+      "วันสงกรานต์"
+     ],
+     "label_th": "ลา 6 วัน หยุด 16 วัน (3–18 เม.ย.)"
+    }
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "fixture 10",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-15",
+      "days_off": 6,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 6.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-12-04",
+      "end": "2027-12-12",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+     }
+    ],
+    "total_break_days": 40,
+    "long_breaks": 8,
+    "free_breaks": 1,
+    "efficiency": 4.0,
+    "must_dates": [],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 40 วัน (8 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "0 days",
+   "value": {
+    "budget": 0,
+    "used": 0,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     }
+    ],
+    "total_break_days": 4,
+    "long_breaks": 1,
+    "free_breaks": 1,
+    "efficiency": 4.0,
+    "must_dates": [],
+    "headline_th": "ลา 0 วัน หยุดยาวรวม 4 วัน (1 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "5 days",
+   "value": {
+    "budget": 5,
+    "used": 5,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-15",
+      "days_off": 6,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 6.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     }
+    ],
+    "total_break_days": 26,
+    "long_breaks": 6,
+    "free_breaks": 1,
+    "efficiency": 5.2,
+    "must_dates": [],
+    "headline_th": "ลา 5 วัน หยุดยาวรวม 26 วัน (6 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "15 days",
+   "value": {
+    "budget": 15,
+    "used": 15,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-02-20",
+      "end": "2027-02-28",
+      "days_off": 9,
+      "leave_count": 4,
+      "leave_dates": [
+       "2027-02-23",
+       "2027-02-24",
+       "2027-02-25",
+       "2027-02-26"
+      ],
+      "ratio": 2.25,
+      "holidays_th": [
+       "วันมาฆบูชา",
+       "ชดเชยวันมาฆบูชา"
+      ],
+      "label_th": "ลา 4 วัน หยุด 9 วัน (20–28 ก.พ.)"
+     },
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "days_off": 9,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-04-12",
+       "2027-04-16"
+      ],
+      "ratio": 4.5,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 2 วัน หยุด 9 วัน (10–18 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-12-04",
+      "end": "2027-12-12",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+     }
+    ],
+    "total_break_days": 52,
+    "long_breaks": 9,
+    "free_breaks": 1,
+    "efficiency": 3.47,
+    "must_dates": [],
+    "headline_th": "ลา 15 วัน หยุดยาวรวม 52 วัน (9 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "mon-sat 10",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-04-11",
+      "end": "2027-04-15",
+      "days_off": 5,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 5.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 5 วัน (11–15 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-05-21",
+       "2027-05-22"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-06-04",
+       "2027-06-05"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-07-25",
+      "end": "2027-07-28",
+      "days_off": 4,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 4 วัน (25–28 ก.ค.)"
+     },
+     {
+      "start": "2027-12-05",
+      "end": "2027-12-10",
+      "days_off": 6,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 2.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 6 วัน (5–10 ธ.ค.)"
+     }
+    ],
+    "total_break_days": 27,
+    "long_breaks": 6,
+    "free_breaks": 1,
+    "efficiency": 2.7,
+    "must_dates": [],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 27 วัน (6 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "company calendar 10",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-02-20",
+      "end": "2027-02-28",
+      "days_off": 9,
+      "leave_count": 4,
+      "leave_dates": [
+       "2027-02-23",
+       "2027-02-24",
+       "2027-02-25",
+       "2027-02-26"
+      ],
+      "ratio": 2.25,
+      "holidays_th": [
+       "ชดเชยวันมาฆบูชา"
+      ],
+      "label_th": "ลา 4 วัน หยุด 9 วัน (20–28 ก.พ.)"
+     },
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-13",
+      "end": "2027-04-18",
+      "days_off": 6,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 6.0,
+      "holidays_th": [
+       "สงกรานต์",
+       "สงกรานต์ (บริษัทให้เพิ่ม)"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 6 วัน (13–18 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "ชดเชยวันแรงงาน",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมฯ ร.10"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-10-09",
+      "end": "2027-10-13",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-10-11",
+       "2027-10-12"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันนวมินทรมหาราช"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (9–13 ต.ค.)"
+     }
+    ],
+    "total_break_days": 37,
+    "long_breaks": 7,
+    "free_breaks": 2,
+    "efficiency": 3.7,
+    "must_dates": [],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 37 วัน (7 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "gov draft 10",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "days_off": 9,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-04-12",
+       "2027-04-16"
+      ],
+      "ratio": 4.5,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 2 วัน หยุด 9 วัน (10–18 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-03"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-12-04",
+      "end": "2027-12-12",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+     }
+    ],
+    "total_break_days": 38,
+    "long_breaks": 7,
+    "free_breaks": 0,
+    "efficiency": 3.8,
+    "must_dates": [],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 38 วัน (7 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "blackout Dec",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-18",
+      "days_off": 9,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-04-12",
+       "2027-04-16"
+      ],
+      "ratio": 4.5,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 2 วัน หยุด 9 วัน (10–18 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-07-24",
+      "end": "2027-07-28",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-07-26",
+       "2027-07-27"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา พระบาทสมเด็จพระเจ้าอยู่หัว"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-10-09",
+      "end": "2027-10-13",
+      "days_off": 5,
+      "leave_count": 2,
+      "leave_dates": [
+       "2027-10-11",
+       "2027-10-12"
+      ],
+      "ratio": 2.5,
+      "holidays_th": [
+       "วันนวมินทรมหาราช"
+      ],
+      "label_th": "ลา 2 วัน หยุด 5 วัน (9–13 ต.ค.)"
+     }
+    ],
+    "total_break_days": 39,
+    "long_breaks": 8,
+    "free_breaks": 1,
+    "efficiency": 3.9,
+    "must_dates": [],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 39 วัน (8 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "must wedding",
+   "value": {
+    "budget": 10,
+    "used": 10,
+    "left": 0,
+    "breaks": [
+     {
+      "start": "2027-03-06",
+      "end": "2027-03-09",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (6–9 มี.ค.)"
+     },
+     {
+      "start": "2027-04-03",
+      "end": "2027-04-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-05"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันจักรี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)"
+     },
+     {
+      "start": "2027-04-10",
+      "end": "2027-04-15",
+      "days_off": 6,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-04-12"
+      ],
+      "ratio": 6.0,
+      "holidays_th": [
+       "วันสงกรานต์"
+      ],
+      "label_th": "ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)"
+     },
+     {
+      "start": "2027-05-01",
+      "end": "2027-05-04",
+      "days_off": 4,
+      "leave_count": 0,
+      "leave_dates": [],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแรงงานแห่งชาติ",
+       "ชดเชยวันแรงงานแห่งชาติ",
+       "วันฉัตรมงคล"
+      ],
+      "label_th": "ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)"
+     },
+     {
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-05-21"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันวิสาขบูชา"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)"
+     },
+     {
+      "start": "2027-06-03",
+      "end": "2027-06-06",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-06-04"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันเฉลิมพระชนมพรรษา สมเด็จพระราชินี"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)"
+     },
+     {
+      "start": "2027-08-12",
+      "end": "2027-08-15",
+      "days_off": 4,
+      "leave_count": 1,
+      "leave_dates": [
+       "2027-08-13"
+      ],
+      "ratio": 4.0,
+      "holidays_th": [
+       "วันแม่แห่งชาติ"
+      ],
+      "label_th": "ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)"
+     },
+     {
+      "start": "2027-12-04",
+      "end": "2027-12-12",
+      "days_off": 9,
+      "leave_count": 3,
+      "leave_dates": [
+       "2027-12-07",
+       "2027-12-08",
+       "2027-12-09"
+      ],
+      "ratio": 3.0,
+      "holidays_th": [
+       "วันพ่อแห่งชาติ",
+       "ชดเชยวันพ่อแห่งชาติ",
+       "วันรัฐธรรมนูญ"
+      ],
+      "label_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)"
+     }
+    ],
+    "total_break_days": 39,
+    "long_breaks": 8,
+    "free_breaks": 2,
+    "efficiency": 3.9,
+    "must_dates": [
+     "2027-03-08",
+     "2027-03-09"
+    ],
+    "headline_th": "ลา 10 วัน หยุดยาวรวม 39 วัน (8 ช่วง)",
+    "flag": null
+   }
+  },
+  {
+   "def": "YearPlan",
+   "note": "must over budget",
+   "value": {
+    "budget": 1,
+    "used": 2,
+    "left": -1,
+    "breaks": [],
+    "total_break_days": 0,
+    "long_breaks": 0,
+    "free_breaks": 0,
+    "efficiency": 0.0,
+    "headline_th": "วันลาที่ล็อกไว้เกินสิทธิ์",
+    "flag": "over_budget"
+   }
+  },
+  {
+   "def": "Heatmap",
+   "note": "fixture",
+   "value": {
+    "year": 2027,
+    "be_year": 2570,
+    "legend_th": {
+     "L": "วันลา",
+     "H": "วันหยุดนักขัตฤกษ์",
+     "W": "วันหยุดประจำสัปดาห์",
+     ".": "วันทำงาน"
+    },
+    "months": [
+     {
+      "month": 1,
+      "name_th": "ม.ค.",
+      "first_weekday": 4,
+      "codes": "HWW.....WW.....WW.....WW.....WW",
+      "glow_days": 0
+     },
+     {
+      "month": 2,
+      "name_th": "ก.พ.",
+      "first_weekday": 0,
+      "codes": ".....WW.....WW.....WHH....WW",
+      "glow_days": 0
+     },
+     {
+      "month": 3,
+      "name_th": "มี.ค.",
+      "first_weekday": 0,
+      "codes": ".....WW.....WW.....WW.....WW...",
+      "glow_days": 0
+     },
+     {
+      "month": 4,
+      "name_th": "เม.ย.",
+      "first_weekday": 3,
+      "codes": "..WWLH...WWLHHH.WW.....WW.....",
+      "glow_days": 10
+     },
+     {
+      "month": 5,
+      "name_th": "พ.ค.",
+      "first_weekday": 5,
+      "codes": "HWHH...WW.....WW...HLWW.....WW.",
+      "glow_days": 8
+     },
+     {
+      "month": 6,
+      "name_th": "มิ.ย.",
+      "first_weekday": 1,
+      "codes": "..HLWW.....WW.....WW.....WW...",
+      "glow_days": 4
+     },
+     {
+      "month": 7,
+      "name_th": "ก.ค.",
+      "first_weekday": 3,
+      "codes": "..WW.....WW.....WHH....WWLLH..W",
+      "glow_days": 5
+     },
+     {
+      "month": 8,
+      "name_th": "ส.ค.",
+      "first_weekday": 6,
+      "codes": "W.....WW...HLWW.....WW.....WW..",
+      "glow_days": 4
+     },
+     {
+      "month": 9,
+      "name_th": "ก.ย.",
+      "first_weekday": 2,
+      "codes": "...WW.....WW.....WW.....WW....",
+      "glow_days": 0
+     },
+     {
+      "month": 10,
+      "name_th": "ต.ค.",
+      "first_weekday": 4,
+      "codes": ".WW.....WW..H..WW.....HWH....WW",
+      "glow_days": 0
+     },
+     {
+      "month": 11,
+      "name_th": "พ.ย.",
+      "first_weekday": 0,
+      "codes": ".....WW.....WW.....WW.....WW..",
+      "glow_days": 0
+     },
+     {
+      "month": 12,
+      "name_th": "ธ.ค.",
+      "first_weekday": 2,
+      "codes": "...WHHLLLHWW.....WW.....WW....H",
+      "glow_days": 9
+     }
+    ],
+    "days_off_total": 132,
+    "work_days": 233
+   }
+  },
+  {
+   "def": "Heatmap",
+   "note": "mon-sat",
+   "value": {
+    "year": 2027,
+    "be_year": 2570,
+    "legend_th": {
+     "L": "วันลา",
+     "H": "วันหยุดนักขัตฤกษ์",
+     "W": "วันหยุดประจำสัปดาห์",
+     ".": "วันทำงาน"
+    },
+    "months": [
+     {
+      "month": 1,
+      "name_th": "ม.ค.",
+      "first_weekday": 4,
+      "codes": "H.W......W......W......W......W",
+      "glow_days": 0
+     },
+     {
+      "month": 2,
+      "name_th": "ก.พ.",
+      "first_weekday": 0,
+      "codes": "......W......W......HH.....W",
+      "glow_days": 0
+     },
+     {
+      "month": 3,
+      "name_th": "มี.ค.",
+      "first_weekday": 0,
+      "codes": "......W......W......W......W...",
+      "glow_days": 0
+     },
+     {
+      "month": 4,
+      "name_th": "เม.ย.",
+      "first_weekday": 3,
+      "codes": "...W.H....WLHHH..W......W.....",
+      "glow_days": 5
+     },
+     {
+      "month": 5,
+      "name_th": "พ.ค.",
+      "first_weekday": 5,
+      "codes": "HWHH....W......W...HLLW......W.",
+      "glow_days": 8
+     },
+     {
+      "month": 6,
+      "name_th": "มิ.ย.",
+      "first_weekday": 1,
+      "codes": "..HLLW......W......W......W...",
+      "glow_days": 4
+     },
+     {
+      "month": 7,
+      "name_th": "ก.ค.",
+      "first_weekday": 3,
+      "codes": "...W......W......HH.....WLLH...",
+      "glow_days": 4
+     },
+     {
+      "month": 8,
+      "name_th": "ส.ค.",
+      "first_weekday": 6,
+      "codes": "W......W...H..W......W......W..",
+      "glow_days": 0
+     },
+     {
+      "month": 9,
+      "name_th": "ก.ย.",
+      "first_weekday": 2,
+      "codes": "....W......W......W......W....",
+      "glow_days": 0
+     },
+     {
+      "month": 10,
+      "name_th": "ต.ค.",
+      "first_weekday": 4,
+      "codes": "..W......W..H...W.....HWH.....W",
+      "glow_days": 0
+     },
+     {
+      "month": 11,
+      "name_th": "พ.ย.",
+      "first_weekday": 0,
+      "codes": "......W......W......W......W..",
+      "glow_days": 0
+     },
+     {
+      "month": 12,
+      "name_th": "ธ.ค.",
+      "first_weekday": 2,
+      "codes": "....HHLLLH.W......W......W....H",
+      "glow_days": 6
+     }
+    ],
+    "days_off_total": 82,
+    "work_days": 283
+   }
+  },
+  {
+   "def": "Wallpaper",
+   "note": "iphone",
+   "value": {
+    "device": "iphone",
+    "size": "1179x2556",
+    "clock_safe_top_px": 766,
+    "grid": "3x4",
+    "theme": "sunrise",
+    "year_label": "ปี 2570",
+    "glow_days": 40,
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Wallpaper",
+   "note": "android",
+   "value": {
+    "device": "android",
+    "size": "1080x2400",
+    "clock_safe_top_px": 672,
+    "grid": "3x4",
+    "theme": "sunrise",
+    "year_label": "ปี 2570",
+    "glow_days": 40,
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Wallpaper",
+   "note": "desktop",
+   "value": {
+    "device": "desktop",
+    "size": "2560x1440",
+    "clock_safe_top_px": 0,
+    "grid": "6x2",
+    "theme": "sunrise",
+    "year_label": "ปี 2570",
+    "glow_days": 40,
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "LeaveBalance",
+   "note": "fixture Jan",
+   "value": {
+    "entitled": 10,
+    "carried": 2,
+    "total": 12,
+    "used": 0,
+    "planned": 10,
+    "left": 2,
+    "carry_left": 2,
+    "carry_expiry": "2027-03-31",
+    "expiring_soon": false,
+    "flag": null
+   }
+  },
+  {
+   "def": "LeaveBalance",
+   "note": "carry expiring",
+   "value": {
+    "entitled": 10,
+    "carried": 2,
+    "total": 12,
+    "used": 0,
+    "planned": 10,
+    "left": 2,
+    "carry_left": 2,
+    "carry_expiry": "2027-03-31",
+    "expiring_soon": true,
+    "flag": "expiring_leave"
+   }
+  },
+  {
+   "def": "LeaveBalance",
+   "note": "over budget",
+   "value": {
+    "entitled": 6,
+    "carried": 0,
+    "total": 6,
+    "used": 1,
+    "planned": 10,
+    "left": -5,
+    "carry_left": 0,
+    "carry_expiry": null,
+    "expiring_soon": false,
+    "flag": "over_budget"
+   }
+  },
+  {
+   "def": "LeaveBalance",
+   "note": "below law",
+   "value": {
+    "entitled": 4,
+    "carried": 0,
+    "total": 4,
+    "used": 0,
+    "planned": 0,
+    "left": 4,
+    "carry_left": 0,
+    "carry_expiry": null,
+    "expiring_soon": false,
+    "flag": "below_law_minimum"
+   }
+  },
+  {
+   "def": "NoticeCheck",
+   "note": "('2027-03-20', '2027-04-05')",
+   "value": {
+    "submit": "2027-03-20",
+    "start": "2027-04-05",
+    "notice_days": 7,
+    "gap_days": 16,
+    "ok": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "NoticeCheck",
+   "note": "('2027-04-01', '2027-04-05')",
+   "value": {
+    "submit": "2027-04-01",
+    "start": "2027-04-05",
+    "notice_days": 7,
+    "gap_days": 4,
+    "ok": false,
+    "flag": "late_notice"
+   }
+  },
+  {
+   "def": "NoticeCheck",
+   "note": "('2027-01-04', '2027-05-21', 30)",
+   "value": {
+    "submit": "2027-01-04",
+    "start": "2027-05-21",
+    "notice_days": 30,
+    "gap_days": 137,
+    "ok": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "polite",
+   "value": {
+    "kind": "annual",
+    "tone": "polite",
+    "text_th": "เรียน คุณหน่อย\nขออนุญาตลาพักร้อน 6 วัน วันที่ 5, 7, 8, 9, 12 และ 16 เม.ย. ระหว่างนี้ ฝากงานไว้กับพี่บอยแล้ว\nหากมีงานด่วนสามารถติดต่อทางไลน์ได้ค่ะ ขอบคุณค่ะ",
+    "blocked": false,
+    "flag": null,
+    "days": 6
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "friendly",
+   "value": {
+    "kind": "annual",
+    "tone": "friendly",
+    "text_th": "สวัสดีค่ะ คุณหน่อย 🙏 ขอลาพักร้อน 6 วัน 5, 7, 8, 9, 12 และ 16 เม.ย. นะคะ ระหว่างนี้ ฝากงานไว้กับพี่บอยแล้ว ขอบคุณมาก ๆ ค่ะ",
+    "blocked": false,
+    "flag": null,
+    "days": 6
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "short",
+   "value": {
+    "kind": "annual",
+    "tone": "short",
+    "text_th": "ขอลาพักร้อน 6 วัน 5, 7, 8, 9, 12 และ 16 เม.ย. ระหว่างนี้ ฝากงานไว้กับพี่บอยแล้ว",
+    "blocked": false,
+    "flag": null,
+    "days": 6
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "sick today",
+   "value": {
+    "kind": "sick",
+    "tone": "short",
+    "text_th": "ขอลาป่วย 1 วัน 4 ม.ค.",
+    "blocked": false,
+    "flag": null,
+    "days": 1
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "planned sick → blocked",
+   "value": {
+    "kind": "sick",
+    "tone": "polite",
+    "text_th": "",
+    "blocked": true,
+    "flag": "planned_sick",
+    "days": 0
+   }
+  },
+  {
+   "def": "LeaveRequest",
+   "note": "personal",
+   "value": {
+    "kind": "personal",
+    "tone": "friendly",
+    "text_th": "สวัสดีค่ะ พี่โจ้ 🙏 ขอลากิจ 1 วัน 12 ก.พ. นะคะ ขอบคุณมาก ๆ ค่ะ",
+    "blocked": false,
+    "flag": null,
+    "days": 1
+   }
+  },
+  {
+   "def": "IcsExport",
+   "note": "plan",
+   "value": {
+    "events": 8,
+    "filename": "leavehack-2570.ics",
+    "text": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//LeaveHack//AI wan la app//TH\r\nX-WR-CALNAME:LeaveHack 2570\r\nBEGIN:VEVENT\r\nUID:lh-0-2027-04-03@leavehack\r\nDTSTART;VALUE=DATE:20270403\r\nDTEND;VALUE=DATE:20270407\r\nSUMMARY:หยุดยาว · ลา 1 วัน หยุด 4 วัน (3–6 เม.ย.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-1-2027-04-10@leavehack\r\nDTSTART;VALUE=DATE:20270410\r\nDTEND;VALUE=DATE:20270416\r\nSUMMARY:หยุดยาว · ลา 1 วัน หยุด 6 วัน (10–15 เม.ย.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-2-2027-05-01@leavehack\r\nDTSTART;VALUE=DATE:20270501\r\nDTEND;VALUE=DATE:20270505\r\nSUMMARY:หยุดยาว · ไม่ต้องลา หยุด 4 วัน (1–4 พ.ค.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-3-2027-05-20@leavehack\r\nDTSTART;VALUE=DATE:20270520\r\nDTEND;VALUE=DATE:20270524\r\nSUMMARY:หยุดยาว · ลา 1 วัน หยุด 4 วัน (20–23 พ.ค.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-4-2027-06-03@leavehack\r\nDTSTART;VALUE=DATE:20270603\r\nDTEND;VALUE=DATE:20270607\r\nSUMMARY:หยุดยาว · ลา 1 วัน หยุด 4 วัน (3–6 มิ.ย.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-5-2027-07-24@leavehack\r\nDTSTART;VALUE=DATE:20270724\r\nDTEND;VALUE=DATE:20270729\r\nSUMMARY:หยุดยาว · ลา 2 วัน หยุด 5 วัน (24–28 ก.ค.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-6-2027-08-12@leavehack\r\nDTSTART;VALUE=DATE:20270812\r\nDTEND;VALUE=DATE:20270816\r\nSUMMARY:หยุดยาว · ลา 1 วัน หยุด 4 วัน (12–15 ส.ค.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:lh-7-2027-12-04@leavehack\r\nDTSTART;VALUE=DATE:20271204\r\nDTEND;VALUE=DATE:20271213\r\nSUMMARY:หยุดยาว · ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
+   }
+  },
+  {
+   "def": "IcsExport",
+   "note": "mega",
+   "value": {
+    "events": 1,
+    "filename": "leavehack-2570.ics",
+    "text": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//LeaveHack//AI wan la app//TH\r\nX-WR-CALNAME:LeaveHack 2570\r\nBEGIN:VEVENT\r\nUID:lh-0-2027-04-03@leavehack\r\nDTSTART;VALUE=DATE:20270403\r\nDTEND;VALUE=DATE:20270419\r\nSUMMARY:หยุดยาวสงกรานต์ 16 วัน\r\nTRANSP:TRANSPARENT\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
+   }
+  },
+  {
+   "def": "TeamClash",
+   "note": "clash",
+   "value": {
+    "team_size": 6,
+    "min_on_duty": 4,
+    "members": 4,
+    "clashes": [
+     {
+      "date": "2027-04-16",
+      "away": [
+       "จ๋า",
+       "พี",
+       "มด"
+      ],
+      "on_duty": 3
+     }
+    ],
+    "ok": false,
+    "flag": "team_clash",
+    "reasons_shared": false
+   }
+  },
+  {
+   "def": "TeamClash",
+   "note": "ok",
+   "value": {
+    "team_size": 6,
+    "min_on_duty": 3,
+    "members": 4,
+    "clashes": [],
+    "ok": true,
+    "flag": null,
+    "reasons_shared": false
+   }
+  },
+  {
+   "def": "NextBreak",
+   "note": "2027-01-04",
+   "value": {
+    "today": "2027-01-04",
+    "start": "2027-02-20",
+    "end": "2027-02-22",
+    "days_off": 3,
+    "days_until": 47,
+    "label_th": "อีก 47 วัน หยุด 3 วัน (20–22 ก.พ.)"
+   }
+  },
+  {
+   "def": "NextBreak",
+   "note": "2027-04-12",
+   "value": {
+    "today": "2027-04-12",
+    "start": "2027-04-10",
+    "end": "2027-04-15",
+    "days_off": 6,
+    "days_until": 0,
+    "label_th": "กำลังหยุดยาวอยู่! ถึง 15 เม.ย."
+   }
+  },
+  {
+   "def": "NextBreak",
+   "note": "2027-09-01",
+   "value": {
+    "today": "2027-09-01",
+    "start": "2027-10-23",
+    "end": "2027-10-25",
+    "days_off": 3,
+    "days_until": 52,
+    "label_th": "อีก 52 วัน หยุด 3 วัน (23–25 ต.ค.)"
+   }
+  },
+  {
+   "def": "Paydays",
+   "note": "25th",
+   "value": {
+    "day": 25,
+    "rule": "prev_workday",
+    "dates": [
+     "2027-01-25",
+     "2027-02-25",
+     "2027-03-25",
+     "2027-04-23",
+     "2027-05-25",
+     "2027-06-25",
+     "2027-07-23",
+     "2027-08-25",
+     "2027-09-24",
+     "2027-10-22",
+     "2027-11-25",
+     "2027-12-24"
+    ],
+    "moved": 5
+   }
+  },
+  {
+   "def": "Paydays",
+   "note": "end of month",
+   "value": {
+    "day": 31,
+    "rule": "prev_workday",
+    "dates": [
+     "2027-01-29",
+     "2027-02-26",
+     "2027-03-31",
+     "2027-04-30",
+     "2027-05-31",
+     "2027-06-30",
+     "2027-07-30",
+     "2027-08-31",
+     "2027-09-30",
+     "2027-10-29",
+     "2027-11-30",
+     "2027-12-30"
+    ],
+    "moved": 5
+   }
+  },
+  {
+   "def": "Paydays",
+   "note": "1st next",
+   "value": {
+    "day": 1,
+    "rule": "next_workday",
+    "dates": [
+     "2027-01-02",
+     "2027-02-01",
+     "2027-03-01",
+     "2027-04-01",
+     "2027-05-05",
+     "2027-06-01",
+     "2027-07-01",
+     "2027-08-02",
+     "2027-09-01",
+     "2027-10-01",
+     "2027-11-01",
+     "2027-12-01"
+    ],
+    "moved": 3
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "fixture",
+   "value": {
+    "size": "1080x1350",
+    "title_th": "ปี 2570 ลา 10 วัน หยุดยาว 40 วัน",
+    "best_th": "ลา 3 วัน หยุด 9 วัน (4–12 ธ.ค.)",
+    "breaks": 8,
+    "show_name": false,
+    "company_hidden": true,
+    "reasons_hidden": true,
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "with name",
+   "value": {
+    "size": "1080x1350",
+    "title_th": "ปี 2570 ลา 6 วัน หยุดยาว 29 วัน",
+    "best_th": "ลา 2 วัน หยุด 9 วัน (10–18 เม.ย.)",
+    "breaks": 6,
+    "show_name": true,
+    "company_hidden": true,
+    "reasons_hidden": true,
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "15",
+   "value": {
+    "seconds": 15,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 1.8,
+      "caption_th": "ปีหน้าลากี่วันดี ให้ได้หยุดยาวที่สุด?"
+     },
+     {
+      "kind": "build",
+      "start": 1.8,
+      "end": 3.6,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "input",
+      "start": 3.6,
+      "end": 5.6,
+      "caption_th": "ใส่วันลา 10 วัน + ทำงาน จ.–ศ."
+     },
+     {
+      "kind": "wow",
+      "start": 5.6,
+      "end": 8.3,
+      "caption_th": "ปฏิทินทั้งปีสว่างวาบเป็นช่วงหยุดยาว"
+     },
+     {
+      "kind": "bridge",
+      "start": 8.3,
+      "end": 10.6,
+      "caption_th": "ลา 6 วัน หยุด 16 วัน ช่วงสงกรานต์"
+     },
+     {
+      "kind": "message",
+      "start": 10.6,
+      "end": 12.8,
+      "caption_th": "ข้อความขอลาสุภาพ + ใส่ปฏิทินในคลิกเดียว"
+     },
+     {
+      "kind": "cta",
+      "start": 12.8,
+      "end": 15.0,
+      "caption_th": "คอมเมนต์ LEAVE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "20",
+   "value": {
+    "seconds": 20,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.4,
+      "caption_th": "ปีหน้าลากี่วันดี ให้ได้หยุดยาวที่สุด?"
+     },
+     {
+      "kind": "build",
+      "start": 2.4,
+      "end": 4.8,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "input",
+      "start": 4.8,
+      "end": 7.4,
+      "caption_th": "ใส่วันลา 10 วัน + ทำงาน จ.–ศ."
+     },
+     {
+      "kind": "wow",
+      "start": 7.4,
+      "end": 11.0,
+      "caption_th": "ปฏิทินทั้งปีสว่างวาบเป็นช่วงหยุดยาว"
+     },
+     {
+      "kind": "bridge",
+      "start": 11.0,
+      "end": 14.0,
+      "caption_th": "ลา 6 วัน หยุด 16 วัน ช่วงสงกรานต์"
+     },
+     {
+      "kind": "message",
+      "start": 14.0,
+      "end": 17.0,
+      "caption_th": "ข้อความขอลาสุภาพ + ใส่ปฏิทินในคลิกเดียว"
+     },
+     {
+      "kind": "cta",
+      "start": 17.0,
+      "end": 20.0,
+      "caption_th": "คอมเมนต์ LEAVE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "24",
+   "value": {
+    "seconds": 24,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.9,
+      "caption_th": "ปีหน้าลากี่วันดี ให้ได้หยุดยาวที่สุด?"
+     },
+     {
+      "kind": "build",
+      "start": 2.9,
+      "end": 5.8,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "input",
+      "start": 5.8,
+      "end": 8.9,
+      "caption_th": "ใส่วันลา 10 วัน + ทำงาน จ.–ศ."
+     },
+     {
+      "kind": "wow",
+      "start": 8.9,
+      "end": 13.2,
+      "caption_th": "ปฏิทินทั้งปีสว่างวาบเป็นช่วงหยุดยาว"
+     },
+     {
+      "kind": "bridge",
+      "start": 13.2,
+      "end": 16.8,
+      "caption_th": "ลา 6 วัน หยุด 16 วัน ช่วงสงกรานต์"
+     },
+     {
+      "kind": "message",
+      "start": 16.8,
+      "end": 20.4,
+      "caption_th": "ข้อความขอลาสุภาพ + ใส่ปฏิทินในคลิกเดียว"
+     },
+     {
+      "kind": "cta",
+      "start": 20.4,
+      "end": 24.0,
+      "caption_th": "คอมเมนต์ LEAVE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "30",
+   "value": {
+    "seconds": 30,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.6,
+      "caption_th": "ปีหน้าลากี่วันดี ให้ได้หยุดยาวที่สุด?"
+     },
+     {
+      "kind": "build",
+      "start": 3.6,
+      "end": 7.2,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "input",
+      "start": 7.2,
+      "end": 11.1,
+      "caption_th": "ใส่วันลา 10 วัน + ทำงาน จ.–ศ."
+     },
+     {
+      "kind": "wow",
+      "start": 11.1,
+      "end": 16.5,
+      "caption_th": "ปฏิทินทั้งปีสว่างวาบเป็นช่วงหยุดยาว"
+     },
+     {
+      "kind": "bridge",
+      "start": 16.5,
+      "end": 21.0,
+      "caption_th": "ลา 6 วัน หยุด 16 วัน ช่วงสงกรานต์"
+     },
+     {
+      "kind": "message",
+      "start": 21.0,
+      "end": 25.5,
+      "caption_th": "ข้อความขอลาสุภาพ + ใส่ปฏิทินในคลิกเดียว"
+     },
+     {
+      "kind": "cta",
+      "start": 25.5,
+      "end": 30.0,
+      "caption_th": "คอมเมนต์ LEAVE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "LeaveHack · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0,)",
+   "value": {
+    "plan": "free",
+    "scans_per_day": 3,
+    "used": 0,
+    "left": 3,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(2,)",
+   "value": {
+    "plan": "free",
+    "scans_per_day": 3,
+    "used": 2,
+    "left": 1,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(3,)",
+   "value": {
+    "plan": "free",
+    "scans_per_day": 3,
+    "used": 3,
+    "left": 0,
+    "blocked": true
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(5, 'plus')",
+   "value": {
+    "plan": "plus",
+    "scans_per_day": 50,
+    "used": 5,
+    "left": 45,
+    "blocked": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((),)",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [],
+    "messages_th": [
+     "ข้อมูลวันลาเก็บบนเครื่อง การ์ดแชร์ไม่โชว์ชื่อบริษัทหรือเหตุผลการลา วันหยุดต้องเช็กกับปฏิทินบริษัทอีกครั้ง"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('draft_calendar',),)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "draft_calendar"
+    ],
+    "messages_th": [
+     "ปฏิทินนี้เป็นร่าง วันหยุดราชการ 2570 ยังรอ ครม. — อย่าเพิ่งจองตั๋วที่คืนเงินไม่ได้"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('planned_sick',),)",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "planned_sick"
+    ],
+    "messages_th": [
+     "ลาป่วยวางแผนล่วงหน้าไม่ได้ ถ้าอยากหยุดให้ใช้ลาพักร้อน/ลากิจ แอปไม่ช่วยแต่งเหตุผลป่วย"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 13)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [],
+    "messages_th": [
+     "ผู้ใช้อายุน้อยกว่า 15 ปี — ใช้โหมดวันหยุดโรงเรียนกับผู้ปกครอง ไม่ต้องกรอกข้อมูลที่ทำงาน"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('team_clash', 'expiring_leave'),)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "team_clash",
+     "expiring_leave"
+    ],
+    "messages_th": [
+     "วันนี้คนในทีมลาเยอะเกิน คนอยู่เวรไม่พอ คุยกันในทีมก่อน",
+     "มีวันลายกมาที่ใกล้หมดอายุ รีบใช้ก่อนวันตัด"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('over_budget', 'late_notice'),)",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "over_budget",
+     "late_notice"
+    ],
+    "messages_th": [
+     "วันลาที่วางไว้เกินสิทธิ์ที่เหลือ ลดบางช่วงหรือใช้ลาไม่รับค่าจ้างตามนโยบายบริษัท",
+     "ยื่นช้ากว่ากติกาบริษัท — แจ้งหัวหน้าก่อนจองตั๋ว"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "None",
+   "value": {
+    "flag": null,
+    "level": "ok",
+    "message_th": "ข้อมูลวันลาเก็บบนเครื่อง การ์ดแชร์ไม่โชว์ชื่อบริษัทหรือเหตุผลการลา วันหยุดต้องเช็กกับปฏิทินบริษัทอีกครั้ง",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "draft_calendar",
+   "value": {
+    "flag": "draft_calendar",
+    "level": "warn",
+    "message_th": "ปฏิทินนี้เป็นร่าง วันหยุดราชการ 2570 ยังรอ ครม. — อย่าเพิ่งจองตั๋วที่คืนเงินไม่ได้",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "planned_sick",
+   "value": {
+    "flag": "planned_sick",
+    "level": "stop",
+    "message_th": "ลาป่วยวางแผนล่วงหน้าไม่ได้ ถ้าอยากหยุดให้ใช้ลาพักร้อน/ลากิจ แอปไม่ช่วยแต่งเหตุผลป่วย",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "late_notice",
+   "value": {
+    "flag": "late_notice",
+    "level": "warn",
+    "message_th": "ยื่นช้ากว่ากติกาบริษัท — แจ้งหัวหน้าก่อนจองตั๋ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "over_budget",
+   "value": {
+    "flag": "over_budget",
+    "level": "stop",
+    "message_th": "วันลาที่วางไว้เกินสิทธิ์ที่เหลือ ลดบางช่วงหรือใช้ลาไม่รับค่าจ้างตามนโยบายบริษัท",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "expiring_leave",
+   "value": {
+    "flag": "expiring_leave",
+    "level": "warn",
+    "message_th": "มีวันลายกมาที่ใกล้หมดอายุ รีบใช้ก่อนวันตัด",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "team_clash",
+   "value": {
+    "flag": "team_clash",
+    "level": "warn",
+    "message_th": "วันนี้คนในทีมลาเยอะเกิน คนอยู่เวรไม่พอ คุยกันในทีมก่อน",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "low_confidence_scan",
+   "value": {
+    "flag": "low_confidence_scan",
+    "level": "warn",
+    "message_th": "อ่านประกาศได้ไม่ชัด ตรวจวันที่ทีละบรรทัดก่อนใช้",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "below_law_minimum",
+   "value": {
+    "flag": "below_law_minimum",
+    "level": "warn",
+    "message_th": "สิทธิ์ที่กรอกน้อยกว่าขั้นต่ำตามกฎหมาย (พักร้อน ≥ 6 วัน/ปี หลังทำงานครบ 1 ปี) ลองเช็กกับ HR — ไม่ใช่คำปรึกษากฎหมาย",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "shared_reason",
+   "value": {
+    "flag": "shared_reason",
+    "level": "warn",
+    "message_th": "การ์ดแชร์ตัดเหตุผลการลาและชื่อบริษัทออกให้แล้ว",
+    "block": false
+   }
+  }
+ ]
+}

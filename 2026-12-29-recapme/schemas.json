@@ -1,0 +1,1342 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/arm-haha/ai-wanla-app/2026-12-29-recapme/schemas.json",
+ "title": "RecapMe",
+ "$defs": {
+  "User": {
+   "type": "object",
+   "required": [
+    "id",
+    "name_th",
+    "name_en",
+    "age",
+    "city_th"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "age": {
+     "type": "integer",
+     "minimum": 8,
+     "maximum": 120
+    },
+    "city_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Category": {
+   "type": "object",
+   "required": [
+    "key",
+    "name_th",
+    "name_en",
+    "emoji"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "AiPhotoTag": {
+   "type": "object",
+   "required": [
+    "category",
+    "sensitive",
+    "faces",
+    "others_faces",
+    "smile",
+    "sharp",
+    "exposure",
+    "kid_present",
+    "confidence"
+   ],
+   "properties": {
+    "category": {
+     "enum": [
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    },
+    "sensitive": {
+     "enum": [
+      null,
+      "slip",
+      "id_card",
+      "document",
+      "chat",
+      "medical",
+      "boarding_pass"
+     ]
+    },
+    "faces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "others_faces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "smile": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "sharp": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "exposure": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "kid_present": {
+     "type": "boolean"
+    },
+    "confidence": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "PhotoMeta": {
+   "type": "object",
+   "required": [
+    "id",
+    "taken",
+    "kind",
+    "category",
+    "province_th",
+    "gps",
+    "sensitive",
+    "faces",
+    "others_faces",
+    "sharp",
+    "exposure",
+    "smile",
+    "size_mb",
+    "hash"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "taken": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?$"
+    },
+    "kind": {
+     "enum": [
+      "photo",
+      "video",
+      "screenshot"
+     ]
+    },
+    "category": {
+     "enum": [
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    },
+    "province_th": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "gps": {
+     "type": "boolean"
+    },
+    "sensitive": {
+     "enum": [
+      null,
+      "slip",
+      "id_card",
+      "document",
+      "chat",
+      "medical",
+      "boarding_pass"
+     ]
+    },
+    "faces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "others_faces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "sharp": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "exposure": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "smile": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "size_mb": {
+     "type": "number",
+     "minimum": 0
+    },
+    "hash": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "LibraryScan": {
+   "type": "object",
+   "required": [
+    "year",
+    "be_year",
+    "total",
+    "kept",
+    "excluded",
+    "flag"
+   ],
+   "properties": {
+    "year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "be_year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "total": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "kept": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "excluded": {
+     "type": "object",
+     "required": [
+      "other_year",
+      "sensitive",
+      "screenshot"
+     ],
+     "properties": {
+      "other_year": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "sensitive": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "screenshot": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "additionalProperties": false
+    },
+    "flag": {
+     "enum": [
+      null,
+      "sensitive_excluded"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "YearStats": {
+   "type": "object",
+   "required": [
+    "year",
+    "be_year",
+    "photos",
+    "videos",
+    "total",
+    "per_month",
+    "busiest_month",
+    "quietest_month",
+    "days_with_photos",
+    "top_day",
+    "top_day_count",
+    "longest_streak",
+    "streak_start",
+    "categories",
+    "provinces",
+    "top_provinces",
+    "night_share",
+    "weekend_share",
+    "excluded",
+    "enough",
+    "flag"
+   ],
+   "properties": {
+    "year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "be_year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "photos": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "videos": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "total": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "per_month": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "minItems": 12,
+     "maxItems": 12
+    },
+    "busiest_month": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "quietest_month": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "days_with_photos": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "top_day": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "top_day_count": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "longest_streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "streak_start": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "categories": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "key",
+       "name_th",
+       "count",
+       "share"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "food",
+         "cafe",
+         "travel",
+         "pet",
+         "friends",
+         "family",
+         "selfie",
+         "nature",
+         "sport"
+        ]
+       },
+       "name_th": {
+        "type": "string"
+       },
+       "count": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "share": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "provinces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "top_provinces": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "night_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "weekend_share": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "excluded": {
+     "type": "object",
+     "required": [
+      "other_year",
+      "sensitive",
+      "screenshot"
+     ],
+     "properties": {
+      "other_year": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "sensitive": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "screenshot": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "additionalProperties": false
+    },
+    "enough": {
+     "type": "boolean"
+    },
+    "flag": {
+     "enum": [
+      null,
+      "no_photos"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "Persona": {
+   "type": "object",
+   "required": [
+    "key",
+    "title_th",
+    "title_en",
+    "emoji",
+    "reason_th",
+    "runner_up"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      null,
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "title_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "reason_th": {
+     "type": "string"
+    },
+    "runner_up": {
+     "enum": [
+      null,
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "MomentPick": {
+   "type": "object",
+   "required": [
+    "month",
+    "month_th",
+    "photo_id",
+    "score",
+    "category",
+    "date",
+    "faces_to_blur",
+    "empty"
+   ],
+   "properties": {
+    "month": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "month_th": {
+     "enum": [
+      "ม.ค.",
+      "ก.พ.",
+      "มี.ค.",
+      "เม.ย.",
+      "พ.ค.",
+      "มิ.ย.",
+      "ก.ค.",
+      "ส.ค.",
+      "ก.ย.",
+      "ต.ค.",
+      "พ.ย.",
+      "ธ.ค."
+     ]
+    },
+    "photo_id": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "score": {
+     "type": "number",
+     "minimum": 0
+    },
+    "category": {
+     "enum": [
+      null,
+      "food",
+      "cafe",
+      "travel",
+      "pet",
+      "friends",
+      "family",
+      "selfie",
+      "nature",
+      "sport"
+     ]
+    },
+    "date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "faces_to_blur": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "empty": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "TopMoments": {
+   "type": "object",
+   "required": [
+    "year",
+    "picks",
+    "filled",
+    "empty_months"
+   ],
+   "properties": {
+    "year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "picks": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/MomentPick"
+     },
+     "minItems": 12
+    },
+    "filled": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "empty_months": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "Collage": {
+   "type": "object",
+   "required": [
+    "layout",
+    "size",
+    "slots",
+    "title_th",
+    "watermark"
+   ],
+   "properties": {
+    "layout": {
+     "enum": [
+      "3x4",
+      "4x3",
+      "2x6"
+     ]
+    },
+    "size": {
+     "type": "string"
+    },
+    "slots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "month",
+       "photo_id",
+       "x",
+       "y",
+       "w",
+       "h",
+       "label_th",
+       "placeholder"
+      ],
+      "properties": {
+       "month": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12
+       },
+       "photo_id": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "x": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "y": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "w": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "h": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "label_th": {
+        "type": "string"
+       },
+       "placeholder": {
+        "type": "boolean"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 12,
+     "maxItems": 12
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "StorySlides": {
+   "type": "object",
+   "required": [
+    "slides",
+    "count",
+    "seconds",
+    "watermark"
+   ],
+   "properties": {
+    "slides": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "index",
+       "kind",
+       "headline_th",
+       "number",
+       "seconds",
+       "size"
+      ],
+      "properties": {
+       "index": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "kind": {
+        "enum": [
+         "intro",
+         "total",
+         "busiest",
+         "streak",
+         "top_category",
+         "places",
+         "persona",
+         "top12",
+         "outro"
+        ]
+       },
+       "headline_th": {
+        "type": "string"
+       },
+       "number": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "seconds": {
+        "type": "number",
+        "minimum": 0
+       },
+       "size": {
+        "const": "1080x1920"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 5
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "seconds": {
+     "type": "number",
+     "minimum": 0
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Cleanup": {
+   "type": "object",
+   "required": [
+    "duplicate_groups",
+    "duplicates",
+    "blurry",
+    "old_screenshots",
+    "big_videos",
+    "free_mb",
+    "free_gb",
+    "big_video_mb",
+    "auto_delete",
+    "action",
+    "flag"
+   ],
+   "properties": {
+    "duplicate_groups": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "keep",
+       "remove"
+      ],
+      "properties": {
+       "keep": {
+        "type": "string"
+       },
+       "remove": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        },
+        "minItems": 1
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "duplicates": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "blurry": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "old_screenshots": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "big_videos": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "free_mb": {
+     "type": "number",
+     "minimum": 0
+    },
+    "free_gb": {
+     "type": "number",
+     "minimum": 0
+    },
+    "big_video_mb": {
+     "type": "number",
+     "minimum": 0
+    },
+    "auto_delete": {
+     "const": false
+    },
+    "action": {
+     "const": "review"
+    },
+    "flag": {
+     "const": "delete_confirm"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PrivacyShield": {
+   "type": "object",
+   "required": [
+    "items",
+    "strip_gps",
+    "location_level",
+    "faces_to_blur",
+    "sensitive_shared",
+    "flags",
+    "share_ready"
+   ],
+   "properties": {
+    "items": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "strip_gps": {
+     "const": true
+    },
+    "location_level": {
+     "const": "province"
+    },
+    "faces_to_blur": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "sensitive_shared": {
+     "const": 0
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "sensitive_excluded",
+       "others_faces",
+       "location_precise",
+       "minor_in_photo",
+       "delete_confirm",
+       "no_photos",
+       "under_age",
+       "no_consent_card"
+      ]
+     }
+    },
+    "share_ready": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PeopleCard": {
+   "type": "object",
+   "required": [
+    "label_th",
+    "photos",
+    "first",
+    "last",
+    "line_th",
+    "show_faces",
+    "flag",
+    "watermark"
+   ],
+   "properties": {
+    "label_th": {
+     "type": "string"
+    },
+    "photos": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "first": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "last": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "line_th": {
+     "type": "string"
+    },
+    "show_faces": {
+     "type": "boolean"
+    },
+    "flag": {
+     "enum": [
+      null,
+      "no_consent_card"
+     ]
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "YearVsYear": {
+   "type": "object",
+   "required": [
+    "year",
+    "prev_year",
+    "total_delta",
+    "total_pct",
+    "provinces_delta",
+    "streak_delta",
+    "top_changed",
+    "line_th"
+   ],
+   "properties": {
+    "year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "prev_year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "total_delta": {
+     "type": "integer"
+    },
+    "total_pct": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "provinces_delta": {
+     "type": "integer"
+    },
+    "streak_delta": {
+     "type": "integer"
+    },
+    "top_changed": {
+     "type": "boolean"
+    },
+    "line_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "OnThisDay": {
+   "type": "object",
+   "required": [
+    "today",
+    "target",
+    "photo_ids",
+    "count",
+    "notify",
+    "line_th"
+   ],
+   "properties": {
+    "today": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "target": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "photo_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 3
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "notify": {
+     "type": "boolean"
+    },
+    "line_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "CaptionFacts": {
+   "type": "object",
+   "required": [
+    "be_year",
+    "total",
+    "busiest_th",
+    "streak",
+    "provinces",
+    "persona_th",
+    "top_th"
+   ],
+   "properties": {
+    "be_year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "total": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "busiest_th": {
+     "enum": [
+      "มกราคม",
+      "กุมภาพันธ์",
+      "มีนาคม",
+      "เมษายน",
+      "พฤษภาคม",
+      "มิถุนายน",
+      "กรกฎาคม",
+      "สิงหาคม",
+      "กันยายน",
+      "ตุลาคม",
+      "พฤศจิกายน",
+      "ธันวาคม"
+     ]
+    },
+    "streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "provinces": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "persona_th": {
+     "type": "string"
+    },
+    "top_th": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "ShareCard": {
+   "type": "object",
+   "required": [
+    "kind",
+    "size",
+    "title_th",
+    "gps_stripped",
+    "faces_blurred",
+    "sensitive_hidden",
+    "watermark"
+   ],
+   "properties": {
+    "kind": {
+     "enum": [
+      "summary",
+      "top12",
+      "persona"
+     ]
+    },
+    "size": {
+     "enum": [
+      "1080x1350",
+      "1080x1920"
+     ]
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "gps_stripped": {
+     "const": true
+    },
+    "faces_blurred": {
+     "const": true
+    },
+    "sensitive_hidden": {
+     "const": true
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ReelPlan": {
+   "type": "object",
+   "required": [
+    "seconds",
+    "ratio",
+    "bpm",
+    "shots",
+    "watermark"
+   ],
+   "properties": {
+    "seconds": {
+     "type": "integer",
+     "minimum": 15,
+     "maximum": 30
+    },
+    "ratio": {
+     "const": "9:16"
+    },
+    "bpm": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "shots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "kind",
+       "start",
+       "end",
+       "caption_th"
+      ],
+      "properties": {
+       "kind": {
+        "enum": [
+         "hook",
+         "build",
+         "scan",
+         "wow",
+         "persona",
+         "top12",
+         "cta"
+        ]
+       },
+       "start": {
+        "type": "number",
+        "minimum": 0
+       },
+       "end": {
+        "type": "number"
+       },
+       "caption_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 3
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Quota": {
+   "type": "object",
+   "required": [
+    "plan",
+    "recaps_per_day",
+    "used",
+    "left",
+    "blocked"
+   ],
+   "properties": {
+    "plan": {
+     "enum": [
+      "free",
+      "plus"
+     ]
+    },
+    "recaps_per_day": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "used": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "left": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "blocked": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PrivacyCheck": {
+   "type": "object",
+   "required": [
+    "allowed",
+    "level",
+    "flags",
+    "messages_th",
+    "share_allowed"
+   ],
+   "properties": {
+    "allowed": {
+     "type": "boolean"
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "sensitive_excluded",
+       "others_faces",
+       "location_precise",
+       "minor_in_photo",
+       "delete_confirm",
+       "no_photos",
+       "under_age",
+       "no_consent_card"
+      ]
+     }
+    },
+    "messages_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1
+    },
+    "share_allowed": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "SafetyGuard": {
+   "type": "object",
+   "required": [
+    "flag",
+    "level",
+    "message_th",
+    "block"
+   ],
+   "properties": {
+    "flag": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "message_th": {
+     "type": "string"
+    },
+    "block": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  }
+ }
+}
