@@ -1,0 +1,3729 @@
+{
+ "examples": [
+  {
+   "def": "User",
+   "note": "Mind",
+   "value": {
+    "id": "u_mind",
+    "name_th": "มายด์",
+    "name_en": "Mind",
+    "age": 24,
+    "city_th": "นนทบุรี",
+    "skill": 1,
+    "tools": [
+     "scissors",
+     "needle",
+     "chalk"
+    ]
+   }
+  },
+  {
+   "def": "User",
+   "note": "Noi",
+   "value": {
+    "id": "u_noi",
+    "name_th": "แม่น้อย",
+    "name_en": "Noi",
+    "age": 46,
+    "city_th": "ขอนแก่น",
+    "skill": 3,
+    "tools": [
+     "scissors",
+     "needle",
+     "machine",
+     "pins",
+     "iron"
+    ]
+   }
+  },
+  {
+   "def": "User",
+   "note": "Pun",
+   "value": {
+    "id": "u_pun",
+    "name_th": "ปั้น",
+    "name_en": "Pun",
+    "age": 11,
+    "city_th": "นนทบุรี",
+    "skill": 1,
+    "tools": [
+     "scissors"
+    ]
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "tshirt",
+   "value": {
+    "key": "tshirt",
+    "name_th": "เสื้อยืด",
+    "name_en": "T-shirt",
+    "emoji": "👕",
+    "panel_w_cm": 50,
+    "panel_h_cm": 70,
+    "panels": 2,
+    "weight_kg": 0.18
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "jeans",
+   "value": {
+    "key": "jeans",
+    "name_th": "กางเกงยีนส์",
+    "name_en": "Jeans",
+    "emoji": "👖",
+    "panel_w_cm": 30,
+    "panel_h_cm": 100,
+    "panels": 4,
+    "weight_kg": 0.6
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "shirt",
+   "value": {
+    "key": "shirt",
+    "name_th": "เสื้อเชิ้ต",
+    "name_en": "Shirt",
+    "emoji": "👔",
+    "panel_w_cm": 55,
+    "panel_h_cm": 75,
+    "panels": 2,
+    "weight_kg": 0.25
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "dress",
+   "value": {
+    "key": "dress",
+    "name_th": "เดรส",
+    "name_en": "Dress",
+    "emoji": "👗",
+    "panel_w_cm": 50,
+    "panel_h_cm": 100,
+    "panels": 2,
+    "weight_kg": 0.35
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "sweater",
+   "value": {
+    "key": "sweater",
+    "name_th": "สเวตเตอร์/ไหมพรม",
+    "name_en": "Sweater",
+    "emoji": "🧶",
+    "panel_w_cm": 55,
+    "panel_h_cm": 65,
+    "panels": 2,
+    "weight_kg": 0.5
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "towel",
+   "value": {
+    "key": "towel",
+    "name_th": "ผ้าขนหนู",
+    "name_en": "Towel",
+    "emoji": "🧺",
+    "panel_w_cm": 70,
+    "panel_h_cm": 140,
+    "panels": 1,
+    "weight_kg": 0.4
+   }
+  },
+  {
+   "def": "Garment",
+   "note": "sarong",
+   "value": {
+    "key": "sarong",
+    "name_th": "ผ้าถุง/ผ้าซิ่น",
+    "name_en": "Sarong",
+    "emoji": "🧣",
+    "panel_w_cm": 100,
+    "panel_h_cm": 180,
+    "panels": 1,
+    "weight_kg": 0.3
+   }
+  },
+  {
+   "def": "Project",
+   "note": "tote_bag",
+   "value": {
+    "key": "tote_bag",
+    "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+    "name_en": "No-sew T-shirt tote",
+    "emoji": "🛍️",
+    "garments": [
+     "tshirt"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 15,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 199,
+    "pieces": [
+     {
+      "name_th": "หน้า-หลังถุง",
+      "w_cm": 48,
+      "h_cm": 60,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดแขนและคอเสื้อออกตามเส้นชอล์ก",
+     "พลิกกลับด้าน ตัดชายเสื้อเป็นริ้วยาว 8 ซม.",
+     "มัดริ้วหน้า-หลังเป็นคู่ ๆ ให้แน่น",
+     "พลิกกลับ ได้ถุงผ้าพร้อมใช้"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "crop_top",
+   "value": {
+    "key": "crop_top",
+    "name_th": "เสื้อครอปทรงใหม่",
+    "name_en": "Crop top",
+    "emoji": "✂️",
+    "garments": [
+     "tshirt"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 10,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 199,
+    "pieces": [
+     {
+      "name_th": "หน้า-หลัง",
+      "w_cm": 50,
+      "h_cm": 45,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "chalk"
+    ],
+    "steps_th": [
+     "ใส่เสื้อแล้วทำเครื่องหมายความยาวที่ชอบ",
+     "ถอดออก วางเรียบ ตัดตามเส้นโค้ง",
+     "ดึงขอบผ้าเบา ๆ ให้ม้วนเป็นขอบสวย"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "scrunchie",
+   "value": {
+    "key": "scrunchie",
+    "name_th": "ยางรัดผมผ้า",
+    "name_en": "Scrunchie",
+    "emoji": "🎀",
+    "garments": [
+     "tshirt",
+     "shirt",
+     "dress",
+     "sarong"
+    ],
+    "sew": "hand",
+    "skill": 1,
+    "minutes": 20,
+    "extra_cost_thb": 10,
+    "buy_new_thb": 59,
+    "pieces": [
+     {
+      "name_th": "แถบผ้า",
+      "w_cm": 50,
+      "h_cm": 10,
+      "qty": 1
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle"
+    ],
+    "steps_th": [
+     "ตัดแถบผ้า 50×10 ซม.",
+     "พับครึ่งเย็บด้านยาว แล้วกลับด้าน",
+     "ร้อยยางยืด มัดปม แล้วเย็บปิดปลาย"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "pillow_cover",
+   "value": {
+    "key": "pillow_cover",
+    "name_th": "ปลอกหมอนอิง",
+    "name_en": "Cushion cover",
+    "emoji": "🛋️",
+    "garments": [
+     "tshirt",
+     "shirt",
+     "sweater",
+     "sarong",
+     "dress"
+    ],
+    "sew": "hand",
+    "skill": 1,
+    "minutes": 40,
+    "extra_cost_thb": 20,
+    "buy_new_thb": 250,
+    "pieces": [
+     {
+      "name_th": "หน้า-หลัง",
+      "w_cm": 45,
+      "h_cm": 45,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle",
+     "pins"
+    ],
+    "steps_th": [
+     "ตัดผ้า 45×45 ซม. 2 ชิ้น (ใช้กระดุมเสื้อเชิ้ตเป็นช่องเปิดได้)",
+     "กลัดเข็มหมุดรอบด้าน ด้านถูกเข้าหากัน",
+     "เย็บรอบ เว้นช่องหรือใช้แนวกระดุม",
+     "กลับด้าน ใส่ไส้หมอน"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "denim_shorts",
+   "value": {
+    "key": "denim_shorts",
+    "name_th": "ยีนส์ขาสั้น",
+    "name_en": "Cut-off shorts",
+    "emoji": "🩳",
+    "garments": [
+     "jeans"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 15,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 450,
+    "pieces": [
+     {
+      "name_th": "ขากางเกง",
+      "w_cm": 30,
+      "h_cm": 45,
+      "qty": 4
+     }
+    ],
+    "tools": [
+     "scissors",
+     "chalk"
+    ],
+    "steps_th": [
+     "ใส่แล้ววัดความยาว + เผื่อ 3 ซม.",
+     "ตัดขาแรก แล้วพับเทียบตัดขาที่สองให้เท่ากัน",
+     "ซักหนึ่งรอบให้ขอบลุ่ยสวย"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "jeans_tote",
+   "value": {
+    "key": "jeans_tote",
+    "name_th": "กระเป๋ายีนส์",
+    "name_en": "Denim tote",
+    "emoji": "👜",
+    "garments": [
+     "jeans"
+    ],
+    "sew": "machine",
+    "skill": 2,
+    "minutes": 60,
+    "extra_cost_thb": 40,
+    "buy_new_thb": 390,
+    "pieces": [
+     {
+      "name_th": "ตัวกระเป๋า",
+      "w_cm": 30,
+      "h_cm": 40,
+      "qty": 4
+     },
+     {
+      "name_th": "สายสะพาย",
+      "w_cm": 8,
+      "h_cm": 60,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "machine",
+     "pins"
+    ],
+    "steps_th": [
+     "ตัดขากางเกงเป็นแผง 30×40 ซม. 4 แผง",
+     "เย็บต่อแผงเป็นหน้า-หลัง แล้วเย็บก้น",
+     "เย็บสายจากตะเข็บข้างขา",
+     "เย็บสายติดปากกระเป๋า + กระเป๋าหลังยีนส์เป็นช่องใส่ของ"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "apron",
+   "value": {
+    "key": "apron",
+    "name_th": "ผ้ากันเปื้อน",
+    "name_en": "Apron",
+    "emoji": "🍳",
+    "garments": [
+     "jeans",
+     "shirt"
+    ],
+    "sew": "machine",
+    "skill": 2,
+    "minutes": 50,
+    "extra_cost_thb": 30,
+    "buy_new_thb": 290,
+    "pieces": [
+     {
+      "name_th": "ตัวผ้า",
+      "w_cm": 30,
+      "h_cm": 60,
+      "qty": 2
+     },
+     {
+      "name_th": "สายผูก",
+      "w_cm": 6,
+      "h_cm": 80,
+      "qty": 1
+     }
+    ],
+    "tools": [
+     "scissors",
+     "machine"
+    ],
+    "steps_th": [
+     "ตัดแผงหน้า 2 ชิ้น เย็บต่อกลาง",
+     "พับขอบเย็บรอบ",
+     "เย็บสายผูกเอวและคล้องคอ"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "pet_toy",
+   "value": {
+    "key": "pet_toy",
+    "name_th": "เชือกถักของเล่นน้องหมาแมว",
+    "name_en": "Braided pet toy",
+    "emoji": "🐾",
+    "garments": [
+     "tshirt",
+     "towel",
+     "sweater"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 15,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 89,
+    "pieces": [
+     {
+      "name_th": "เส้นผ้า",
+      "w_cm": 5,
+      "h_cm": 40,
+      "qty": 6
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดเส้นผ้ากว้าง 5 ซม. 6 เส้น",
+     "มัดปมหัว ถักเปีย 3 เกลียว",
+     "มัดปมท้ายให้แน่น ตรวจไม่มีเศษหลุด"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "rag_set",
+   "value": {
+    "key": "rag_set",
+    "name_th": "ผ้าเช็ดอเนกประสงค์",
+    "name_en": "Cleaning rags",
+    "emoji": "🧽",
+    "garments": [
+     "towel",
+     "tshirt",
+     "shirt"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 5,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 60,
+    "pieces": [
+     {
+      "name_th": "ผ้าเช็ด",
+      "w_cm": 25,
+      "h_cm": 25,
+      "qty": 4
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดเป็นสี่เหลี่ยม 25×25 ซม.",
+     "แยกเก็บใส่กล่องข้างอ่างล้างจาน"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "headband",
+   "value": {
+    "key": "headband",
+    "name_th": "ที่คาดผมผ้า",
+    "name_en": "Twist headband",
+    "emoji": "🌸",
+    "garments": [
+     "tshirt",
+     "sarong",
+     "dress",
+     "shirt"
+    ],
+    "sew": "hand",
+    "skill": 1,
+    "minutes": 20,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 79,
+    "pieces": [
+     {
+      "name_th": "แถบผ้า",
+      "w_cm": 12,
+      "h_cm": 45,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle"
+    ],
+    "steps_th": [
+     "ตัดแถบ 12×45 ซม. 2 เส้น",
+     "ไขว้กันตรงกลางเป็นปมบิด",
+     "เย็บปลายเข้าหากันเป็นวง"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "plant_hanger",
+   "value": {
+    "key": "plant_hanger",
+    "name_th": "ที่แขวนกระถางต้นไม้",
+    "name_en": "Plant hanger",
+    "emoji": "🪴",
+    "garments": [
+     "tshirt"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 20,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 159,
+    "pieces": [
+     {
+      "name_th": "เส้นผ้า",
+      "w_cm": 4,
+      "h_cm": 60,
+      "qty": 8
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดเส้นผ้า 4 ซม. 8 เส้น ดึงให้ม้วน",
+     "มัดรวมปลายบน แบ่ง 4 คู่",
+     "ผูกปมตาข่าย 2 ชั้น",
+     "รวบปลายล่าง ใส่กระถาง"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "coaster_set",
+   "value": {
+    "key": "coaster_set",
+    "name_th": "ที่รองแก้ว 4 ชิ้น",
+    "name_en": "Coaster set",
+    "emoji": "☕",
+    "garments": [
+     "jeans",
+     "sweater"
+    ],
+    "sew": "hand",
+    "skill": 1,
+    "minutes": 30,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 120,
+    "pieces": [
+     {
+      "name_th": "แผ่นรอง",
+      "w_cm": 12,
+      "h_cm": 12,
+      "qty": 8
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle"
+    ],
+    "steps_th": [
+     "ตัด 12×12 ซม. 8 ชิ้น (ซ้อน 2 ชั้น)",
+     "เย็บรอบขอบด้วยด้นถอยหลัง",
+     "ตัดขอบให้ลุ่ยนิด ๆ"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "kid_dress",
+   "value": {
+    "key": "kid_dress",
+    "name_th": "เดรสเด็กจากเชิ้ตพ่อ",
+    "name_en": "Kid's dress from a shirt",
+    "emoji": "👧",
+    "garments": [
+     "shirt"
+    ],
+    "sew": "machine",
+    "skill": 3,
+    "minutes": 120,
+    "extra_cost_thb": 30,
+    "buy_new_thb": 390,
+    "pieces": [
+     {
+      "name_th": "ตัวเดรส",
+      "w_cm": 40,
+      "h_cm": 55,
+      "qty": 2
+     },
+     {
+      "name_th": "แขน",
+      "w_cm": 20,
+      "h_cm": 20,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "machine",
+     "pins",
+     "iron"
+    ],
+    "steps_th": [
+     "วางแพทเทิร์นเดรสเด็กบนตัวเสื้อ ให้แนวกระดุมอยู่ด้านหลัง",
+     "ตัดตัวเดรสและแขน",
+     "เย็บไหล่ ข้าง แขน",
+     "พับชายเย็บ รีดให้เรียบ"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "bucket_hat",
+   "value": {
+    "key": "bucket_hat",
+    "name_th": "หมวกบักเก็ต",
+    "name_en": "Bucket hat",
+    "emoji": "🧢",
+    "garments": [
+     "jeans",
+     "shirt",
+     "sarong"
+    ],
+    "sew": "machine",
+    "skill": 3,
+    "minutes": 90,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 350,
+    "pieces": [
+     {
+      "name_th": "ยอดหมวก",
+      "w_cm": 20,
+      "h_cm": 20,
+      "qty": 2
+     },
+     {
+      "name_th": "ข้างหมวก",
+      "w_cm": 10,
+      "h_cm": 30,
+      "qty": 4
+     },
+     {
+      "name_th": "ปีกหมวก",
+      "w_cm": 15,
+      "h_cm": 30,
+      "qty": 4
+     }
+    ],
+    "tools": [
+     "scissors",
+     "machine",
+     "pins",
+     "iron"
+    ],
+    "steps_th": [
+     "ตัดชิ้นส่วนตามแพทเทิร์น (ชั้นนอก + ซับใน)",
+     "เย็บข้างเป็นวง แล้วเย็บติดยอด",
+     "เย็บปีกเป็นวง ติดกับตัวหมวก",
+     "เย็บทับรอบปีกหลายแถวให้อยู่ทรง"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "cup_sleeve",
+   "value": {
+    "key": "cup_sleeve",
+    "name_th": "ปลอกแก้วกาแฟ",
+    "name_en": "Cup sleeve",
+    "emoji": "🥤",
+    "garments": [
+     "sweater",
+     "jeans"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 10,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 69,
+    "pieces": [
+     {
+      "name_th": "ปลอก",
+      "w_cm": 8,
+      "h_cm": 28,
+      "qty": 1
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดแถบ 8×28 ซม. (ใช้ขอบจั๊มแขนเสื้อได้เลย)",
+     "สวมแก้ววัดความพอดี ตัดส่วนเกิน"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "phone_pouch",
+   "value": {
+    "key": "phone_pouch",
+    "name_th": "ซองใส่มือถือ",
+    "name_en": "Phone pouch",
+    "emoji": "📱",
+    "garments": [
+     "jeans",
+     "sarong",
+     "dress"
+    ],
+    "sew": "hand",
+    "skill": 2,
+    "minutes": 40,
+    "extra_cost_thb": 15,
+    "buy_new_thb": 150,
+    "pieces": [
+     {
+      "name_th": "ตัวซอง",
+      "w_cm": 12,
+      "h_cm": 20,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle"
+    ],
+    "steps_th": [
+     "ตัด 12×20 ซม. 2 ชิ้น",
+     "เย็บ 3 ด้าน ด้านถูกเข้าหากัน",
+     "กลับด้าน พับขอบปาก ติดกระดุมแป๊ก"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "bandana",
+   "value": {
+    "key": "bandana",
+    "name_th": "ผ้าพันคอ/ผ้าโพกหัว",
+    "name_en": "Bandana",
+    "emoji": "🧣",
+    "garments": [
+     "sarong",
+     "dress",
+     "shirt"
+    ],
+    "sew": "none",
+    "skill": 1,
+    "minutes": 10,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 129,
+    "pieces": [
+     {
+      "name_th": "ผืนผ้า",
+      "w_cm": 50,
+      "h_cm": 50,
+      "qty": 1
+     }
+    ],
+    "tools": [
+     "scissors"
+    ],
+    "steps_th": [
+     "ตัดสี่เหลี่ยม 50×50 ซม.",
+     "ดึงเส้นด้ายขอบออกเป็นชายครุยสั้น ๆ"
+    ]
+   }
+  },
+  {
+   "def": "Project",
+   "note": "pet_bed",
+   "value": {
+    "key": "pet_bed",
+    "name_th": "ที่นอนน้องหมาแมว",
+    "name_en": "Pet bed",
+    "emoji": "🐱",
+    "garments": [
+     "sweater",
+     "towel"
+    ],
+    "sew": "hand",
+    "skill": 2,
+    "minutes": 60,
+    "extra_cost_thb": 0,
+    "buy_new_thb": 590,
+    "pieces": [
+     {
+      "name_th": "ตัวที่นอน",
+      "w_cm": 50,
+      "h_cm": 60,
+      "qty": 2
+     }
+    ],
+    "tools": [
+     "scissors",
+     "needle"
+    ],
+    "steps_th": [
+     "เย็บปิดคอและแขนเสื้อ",
+     "ยัดเศษผ้าเก่า/ไส้หมอนเข้าไปในแขนให้เป็นขอบ",
+     "ม้วนแขนมาเย็บติดกันเป็นวง",
+     "วางหมอนกลางเป็นเบาะนอน"
+    ]
+   }
+  },
+  {
+   "def": "AiGarmentTag",
+   "note": "tshirt worn",
+   "value": {
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "white",
+    "pattern": "event print",
+    "condition": "worn",
+    "stain": false,
+    "tear_pct": 0.0,
+    "logo": true,
+    "kids_size": false,
+    "person_in_photo": false,
+    "confidence": 0.92
+   }
+  },
+  {
+   "def": "AiGarmentTag",
+   "note": "jeans torn",
+   "value": {
+    "garment": "jeans",
+    "fiber": "denim",
+    "color_en": "black",
+    "pattern": "plain",
+    "condition": "torn",
+    "stain": false,
+    "tear_pct": 0.2,
+    "logo": false,
+    "kids_size": false,
+    "person_in_photo": false,
+    "confidence": 0.95
+   }
+  },
+  {
+   "def": "AiGarmentTag",
+   "note": "shirt stained",
+   "value": {
+    "garment": "shirt",
+    "fiber": "polyester",
+    "color_en": "white",
+    "pattern": "plain",
+    "condition": "stained",
+    "stain": true,
+    "tear_pct": 0.0,
+    "logo": false,
+    "kids_size": false,
+    "person_in_photo": false,
+    "confidence": 0.81
+   }
+  },
+  {
+   "def": "AiGarmentTag",
+   "note": "tshirt torn",
+   "value": {
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "grey",
+    "pattern": "plain",
+    "condition": "torn",
+    "stain": true,
+    "tear_pct": 0.7,
+    "logo": false,
+    "kids_size": false,
+    "person_in_photo": false,
+    "confidence": 0.77
+   }
+  },
+  {
+   "def": "AiGarmentTag",
+   "note": "jeans worn",
+   "value": {
+    "garment": "jeans",
+    "fiber": "denim",
+    "color_en": "light wash",
+    "pattern": "plain",
+    "condition": "worn",
+    "stain": false,
+    "tear_pct": 0.05,
+    "logo": false,
+    "kids_size": false,
+    "person_in_photo": true,
+    "confidence": 0.88
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i01",
+   "value": {
+    "id": "i01",
+    "label_th": "เสื้อยืดงานวิ่งปี 65",
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "white",
+    "pattern": "event print",
+    "condition": "worn",
+    "usable": 0.9,
+    "fits": true,
+    "last_worn_months": 14,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": true,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i02",
+   "value": {
+    "id": "i02",
+    "label_th": "ยีนส์ขาม้าตัวเล็กไป",
+    "garment": "jeans",
+    "fiber": "denim",
+    "color_en": "mid blue",
+    "pattern": "plain",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": false,
+    "last_worn_months": 20,
+    "resale_thb": 350,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i03",
+   "value": {
+    "id": "i03",
+    "label_th": "ยีนส์ดำเข่าขาด",
+    "garment": "jeans",
+    "fiber": "denim",
+    "color_en": "black",
+    "pattern": "plain",
+    "condition": "torn",
+    "usable": 0.5,
+    "fits": true,
+    "last_worn_months": 6,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i04",
+   "value": {
+    "id": "i04",
+    "label_th": "เชิ้ตลายสก๊อตของพ่อ",
+    "garment": "shirt",
+    "fiber": "cotton",
+    "color_en": "red plaid",
+    "pattern": "tartan",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": false,
+    "last_worn_months": 30,
+    "resale_thb": 0,
+    "sentimental": true,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i05",
+   "value": {
+    "id": "i05",
+    "label_th": "สเวตเตอร์เทาขุย",
+    "garment": "sweater",
+    "fiber": "blend",
+    "color_en": "heather grey",
+    "pattern": "cable knit",
+    "condition": "worn",
+    "usable": 0.9,
+    "fits": true,
+    "last_worn_months": 13,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i06",
+   "value": {
+    "id": "i06",
+    "label_th": "ผ้าขนหนูเก่าสีฟ้า",
+    "garment": "towel",
+    "fiber": "cotton",
+    "color_en": "sky blue",
+    "pattern": "plain",
+    "condition": "worn",
+    "usable": 0.9,
+    "fits": true,
+    "last_worn_months": 2,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i07",
+   "value": {
+    "id": "i07",
+    "label_th": "เดรสลายดอกใส่ทำงาน",
+    "garment": "dress",
+    "fiber": "polyester",
+    "color_en": "navy floral",
+    "pattern": "floral",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": true,
+    "last_worn_months": 3,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i08",
+   "value": {
+    "id": "i08",
+    "label_th": "เสื้อยืดวงดนตรีสีดำ",
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "black",
+    "pattern": "band print",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": true,
+    "last_worn_months": 2,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": true,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i09",
+   "value": {
+    "id": "i09",
+    "label_th": "ผ้าถุงลายไทยของยาย",
+    "garment": "sarong",
+    "fiber": "cotton",
+    "color_en": "indigo",
+    "pattern": "Thai ikat",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": false,
+    "last_worn_months": 36,
+    "resale_thb": 120,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i10",
+   "value": {
+    "id": "i10",
+    "label_th": "เสื้อยืดตอนเด็กไซซ์ S",
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "yellow",
+    "pattern": "plain",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": false,
+    "last_worn_months": 40,
+    "resale_thb": 60,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i11",
+   "value": {
+    "id": "i11",
+    "label_th": "เชิ้ตขาวทำงานเปื้อนหมึก",
+    "garment": "shirt",
+    "fiber": "polyester",
+    "color_en": "white",
+    "pattern": "plain",
+    "condition": "stained",
+    "usable": 0.6,
+    "fits": true,
+    "last_worn_months": 8,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i12",
+   "value": {
+    "id": "i12",
+    "label_th": "เสื้อยืดเทาขาดยับ",
+    "garment": "tshirt",
+    "fiber": "cotton",
+    "color_en": "grey",
+    "pattern": "plain",
+    "condition": "torn",
+    "usable": 0.15,
+    "fits": true,
+    "last_worn_months": 10,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i13",
+   "value": {
+    "id": "i13",
+    "label_th": "เดรสผ้าไหมป้ายแบรนด์",
+    "garment": "dress",
+    "fiber": "silk",
+    "color_en": "emerald",
+    "pattern": "plain",
+    "condition": "good",
+    "usable": 1.0,
+    "fits": false,
+    "last_worn_months": 18,
+    "resale_thb": 800,
+    "sentimental": false,
+    "logo": true,
+    "person_in_photo": false
+   }
+  },
+  {
+   "def": "ClosetItem",
+   "note": "i14",
+   "value": {
+    "id": "i14",
+    "label_th": "ยีนส์สีอ่อนซีด",
+    "garment": "jeans",
+    "fiber": "denim",
+    "color_en": "light wash",
+    "pattern": "plain",
+    "condition": "worn",
+    "usable": 0.9,
+    "fits": true,
+    "last_worn_months": 15,
+    "resale_thb": 0,
+    "sentimental": false,
+    "logo": false,
+    "person_in_photo": true
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i01 มายด์",
+   "value": {
+    "item_id": "i01",
+    "matches": [
+     {
+      "project": "tote_bag",
+      "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+      "emoji": "🛍️",
+      "score": 0.684,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "crop_top",
+      "name_th": "เสื้อครอปทรงใหม่",
+      "emoji": "✂️",
+      "score": 0.655,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.599,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     }
+    ],
+    "total_fit": 8,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": [
+     "brand_logo_resale"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i02 มายด์",
+   "value": {
+    "item_id": "i02",
+    "matches": [
+     {
+      "project": "denim_shorts",
+      "name_th": "ยีนส์ขาสั้น",
+      "emoji": "🩳",
+      "score": 0.759,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 450,
+      "save_thb": 450
+     },
+     {
+      "project": "coaster_set",
+      "name_th": "ที่รองแก้ว 4 ชิ้น",
+      "emoji": "☕",
+      "score": 0.437,
+      "minutes": 30,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 120,
+      "save_thb": 120
+     },
+     {
+      "project": "cup_sleeve",
+      "name_th": "ปลอกแก้วกาแฟ",
+      "emoji": "🥤",
+      "score": 0.429,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 69,
+      "save_thb": 69
+     }
+    ],
+    "total_fit": 3,
+    "skipped": {
+     "garment": 11,
+     "skill": 4,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i03 มายด์",
+   "value": {
+    "item_id": "i03",
+    "matches": [
+     {
+      "project": "denim_shorts",
+      "name_th": "ยีนส์ขาสั้น",
+      "emoji": "🩳",
+      "score": 0.849,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 450,
+      "save_thb": 450
+     },
+     {
+      "project": "coaster_set",
+      "name_th": "ที่รองแก้ว 4 ชิ้น",
+      "emoji": "☕",
+      "score": 0.456,
+      "minutes": 30,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 120,
+      "save_thb": 120
+     },
+     {
+      "project": "cup_sleeve",
+      "name_th": "ปลอกแก้วกาแฟ",
+      "emoji": "🥤",
+      "score": 0.433,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 69,
+      "save_thb": 69
+     }
+    ],
+    "total_fit": 3,
+    "skipped": {
+     "garment": 11,
+     "skill": 4,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i04 มายด์",
+   "value": {
+    "item_id": "i04",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.568,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "bandana",
+      "name_th": "ผ้าพันคอ/ผ้าโพกหัว",
+      "emoji": "🧣",
+      "score": 0.526,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 129,
+      "save_thb": 129
+     },
+     {
+      "project": "rag_set",
+      "name_th": "ผ้าเช็ดอเนกประสงค์",
+      "emoji": "🧽",
+      "score": 0.49,
+      "minutes": 5,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 60,
+      "save_thb": 60
+     }
+    ],
+    "total_fit": 5,
+    "skipped": {
+     "garment": 10,
+     "skill": 3,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": [
+     "sentimental_item"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i05 มายด์",
+   "value": {
+    "item_id": "i05",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.597,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "pet_toy",
+      "name_th": "เชือกถักของเล่นน้องหมาแมว",
+      "emoji": "🐾",
+      "score": 0.466,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 89,
+      "save_thb": 89
+     },
+     {
+      "project": "coaster_set",
+      "name_th": "ที่รองแก้ว 4 ชิ้น",
+      "emoji": "☕",
+      "score": 0.454,
+      "minutes": 30,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 120,
+      "save_thb": 120
+     }
+    ],
+    "total_fit": 4,
+    "skipped": {
+     "garment": 13,
+     "skill": 1,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i06 มายด์",
+   "value": {
+    "item_id": "i06",
+    "matches": [
+     {
+      "project": "rag_set",
+      "name_th": "ผ้าเช็ดอเนกประสงค์",
+      "emoji": "🧽",
+      "score": 0.486,
+      "minutes": 5,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 60,
+      "save_thb": 60
+     },
+     {
+      "project": "pet_toy",
+      "name_th": "เชือกถักของเล่นน้องหมาแมว",
+      "emoji": "🐾",
+      "score": 0.455,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 89,
+      "save_thb": 89
+     }
+    ],
+    "total_fit": 2,
+    "skipped": {
+     "garment": 15,
+     "skill": 1,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i07 มายด์",
+   "value": {
+    "item_id": "i07",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.551,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "bandana",
+      "name_th": "ผ้าพันคอ/ผ้าโพกหัว",
+      "emoji": "🧣",
+      "score": 0.515,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 129,
+      "save_thb": 129
+     },
+     {
+      "project": "headband",
+      "name_th": "ที่คาดผมผ้า",
+      "emoji": "🌸",
+      "score": 0.433,
+      "minutes": 20,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 79,
+      "save_thb": 79
+     }
+    ],
+    "total_fit": 4,
+    "skipped": {
+     "garment": 13,
+     "skill": 1,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i08 มายด์",
+   "value": {
+    "item_id": "i08",
+    "matches": [
+     {
+      "project": "tote_bag",
+      "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+      "emoji": "🛍️",
+      "score": 0.666,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "crop_top",
+      "name_th": "เสื้อครอปทรงใหม่",
+      "emoji": "✂️",
+      "score": 0.64,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.586,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     }
+    ],
+    "total_fit": 8,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": [
+     "brand_logo_resale"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i09 มายด์",
+   "value": {
+    "item_id": "i09",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.515,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "bandana",
+      "name_th": "ผ้าพันคอ/ผ้าโพกหัว",
+      "emoji": "🧣",
+      "score": 0.493,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 129,
+      "save_thb": 129
+     },
+     {
+      "project": "headband",
+      "name_th": "ที่คาดผมผ้า",
+      "emoji": "🌸",
+      "score": 0.423,
+      "minutes": 20,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 79,
+      "save_thb": 79
+     }
+    ],
+    "total_fit": 4,
+    "skipped": {
+     "garment": 12,
+     "skill": 2,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i10 มายด์",
+   "value": {
+    "item_id": "i10",
+    "matches": [
+     {
+      "project": "tote_bag",
+      "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+      "emoji": "🛍️",
+      "score": 0.666,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "crop_top",
+      "name_th": "เสื้อครอปทรงใหม่",
+      "emoji": "✂️",
+      "score": 0.64,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.586,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     }
+    ],
+    "total_fit": 8,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i11 มายด์",
+   "value": {
+    "item_id": "i11",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.634,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "rag_set",
+      "name_th": "ผ้าเช็ดอเนกประสงค์",
+      "emoji": "🧽",
+      "score": 0.531,
+      "minutes": 5,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 60,
+      "save_thb": 60
+     },
+     {
+      "project": "headband",
+      "name_th": "ที่คาดผมผ้า",
+      "emoji": "🌸",
+      "score": 0.455,
+      "minutes": 20,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 79,
+      "save_thb": 79
+     }
+    ],
+    "total_fit": 4,
+    "skipped": {
+     "garment": 10,
+     "skill": 3,
+     "tools": 0,
+     "fabric": 1
+    },
+    "flags": [
+     "stain_unknown"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i12 มายด์",
+   "value": {
+    "item_id": "i12",
+    "matches": [
+     {
+      "project": "scrunchie",
+      "name_th": "ยางรัดผมผ้า",
+      "emoji": "🎀",
+      "score": 0.491,
+      "minutes": 20,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 10,
+      "buy_new_thb": 59,
+      "save_thb": 49
+     }
+    ],
+    "total_fit": 1,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 7
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i13 มายด์",
+   "value": {
+    "item_id": "i13",
+    "matches": [
+     {
+      "project": "pillow_cover",
+      "name_th": "ปลอกหมอนอิง",
+      "emoji": "🛋️",
+      "score": 0.551,
+      "minutes": 40,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 20,
+      "buy_new_thb": 250,
+      "save_thb": 230
+     },
+     {
+      "project": "bandana",
+      "name_th": "ผ้าพันคอ/ผ้าโพกหัว",
+      "emoji": "🧣",
+      "score": 0.515,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 129,
+      "save_thb": 129
+     },
+     {
+      "project": "headband",
+      "name_th": "ที่คาดผมผ้า",
+      "emoji": "🌸",
+      "score": 0.433,
+      "minutes": 20,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 79,
+      "save_thb": 79
+     }
+    ],
+    "total_fit": 4,
+    "skipped": {
+     "garment": 13,
+     "skill": 1,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": [
+     "brand_logo_resale"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i14 มายด์",
+   "value": {
+    "item_id": "i14",
+    "matches": [
+     {
+      "project": "denim_shorts",
+      "name_th": "ยีนส์ขาสั้น",
+      "emoji": "🩳",
+      "score": 0.769,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 450,
+      "save_thb": 450
+     },
+     {
+      "project": "coaster_set",
+      "name_th": "ที่รองแก้ว 4 ชิ้น",
+      "emoji": "☕",
+      "score": 0.439,
+      "minutes": 30,
+      "sew": "hand",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 120,
+      "save_thb": 120
+     },
+     {
+      "project": "cup_sleeve",
+      "name_th": "ปลอกแก้วกาแฟ",
+      "emoji": "🥤",
+      "score": 0.429,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 69,
+      "save_thb": 69
+     }
+    ],
+    "total_fit": 3,
+    "skipped": {
+     "garment": 11,
+     "skill": 4,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i14 แม่น้อย (จักร)",
+   "value": {
+    "item_id": "i14",
+    "matches": [
+     {
+      "project": "denim_shorts",
+      "name_th": "ยีนส์ขาสั้น",
+      "emoji": "🩳",
+      "score": 0.709,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 450,
+      "save_thb": 450
+     },
+     {
+      "project": "jeans_tote",
+      "name_th": "กระเป๋ายีนส์",
+      "emoji": "👜",
+      "score": 0.555,
+      "minutes": 60,
+      "sew": "machine",
+      "skill": 2,
+      "cost_thb": 40,
+      "buy_new_thb": 390,
+      "save_thb": 350
+     },
+     {
+      "project": "bucket_hat",
+      "name_th": "หมวกบักเก็ต",
+      "emoji": "🧢",
+      "score": 0.516,
+      "minutes": 90,
+      "sew": "machine",
+      "skill": 3,
+      "cost_thb": 0,
+      "buy_new_thb": 350,
+      "save_thb": 350
+     }
+    ],
+    "total_fit": 7,
+    "skipped": {
+     "garment": 11,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 0
+    },
+    "flags": []
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "i01 no-sew",
+   "value": {
+    "item_id": "i01",
+    "matches": [
+     {
+      "project": "tote_bag",
+      "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+      "emoji": "🛍️",
+      "score": 0.684,
+      "minutes": 15,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "crop_top",
+      "name_th": "เสื้อครอปทรงใหม่",
+      "emoji": "✂️",
+      "score": 0.655,
+      "minutes": 10,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 199,
+      "save_thb": 199
+     },
+     {
+      "project": "plant_hanger",
+      "name_th": "ที่แขวนกระถางต้นไม้",
+      "emoji": "🪴",
+      "score": 0.525,
+      "minutes": 20,
+      "sew": "none",
+      "skill": 1,
+      "cost_thb": 0,
+      "buy_new_thb": 159,
+      "save_thb": 159
+     }
+    ],
+    "total_fit": 5,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 3,
+     "fabric": 0
+    },
+    "flags": [
+     "brand_logo_resale"
+    ]
+   }
+  },
+  {
+   "def": "MatchResult",
+   "note": "no match",
+   "value": {
+    "item_id": "i12",
+    "matches": [],
+    "total_fit": 0,
+    "skipped": {
+     "garment": 10,
+     "skill": 0,
+     "tools": 0,
+     "fabric": 8
+    },
+    "flags": [
+     "no_match"
+    ]
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 tote_bag",
+   "value": {
+    "project": "tote_bag",
+    "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+    "emoji": "🛍️",
+    "score": 0.684,
+    "minutes": 15,
+    "sew": "none",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 199,
+    "save_thb": 199
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 crop_top",
+   "value": {
+    "project": "crop_top",
+    "name_th": "เสื้อครอปทรงใหม่",
+    "emoji": "✂️",
+    "score": 0.655,
+    "minutes": 10,
+    "sew": "none",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 199,
+    "save_thb": 199
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 pillow_cover",
+   "value": {
+    "project": "pillow_cover",
+    "name_th": "ปลอกหมอนอิง",
+    "emoji": "🛋️",
+    "score": 0.599,
+    "minutes": 40,
+    "sew": "hand",
+    "skill": 1,
+    "cost_thb": 20,
+    "buy_new_thb": 250,
+    "save_thb": 230
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 plant_hanger",
+   "value": {
+    "project": "plant_hanger",
+    "name_th": "ที่แขวนกระถางต้นไม้",
+    "emoji": "🪴",
+    "score": 0.525,
+    "minutes": 20,
+    "sew": "none",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 159,
+    "save_thb": 159
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 rag_set",
+   "value": {
+    "project": "rag_set",
+    "name_th": "ผ้าเช็ดอเนกประสงค์",
+    "emoji": "🧽",
+    "score": 0.509,
+    "minutes": 5,
+    "sew": "none",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 60,
+    "save_thb": 60
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 pet_toy",
+   "value": {
+    "project": "pet_toy",
+    "name_th": "เชือกถักของเล่นน้องหมาแมว",
+    "emoji": "🐾",
+    "score": 0.466,
+    "minutes": 15,
+    "sew": "none",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 89,
+    "save_thb": 89
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 headband",
+   "value": {
+    "project": "headband",
+    "name_th": "ที่คาดผมผ้า",
+    "emoji": "🌸",
+    "score": 0.445,
+    "minutes": 20,
+    "sew": "hand",
+    "skill": 1,
+    "cost_thb": 0,
+    "buy_new_thb": 79,
+    "save_thb": 79
+   }
+  },
+  {
+   "def": "ProjectMatch",
+   "note": "i01 scrunchie",
+   "value": {
+    "project": "scrunchie",
+    "name_th": "ยางรัดผมผ้า",
+    "emoji": "🎀",
+    "score": 0.407,
+    "minutes": 20,
+    "sew": "hand",
+    "skill": 1,
+    "cost_thb": 10,
+    "buy_new_thb": 59,
+    "save_thb": 49
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i01 tote_bag",
+   "value": {
+    "item_id": "i01",
+    "project": "tote_bag",
+    "panel_cm": [
+     50,
+     63
+    ],
+    "panels": 2,
+    "pieces": [
+     {
+      "piece_th": "หน้า-หลังถุง",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 60,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.96,
+      "nh": 0.952
+     },
+     {
+      "piece_th": "หน้า-หลังถุง",
+      "panel": 1,
+      "x": 0,
+      "y": 0,
+      "w": 48,
+      "h": 60,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.96,
+      "nh": 0.952
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 6300,
+    "used_cm2": 5760,
+    "waste_pct": 8.6
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i01 crop_top",
+   "value": {
+    "item_id": "i01",
+    "project": "crop_top",
+    "panel_cm": [
+     50,
+     63
+    ],
+    "panels": 2,
+    "pieces": [
+     {
+      "piece_th": "หน้า-หลัง",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 50,
+      "h": 45,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.714
+     },
+     {
+      "piece_th": "หน้า-หลัง",
+      "panel": 1,
+      "x": 0,
+      "y": 0,
+      "w": 50,
+      "h": 45,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.714
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 6300,
+    "used_cm2": 4500,
+    "waste_pct": 28.6
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i14 jeans_tote",
+   "value": {
+    "item_id": "i14",
+    "project": "jeans_tote",
+    "panel_cm": [
+     30,
+     90
+    ],
+    "panels": 4,
+    "pieces": [
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.444
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 0,
+      "x": 0,
+      "y": 40,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.444,
+      "nw": 1.0,
+      "nh": 0.444
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 1,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.444
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 1,
+      "x": 0,
+      "y": 40,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.444,
+      "nw": 1.0,
+      "nh": 0.444
+     },
+     {
+      "piece_th": "สายสะพาย",
+      "panel": 2,
+      "x": 0,
+      "y": 0,
+      "w": 8,
+      "h": 60,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.267,
+      "nh": 0.667
+     },
+     {
+      "piece_th": "สายสะพาย",
+      "panel": 2,
+      "x": 8,
+      "y": 0,
+      "w": 8,
+      "h": 60,
+      "nx": 0.267,
+      "ny": 0.0,
+      "nw": 0.267,
+      "nh": 0.667
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 10800,
+    "used_cm2": 5760,
+    "waste_pct": 46.7
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i03 jeans_tote",
+   "value": {
+    "item_id": "i03",
+    "project": "jeans_tote",
+    "panel_cm": [
+     30,
+     50
+    ],
+    "panels": 4,
+    "pieces": [
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.8
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 1,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.8
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 2,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.8
+     },
+     {
+      "piece_th": "ตัวกระเป๋า",
+      "panel": 3,
+      "x": 0,
+      "y": 0,
+      "w": 30,
+      "h": 40,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 1.0,
+      "nh": 0.8
+     }
+    ],
+    "fits": false,
+    "fabric_cm2": 6000,
+    "used_cm2": 0,
+    "waste_pct": 100.0
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i05 pillow_cover",
+   "value": {
+    "item_id": "i05",
+    "project": "pillow_cover",
+    "panel_cm": [
+     55,
+     58
+    ],
+    "panels": 2,
+    "pieces": [
+     {
+      "piece_th": "หน้า-หลัง",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 45,
+      "h": 45,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.818,
+      "nh": 0.776
+     },
+     {
+      "piece_th": "หน้า-หลัง",
+      "panel": 1,
+      "x": 0,
+      "y": 0,
+      "w": 45,
+      "h": 45,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.818,
+      "nh": 0.776
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 6380,
+    "used_cm2": 4050,
+    "waste_pct": 36.5
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i06 rag_set",
+   "value": {
+    "item_id": "i06",
+    "project": "rag_set",
+    "panel_cm": [
+     70,
+     126
+    ],
+    "panels": 1,
+    "pieces": [
+     {
+      "piece_th": "ผ้าเช็ด",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 25,
+      "h": 25,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.357,
+      "nh": 0.198
+     },
+     {
+      "piece_th": "ผ้าเช็ด",
+      "panel": 0,
+      "x": 25,
+      "y": 0,
+      "w": 25,
+      "h": 25,
+      "nx": 0.357,
+      "ny": 0.0,
+      "nw": 0.357,
+      "nh": 0.198
+     },
+     {
+      "piece_th": "ผ้าเช็ด",
+      "panel": 0,
+      "x": 0,
+      "y": 25,
+      "w": 25,
+      "h": 25,
+      "nx": 0.0,
+      "ny": 0.198,
+      "nw": 0.357,
+      "nh": 0.198
+     },
+     {
+      "piece_th": "ผ้าเช็ด",
+      "panel": 0,
+      "x": 25,
+      "y": 25,
+      "w": 25,
+      "h": 25,
+      "nx": 0.357,
+      "ny": 0.198,
+      "nw": 0.357,
+      "nh": 0.198
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 8820,
+    "used_cm2": 2500,
+    "waste_pct": 71.7
+   }
+  },
+  {
+   "def": "CutPlan",
+   "note": "i09 bucket_hat",
+   "value": {
+    "item_id": "i09",
+    "project": "bucket_hat",
+    "panel_cm": [
+     100,
+     180
+    ],
+    "panels": 1,
+    "pieces": [
+     {
+      "piece_th": "ปีกหมวก",
+      "panel": 0,
+      "x": 0,
+      "y": 0,
+      "w": 15,
+      "h": 30,
+      "nx": 0.0,
+      "ny": 0.0,
+      "nw": 0.15,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ปีกหมวก",
+      "panel": 0,
+      "x": 15,
+      "y": 0,
+      "w": 15,
+      "h": 30,
+      "nx": 0.15,
+      "ny": 0.0,
+      "nw": 0.15,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ปีกหมวก",
+      "panel": 0,
+      "x": 30,
+      "y": 0,
+      "w": 15,
+      "h": 30,
+      "nx": 0.3,
+      "ny": 0.0,
+      "nw": 0.15,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ปีกหมวก",
+      "panel": 0,
+      "x": 45,
+      "y": 0,
+      "w": 15,
+      "h": 30,
+      "nx": 0.45,
+      "ny": 0.0,
+      "nw": 0.15,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ยอดหมวก",
+      "panel": 0,
+      "x": 60,
+      "y": 0,
+      "w": 20,
+      "h": 20,
+      "nx": 0.6,
+      "ny": 0.0,
+      "nw": 0.2,
+      "nh": 0.111
+     },
+     {
+      "piece_th": "ยอดหมวก",
+      "panel": 0,
+      "x": 80,
+      "y": 0,
+      "w": 20,
+      "h": 20,
+      "nx": 0.8,
+      "ny": 0.0,
+      "nw": 0.2,
+      "nh": 0.111
+     },
+     {
+      "piece_th": "ข้างหมวก",
+      "panel": 0,
+      "x": 0,
+      "y": 30,
+      "w": 10,
+      "h": 30,
+      "nx": 0.0,
+      "ny": 0.167,
+      "nw": 0.1,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ข้างหมวก",
+      "panel": 0,
+      "x": 10,
+      "y": 30,
+      "w": 10,
+      "h": 30,
+      "nx": 0.1,
+      "ny": 0.167,
+      "nw": 0.1,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ข้างหมวก",
+      "panel": 0,
+      "x": 20,
+      "y": 30,
+      "w": 10,
+      "h": 30,
+      "nx": 0.2,
+      "ny": 0.167,
+      "nw": 0.1,
+      "nh": 0.167
+     },
+     {
+      "piece_th": "ข้างหมวก",
+      "panel": 0,
+      "x": 30,
+      "y": 30,
+      "w": 10,
+      "h": 30,
+      "nx": 0.3,
+      "ny": 0.167,
+      "nw": 0.1,
+      "nh": 0.167
+     }
+    ],
+    "fits": true,
+    "fabric_cm2": 18000,
+    "used_cm2": 3800,
+    "waste_pct": 78.9
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "tote_bag",
+   "value": {
+    "project": "tote_bag",
+    "name_th": "ถุงผ้าเสื้อยืด ไม่ต้องเย็บ",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ตัดแขนและคอเสื้อออกตามเส้นชอล์ก",
+      "minutes": 4
+     },
+     {
+      "index": 2,
+      "text_th": "พลิกกลับด้าน ตัดชายเสื้อเป็นริ้วยาว 8 ซม.",
+      "minutes": 4
+     },
+     {
+      "index": 3,
+      "text_th": "มัดริ้วหน้า-หลังเป็นคู่ ๆ ให้แน่น",
+      "minutes": 4
+     },
+     {
+      "index": 4,
+      "text_th": "พลิกกลับ ได้ถุงผ้าพร้อมใช้",
+      "minutes": 3
+     }
+    ],
+    "total_minutes": 15,
+    "tools": [
+     "scissors"
+    ],
+    "sew": "none",
+    "flags": []
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "denim_shorts",
+   "value": {
+    "project": "denim_shorts",
+    "name_th": "ยีนส์ขาสั้น",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ใส่แล้ววัดความยาว + เผื่อ 3 ซม.",
+      "minutes": 5
+     },
+     {
+      "index": 2,
+      "text_th": "ตัดขาแรก แล้วพับเทียบตัดขาที่สองให้เท่ากัน",
+      "minutes": 5
+     },
+     {
+      "index": 3,
+      "text_th": "ซักหนึ่งรอบให้ขอบลุ่ยสวย",
+      "minutes": 5
+     }
+    ],
+    "total_minutes": 15,
+    "tools": [
+     "scissors",
+     "chalk"
+    ],
+    "sew": "none",
+    "flags": []
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "pillow_cover",
+   "value": {
+    "project": "pillow_cover",
+    "name_th": "ปลอกหมอนอิง",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ตัดผ้า 45×45 ซม. 2 ชิ้น (ใช้กระดุมเสื้อเชิ้ตเป็นช่องเปิดได้)",
+      "minutes": 10
+     },
+     {
+      "index": 2,
+      "text_th": "กลัดเข็มหมุดรอบด้าน ด้านถูกเข้าหากัน",
+      "minutes": 10
+     },
+     {
+      "index": 3,
+      "text_th": "เย็บรอบ เว้นช่องหรือใช้แนวกระดุม",
+      "minutes": 10
+     },
+     {
+      "index": 4,
+      "text_th": "กลับด้าน ใส่ไส้หมอน",
+      "minutes": 10
+     }
+    ],
+    "total_minutes": 40,
+    "tools": [
+     "scissors",
+     "needle",
+     "pins"
+    ],
+    "sew": "hand",
+    "flags": []
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "pet_toy",
+   "value": {
+    "project": "pet_toy",
+    "name_th": "เชือกถักของเล่นน้องหมาแมว",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ตัดเส้นผ้ากว้าง 5 ซม. 6 เส้น",
+      "minutes": 5
+     },
+     {
+      "index": 2,
+      "text_th": "มัดปมหัว ถักเปีย 3 เกลียว",
+      "minutes": 5
+     },
+     {
+      "index": 3,
+      "text_th": "มัดปมท้ายให้แน่น ตรวจไม่มีเศษหลุด",
+      "minutes": 5
+     }
+    ],
+    "total_minutes": 15,
+    "tools": [
+     "scissors"
+    ],
+    "sew": "none",
+    "flags": [
+     "pet_safety"
+    ]
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "bucket_hat",
+   "value": {
+    "project": "bucket_hat",
+    "name_th": "หมวกบักเก็ต",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ตัดชิ้นส่วนตามแพทเทิร์น (ชั้นนอก + ซับใน)",
+      "minutes": 23
+     },
+     {
+      "index": 2,
+      "text_th": "เย็บข้างเป็นวง แล้วเย็บติดยอด",
+      "minutes": 23
+     },
+     {
+      "index": 3,
+      "text_th": "เย็บปีกเป็นวง ติดกับตัวหมวก",
+      "minutes": 22
+     },
+     {
+      "index": 4,
+      "text_th": "เย็บทับรอบปีกหลายแถวให้อยู่ทรง",
+      "minutes": 22
+     }
+    ],
+    "total_minutes": 90,
+    "tools": [
+     "scissors",
+     "machine",
+     "pins",
+     "iron"
+    ],
+    "sew": "machine",
+    "flags": [
+     "heat_tool"
+    ]
+   }
+  },
+  {
+   "def": "StepGuide",
+   "note": "kid",
+   "value": {
+    "project": "crop_top",
+    "name_th": "เสื้อครอปทรงใหม่",
+    "steps": [
+     {
+      "index": 1,
+      "text_th": "ใส่เสื้อแล้วทำเครื่องหมายความยาวที่ชอบ",
+      "minutes": 4
+     },
+     {
+      "index": 2,
+      "text_th": "ถอดออก วางเรียบ ตัดตามเส้นโค้ง",
+      "minutes": 3
+     },
+     {
+      "index": 3,
+      "text_th": "ดึงขอบผ้าเบา ๆ ให้ม้วนเป็นขอบสวย",
+      "minutes": 3
+     }
+    ],
+    "total_minutes": 10,
+    "tools": [
+     "scissors",
+     "chalk"
+    ],
+    "sew": "none",
+    "flags": [
+     "kid_with_tools"
+    ]
+   }
+  },
+  {
+   "def": "RenderRequest",
+   "note": "i01 tote_bag",
+   "value": {
+    "item_id": "i01",
+    "project": "tote_bag",
+    "prompt_en": "Photo-real product shot of a handmade no-sew t-shirt tote upcycled from an old white t-shirt, same fabric colour (white) and pattern (event print), visible seams, soft daylight, clean wooden table, 4:5",
+    "keep": {
+     "color": "white",
+     "pattern": "event print"
+    },
+    "negative_en": "people, faces, brand logos, text, watermark of other brands",
+    "size": "1080x1350",
+    "crop_person": false,
+    "label_th": "ภาพตัวอย่างจาก AI",
+    "flags": [
+     "render_preview"
+    ]
+   }
+  },
+  {
+   "def": "RenderRequest",
+   "note": "i14 denim_shorts",
+   "value": {
+    "item_id": "i14",
+    "project": "denim_shorts",
+    "prompt_en": "Photo-real product shot of a handmade cut-off shorts upcycled from an old light wash jeans, same fabric colour (light wash) and pattern (plain), visible seams, soft daylight, clean wooden table, 4:5",
+    "keep": {
+     "color": "light wash",
+     "pattern": "plain"
+    },
+    "negative_en": "people, faces, brand logos, text, watermark of other brands",
+    "size": "1080x1350",
+    "crop_person": true,
+    "label_th": "ภาพตัวอย่างจาก AI",
+    "flags": [
+     "render_preview",
+     "face_in_photo"
+    ]
+   }
+  },
+  {
+   "def": "RenderRequest",
+   "note": "i05 pillow_cover",
+   "value": {
+    "item_id": "i05",
+    "project": "pillow_cover",
+    "prompt_en": "Photo-real product shot of a handmade cushion cover upcycled from an old heather grey sweater, same fabric colour (heather grey) and pattern (cable knit), visible seams, soft daylight, clean wooden table, 4:5",
+    "keep": {
+     "color": "heather grey",
+     "pattern": "cable knit"
+    },
+    "negative_en": "people, faces, brand logos, text, watermark of other brands",
+    "size": "1080x1350",
+    "crop_person": false,
+    "label_th": "ภาพตัวอย่างจาก AI",
+    "flags": [
+     "render_preview"
+    ]
+   }
+  },
+  {
+   "def": "ClosetSort",
+   "note": "fixture",
+   "value": {
+    "items": [
+     {
+      "item_id": "i01",
+      "label_th": "เสื้อยืดงานวิ่งปี 65",
+      "decision": "upcycle",
+      "reason_th": "สภาพเก่า แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     },
+     {
+      "item_id": "i02",
+      "label_th": "ยีนส์ขาม้าตัวเล็กไป",
+      "decision": "sell",
+      "reason_th": "สภาพดี ขายต่อได้ราว 350 บาท"
+     },
+     {
+      "item_id": "i03",
+      "label_th": "ยีนส์ดำเข่าขาด",
+      "decision": "upcycle",
+      "reason_th": "สภาพขาด แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     },
+     {
+      "item_id": "i04",
+      "label_th": "เชิ้ตลายสก๊อตของพ่อ",
+      "decision": "keep",
+      "reason_th": "ชิ้นนี้มีความทรงจำ เก็บไว้ก่อน ค่อยดัดแปลงเป็นของที่ระลึกเมื่อพร้อม"
+     },
+     {
+      "item_id": "i05",
+      "label_th": "สเวตเตอร์เทาขุย",
+      "decision": "upcycle",
+      "reason_th": "สภาพเก่า แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     },
+     {
+      "item_id": "i06",
+      "label_th": "ผ้าขนหนูเก่าสีฟ้า",
+      "decision": "upcycle",
+      "reason_th": "สภาพเก่า แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     },
+     {
+      "item_id": "i07",
+      "label_th": "เดรสลายดอกใส่ทำงาน",
+      "decision": "keep",
+      "reason_th": "ยังใส่ได้และใส่อยู่ เก็บไว้"
+     },
+     {
+      "item_id": "i08",
+      "label_th": "เสื้อยืดวงดนตรีสีดำ",
+      "decision": "keep",
+      "reason_th": "ยังใส่ได้และใส่อยู่ เก็บไว้"
+     },
+     {
+      "item_id": "i09",
+      "label_th": "ผ้าถุงลายไทยของยาย",
+      "decision": "donate",
+      "reason_th": "สภาพดีแต่ไม่ได้ใส่ ส่งต่อให้คนที่ใช้"
+     },
+     {
+      "item_id": "i10",
+      "label_th": "เสื้อยืดตอนเด็กไซซ์ S",
+      "decision": "donate",
+      "reason_th": "สภาพดีแต่ไม่ได้ใส่ ส่งต่อให้คนที่ใช้"
+     },
+     {
+      "item_id": "i11",
+      "label_th": "เชิ้ตขาวทำงานเปื้อนหมึก",
+      "decision": "upcycle",
+      "reason_th": "สภาพมีคราบ แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     },
+     {
+      "item_id": "i12",
+      "label_th": "เสื้อยืดเทาขาดยับ",
+      "decision": "recycle",
+      "reason_th": "ผ้าเหลือใช้ได้ไม่ถึง 20% ใช้เป็นผ้าเช็ดหรือส่งรีไซเคิล"
+     },
+     {
+      "item_id": "i13",
+      "label_th": "เดรสผ้าไหมป้ายแบรนด์",
+      "decision": "sell",
+      "reason_th": "สภาพดี ขายต่อได้ราว 800 บาท"
+     },
+     {
+      "item_id": "i14",
+      "label_th": "ยีนส์สีอ่อนซีด",
+      "decision": "upcycle",
+      "reason_th": "สภาพเก่า แต่ผ้ายังพอ ดัดแปลงเป็นของใหม่ได้"
+     }
+    ],
+    "counts": {
+     "keep": 3,
+     "sell": 2,
+     "donate": 2,
+     "upcycle": 6,
+     "recycle": 1
+    },
+    "total": 14,
+    "leaving_closet": 11,
+    "space_freed_pct": 79,
+    "sell_value_thb": 1150
+   }
+  },
+  {
+   "def": "ClosetSort",
+   "note": "keep only",
+   "value": {
+    "items": [
+     {
+      "item_id": "i07",
+      "label_th": "เดรสลายดอกใส่ทำงาน",
+      "decision": "keep",
+      "reason_th": "ยังใส่ได้และใส่อยู่ เก็บไว้"
+     },
+     {
+      "item_id": "i08",
+      "label_th": "เสื้อยืดวงดนตรีสีดำ",
+      "decision": "keep",
+      "reason_th": "ยังใส่ได้และใส่อยู่ เก็บไว้"
+     }
+    ],
+    "counts": {
+     "keep": 2,
+     "sell": 0,
+     "donate": 0,
+     "upcycle": 0,
+     "recycle": 0
+    },
+    "total": 2,
+    "leaving_closet": 0,
+    "space_freed_pct": 0,
+    "sell_value_thb": 0
+   }
+  },
+  {
+   "def": "Savings",
+   "note": "log",
+   "value": {
+    "projects": 5,
+    "spent_thb": 10,
+    "buy_new_thb": 866,
+    "saved_thb": 856,
+    "minutes": 75
+   }
+  },
+  {
+   "def": "Savings",
+   "note": "empty",
+   "value": {
+    "projects": 0,
+    "spent_thb": 0,
+    "buy_new_thb": 0,
+    "saved_thb": 0,
+    "minutes": 0
+   }
+  },
+  {
+   "def": "EcoImpact",
+   "note": "fixture",
+   "value": {
+    "items": 10,
+    "kg_diverted": 4.14,
+    "water_l": 16430,
+    "co2_kg": 19.3,
+    "showers_equiv": 252,
+    "estimate": true,
+    "line_th": "ตู้เสื้อผ้าของคุณช่วยประหยัดน้ำได้ราว 16,430 ลิตร (≈ อาบน้ำ 252 ครั้ง)"
+   }
+  },
+  {
+   "def": "EcoImpact",
+   "note": "none",
+   "value": {
+    "items": 0,
+    "kg_diverted": 0.0,
+    "water_l": 0,
+    "co2_kg": 0.0,
+    "showers_equiv": 0,
+    "estimate": true,
+    "line_th": "ตู้เสื้อผ้าของคุณช่วยประหยัดน้ำได้ราว 0 ลิตร (≈ อาบน้ำ 0 ครั้ง)"
+   }
+  },
+  {
+   "def": "ProjectLog",
+   "note": "2026-12-02",
+   "value": {
+    "date": "2026-12-02",
+    "project": "tote_bag"
+   }
+  },
+  {
+   "def": "ProjectLog",
+   "note": "2026-12-09",
+   "value": {
+    "date": "2026-12-09",
+    "project": "pet_toy"
+   }
+  },
+  {
+   "def": "ProjectLog",
+   "note": "2026-12-16",
+   "value": {
+    "date": "2026-12-16",
+    "project": "denim_shorts"
+   }
+  },
+  {
+   "def": "ProjectLog",
+   "note": "2026-12-24",
+   "value": {
+    "date": "2026-12-24",
+    "project": "scrunchie"
+   }
+  },
+  {
+   "def": "ProjectLog",
+   "note": "2026-12-29",
+   "value": {
+    "date": "2026-12-29",
+    "project": "cup_sleeve"
+   }
+  },
+  {
+   "def": "Challenge",
+   "note": "fixture",
+   "value": {
+    "projects": 5,
+    "week_streak": 5,
+    "best_streak": 5,
+    "this_week_done": true,
+    "badges": [
+     {
+      "key": "first_cut",
+      "name_th": "ชิ้นแรกสำเร็จ ✂️"
+     },
+     {
+      "key": "trio",
+      "name_th": "ครบ 3 ชิ้น 🎉"
+     },
+     {
+      "key": "maker",
+      "name_th": "สายดัดแปลง 🧵"
+     }
+    ],
+    "next_badge_th": "ตู้เสื้อผ้า Zero-Waste 🌏",
+    "to_next": 5,
+    "nudge_th": "สัปดาห์นี้ทำแล้ว เก่งมาก!"
+   }
+  },
+  {
+   "def": "Challenge",
+   "note": "broken",
+   "value": {
+    "projects": 3,
+    "week_streak": 0,
+    "best_streak": 3,
+    "this_week_done": false,
+    "badges": [
+     {
+      "key": "first_cut",
+      "name_th": "ชิ้นแรกสำเร็จ ✂️"
+     },
+     {
+      "key": "trio",
+      "name_th": "ครบ 3 ชิ้น 🎉"
+     }
+    ],
+    "next_badge_th": "สายดัดแปลง 🧵",
+    "to_next": 2,
+    "nudge_th": "สัปดาห์นี้ยังไม่ได้ทำ ลองโปรเจกต์ 15 นาทีไหม?"
+   }
+  },
+  {
+   "def": "Challenge",
+   "note": "new",
+   "value": {
+    "projects": 0,
+    "week_streak": 0,
+    "best_streak": 0,
+    "this_week_done": false,
+    "badges": [],
+    "next_badge_th": "ชิ้นแรกสำเร็จ ✂️",
+    "to_next": 1,
+    "nudge_th": "สัปดาห์นี้ยังไม่ได้ทำ ลองโปรเจกต์ 15 นาทีไหม?"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "before_after",
+   "value": {
+    "kind": "before_after",
+    "size": "1080x1350",
+    "title_th": "จากเสื้อยืดเก่า → ถุงผ้าเสื้อยืด ไม่ต้องเย็บ 🛍️",
+    "sub_th": "ประหยัด 199 บาท · 15 นาที",
+    "faces_blurred": true,
+    "ai_preview_label": true,
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "closet_clear",
+   "value": {
+    "kind": "closet_clear",
+    "size": "1080x1350",
+    "title_th": "เคลียร์ตู้รับปีใหม่: ออกจากตู้ 11 จาก 14 ชิ้น",
+    "sub_th": "ดัดแปลง 6 · ขาย 2 · บริจาค 2",
+    "faces_blurred": true,
+    "ai_preview_label": false,
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "eco",
+   "value": {
+    "kind": "eco",
+    "size": "1080x1350",
+    "title_th": "ประหยัดน้ำราว 16,430 ลิตร 💧",
+    "sub_th": "ลด CO₂ ราว 19.3 กก. · ค่าประมาณ",
+    "faces_blurred": true,
+    "ai_preview_label": false,
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "15",
+   "value": {
+    "seconds": 15,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 1.8,
+      "caption_th": "ตู้เสื้อผ้าแน่น เสื้อเก่าเต็มไปหมด"
+     },
+     {
+      "kind": "build",
+      "start": 1.8,
+      "end": 3.6,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 3.6,
+      "end": 5.4,
+      "caption_th": "ถ่ายเสื้อยืดเก่า 1 ตัว"
+     },
+     {
+      "kind": "reveal",
+      "start": 5.4,
+      "end": 8.4,
+      "caption_th": "AI โชว์ 3 ของใหม่ที่ทำได้"
+     },
+     {
+      "kind": "cut",
+      "start": 8.4,
+      "end": 11.1,
+      "caption_th": "เส้นตัดขึ้นบนรูปจริง + ตัดตาม"
+     },
+     {
+      "kind": "result",
+      "start": 11.1,
+      "end": 13.2,
+      "caption_th": "ถุงผ้าเสร็จใน 15 นาที ประหยัด 199 บาท"
+     },
+     {
+      "kind": "cta",
+      "start": 13.2,
+      "end": 15.0,
+      "caption_th": "คอมเมนต์ REWEAR รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "20",
+   "value": {
+    "seconds": 20,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.4,
+      "caption_th": "ตู้เสื้อผ้าแน่น เสื้อเก่าเต็มไปหมด"
+     },
+     {
+      "kind": "build",
+      "start": 2.4,
+      "end": 4.8,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 4.8,
+      "end": 7.2,
+      "caption_th": "ถ่ายเสื้อยืดเก่า 1 ตัว"
+     },
+     {
+      "kind": "reveal",
+      "start": 7.2,
+      "end": 11.2,
+      "caption_th": "AI โชว์ 3 ของใหม่ที่ทำได้"
+     },
+     {
+      "kind": "cut",
+      "start": 11.2,
+      "end": 14.8,
+      "caption_th": "เส้นตัดขึ้นบนรูปจริง + ตัดตาม"
+     },
+     {
+      "kind": "result",
+      "start": 14.8,
+      "end": 17.6,
+      "caption_th": "ถุงผ้าเสร็จใน 15 นาที ประหยัด 199 บาท"
+     },
+     {
+      "kind": "cta",
+      "start": 17.6,
+      "end": 20.0,
+      "caption_th": "คอมเมนต์ REWEAR รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "24",
+   "value": {
+    "seconds": 24,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.88,
+      "caption_th": "ตู้เสื้อผ้าแน่น เสื้อเก่าเต็มไปหมด"
+     },
+     {
+      "kind": "build",
+      "start": 2.88,
+      "end": 5.76,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 5.76,
+      "end": 8.64,
+      "caption_th": "ถ่ายเสื้อยืดเก่า 1 ตัว"
+     },
+     {
+      "kind": "reveal",
+      "start": 8.64,
+      "end": 13.44,
+      "caption_th": "AI โชว์ 3 ของใหม่ที่ทำได้"
+     },
+     {
+      "kind": "cut",
+      "start": 13.44,
+      "end": 17.76,
+      "caption_th": "เส้นตัดขึ้นบนรูปจริง + ตัดตาม"
+     },
+     {
+      "kind": "result",
+      "start": 17.76,
+      "end": 21.12,
+      "caption_th": "ถุงผ้าเสร็จใน 15 นาที ประหยัด 199 บาท"
+     },
+     {
+      "kind": "cta",
+      "start": 21.12,
+      "end": 24.0,
+      "caption_th": "คอมเมนต์ REWEAR รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "30",
+   "value": {
+    "seconds": 30,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.6,
+      "caption_th": "ตู้เสื้อผ้าแน่น เสื้อเก่าเต็มไปหมด"
+     },
+     {
+      "kind": "build",
+      "start": 3.6,
+      "end": 7.2,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "scan",
+      "start": 7.2,
+      "end": 10.8,
+      "caption_th": "ถ่ายเสื้อยืดเก่า 1 ตัว"
+     },
+     {
+      "kind": "reveal",
+      "start": 10.8,
+      "end": 16.8,
+      "caption_th": "AI โชว์ 3 ของใหม่ที่ทำได้"
+     },
+     {
+      "kind": "cut",
+      "start": 16.8,
+      "end": 22.2,
+      "caption_th": "เส้นตัดขึ้นบนรูปจริง + ตัดตาม"
+     },
+     {
+      "kind": "result",
+      "start": 22.2,
+      "end": 26.4,
+      "caption_th": "ถุงผ้าเสร็จใน 15 นาที ประหยัด 199 บาท"
+     },
+     {
+      "kind": "cta",
+      "start": 26.4,
+      "end": 30.0,
+      "caption_th": "คอมเมนต์ REWEAR รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "ReWear · AI วันละแอป"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 0,
+    "left": 3,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(2,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 2,
+    "left": 1,
+    "blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(3,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 3,
+    "left": 0,
+    "blocked": true
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(5, 'plus')",
+   "value": {
+    "plan": "plus",
+    "renders_per_day": 30,
+    "used": 5,
+    "left": 25,
+    "blocked": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((),)",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [],
+    "messages_th": [
+     "ภาพผลลัพธ์เป็นภาพตัวอย่างจาก AI ของจริงอาจต่างไปตามผ้าและฝีมือ"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('render_preview',),)",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [
+     "render_preview"
+    ],
+    "messages_th": [
+     "นี่คือภาพตัวอย่างจาก AI — สี ลาย และทรงจริงอาจต่างเล็กน้อย"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('face_in_photo',),)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "face_in_photo"
+    ],
+    "messages_th": [
+     "มีหน้าคนในรูป — เบลอให้ก่อนแชร์ และไม่ส่งหน้าไปให้ AI เรนเดอร์"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('sentimental_item', 'brand_logo_resale'),)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "sentimental_item",
+     "brand_logo_resale"
+    ],
+    "messages_th": [
+     "ชิ้นนี้คุณบอกว่ามีความทรงจำ — ยืนยันอีกครั้งก่อนตัด (ตัดแล้วย้อนไม่ได้)",
+     "มีโลโก้แบรนด์/ลิขสิทธิ์ ใช้เองได้ แต่ถ้าจะขายของดัดแปลง ให้ตัดโลโก้ออกก่อน"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 11)",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "kid_with_tools"
+    ],
+    "messages_th": [
+     "อายุต่ำกว่า 13 ปี: ให้ผู้ใหญ่ใช้กรรไกร/จักร/เตารีดแทน แล้วให้น้องช่วยเลือกแบบ"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 7)",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "under_age"
+    ],
+    "messages_th": [
+     "อายุต่ำกว่า 8 ปีใช้แอปเองไม่ได้ ให้ผู้ปกครองใช้งานแทน"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "None",
+   "value": {
+    "flag": null,
+    "level": "ok",
+    "message_th": "ภาพผลลัพธ์เป็นภาพตัวอย่างจาก AI ของจริงอาจต่างไปตามผ้าและฝีมือ",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "render_preview",
+   "value": {
+    "flag": "render_preview",
+    "level": "ok",
+    "message_th": "นี่คือภาพตัวอย่างจาก AI — สี ลาย และทรงจริงอาจต่างเล็กน้อย",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "sentimental_item",
+   "value": {
+    "flag": "sentimental_item",
+    "level": "warn",
+    "message_th": "ชิ้นนี้คุณบอกว่ามีความทรงจำ — ยืนยันอีกครั้งก่อนตัด (ตัดแล้วย้อนไม่ได้)",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "kid_with_tools",
+   "value": {
+    "flag": "kid_with_tools",
+    "level": "warn",
+    "message_th": "อายุต่ำกว่า 13 ปี: ให้ผู้ใหญ่ใช้กรรไกร/จักร/เตารีดแทน แล้วให้น้องช่วยเลือกแบบ",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "heat_tool",
+   "value": {
+    "flag": "heat_tool",
+    "level": "warn",
+    "message_th": "ใช้เตารีดหรือปืนกาว ระวังความร้อน วางบนพื้นทนไฟ และเก็บให้พ้นมือเด็ก",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "brand_logo_resale",
+   "value": {
+    "flag": "brand_logo_resale",
+    "level": "warn",
+    "message_th": "มีโลโก้แบรนด์/ลิขสิทธิ์ ใช้เองได้ แต่ถ้าจะขายของดัดแปลง ให้ตัดโลโก้ออกก่อน",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "stain_unknown",
+   "value": {
+    "flag": "stain_unknown",
+    "level": "warn",
+    "message_th": "คราบที่ไม่รู้ที่มา (เชื้อรา น้ำมันเครื่อง สารเคมี) ซักให้สะอาดก่อน ถ้าไม่ออกให้ใช้เป็นผ้าเช็ดหรือรีไซเคิล",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "pet_safety",
+   "value": {
+    "flag": "pet_safety",
+    "level": "warn",
+    "message_th": "ของเล่นสัตว์เลี้ยง: ผูกปมแน่น ไม่มีกระดุม/ด้ายหลุด และเปลี่ยนเมื่อขาด กันน้องกลืน",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "face_in_photo",
+   "value": {
+    "flag": "face_in_photo",
+    "level": "warn",
+    "message_th": "มีหน้าคนในรูป — เบลอให้ก่อนแชร์ และไม่ส่งหน้าไปให้ AI เรนเดอร์",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "no_match",
+   "value": {
+    "flag": "no_match",
+    "level": "ok",
+    "message_th": "ผ้าเหลือน้อยเกินสำหรับโปรเจกต์ — แนะนำส่งรีไซเคิลหรือใช้เป็นผ้าเช็ด",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "under_age",
+   "value": {
+    "flag": "under_age",
+    "level": "stop",
+    "message_th": "อายุต่ำกว่า 8 ปีใช้แอปเองไม่ได้ ให้ผู้ปกครองใช้งานแทน",
+    "block": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,1397 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/arm-haha/ai-wanla-app/2026-12-30-rewear/schemas.json",
+ "title": "ReWear",
+ "$defs": {
+  "User": {
+   "type": "object",
+   "required": [
+    "id",
+    "name_th",
+    "name_en",
+    "age",
+    "city_th",
+    "skill",
+    "tools"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "age": {
+     "type": "integer",
+     "minimum": 8,
+     "maximum": 120
+    },
+    "city_th": {
+     "type": "string"
+    },
+    "skill": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 3
+    },
+    "tools": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "scissors",
+       "needle",
+       "machine",
+       "chalk",
+       "pins",
+       "iron",
+       "glue_gun"
+      ]
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "Garment": {
+   "type": "object",
+   "required": [
+    "key",
+    "name_th",
+    "name_en",
+    "emoji",
+    "panel_w_cm",
+    "panel_h_cm",
+    "panels",
+    "weight_kg"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "tshirt",
+      "jeans",
+      "shirt",
+      "dress",
+      "sweater",
+      "towel",
+      "sarong"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "panel_w_cm": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "panel_h_cm": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "panels": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "weight_kg": {
+     "type": "number",
+     "minimum": 0
+    }
+   },
+   "additionalProperties": false
+  },
+  "Project": {
+   "type": "object",
+   "required": [
+    "key",
+    "name_th",
+    "name_en",
+    "emoji",
+    "garments",
+    "sew",
+    "skill",
+    "minutes",
+    "extra_cost_thb",
+    "buy_new_thb",
+    "pieces",
+    "tools",
+    "steps_th"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "garments": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "tshirt",
+       "jeans",
+       "shirt",
+       "dress",
+       "sweater",
+       "towel",
+       "sarong"
+      ]
+     },
+     "minItems": 1
+    },
+    "sew": {
+     "enum": [
+      "none",
+      "hand",
+      "machine"
+     ]
+    },
+    "skill": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 3
+    },
+    "minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "extra_cost_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "buy_new_thb": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "pieces": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name_th",
+       "w_cm",
+       "h_cm",
+       "qty"
+      ],
+      "properties": {
+       "name_th": {
+        "type": "string"
+       },
+       "w_cm": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "h_cm": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "qty": {
+        "type": "integer",
+        "minimum": 1
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 1
+    },
+    "tools": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "scissors",
+       "needle",
+       "machine",
+       "chalk",
+       "pins",
+       "iron",
+       "glue_gun"
+      ]
+     },
+     "minItems": 1
+    },
+    "steps_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2
+    }
+   },
+   "additionalProperties": false
+  },
+  "AiGarmentTag": {
+   "type": "object",
+   "required": [
+    "garment",
+    "fiber",
+    "color_en",
+    "pattern",
+    "condition",
+    "stain",
+    "tear_pct",
+    "logo",
+    "kids_size",
+    "person_in_photo",
+    "confidence"
+   ],
+   "properties": {
+    "garment": {
+     "enum": [
+      "tshirt",
+      "jeans",
+      "shirt",
+      "dress",
+      "sweater",
+      "towel",
+      "sarong"
+     ]
+    },
+    "fiber": {
+     "enum": [
+      "cotton",
+      "denim",
+      "polyester",
+      "wool",
+      "blend",
+      "silk"
+     ]
+    },
+    "color_en": {
+     "type": "string"
+    },
+    "pattern": {
+     "type": "string"
+    },
+    "condition": {
+     "enum": [
+      "good",
+      "worn",
+      "stained",
+      "torn"
+     ]
+    },
+    "stain": {
+     "type": "boolean"
+    },
+    "tear_pct": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "logo": {
+     "type": "boolean"
+    },
+    "kids_size": {
+     "type": "boolean"
+    },
+    "person_in_photo": {
+     "type": "boolean"
+    },
+    "confidence": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "ClosetItem": {
+   "type": "object",
+   "required": [
+    "id",
+    "label_th",
+    "garment",
+    "fiber",
+    "color_en",
+    "pattern",
+    "condition",
+    "usable",
+    "fits",
+    "last_worn_months",
+    "resale_thb",
+    "sentimental",
+    "logo",
+    "person_in_photo"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "label_th": {
+     "type": "string"
+    },
+    "garment": {
+     "enum": [
+      "tshirt",
+      "jeans",
+      "shirt",
+      "dress",
+      "sweater",
+      "towel",
+      "sarong"
+     ]
+    },
+    "fiber": {
+     "enum": [
+      "cotton",
+      "denim",
+      "polyester",
+      "wool",
+      "blend",
+      "silk"
+     ]
+    },
+    "color_en": {
+     "type": "string"
+    },
+    "pattern": {
+     "type": "string"
+    },
+    "condition": {
+     "enum": [
+      "good",
+      "worn",
+      "stained",
+      "torn"
+     ]
+    },
+    "usable": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "fits": {
+     "type": "boolean"
+    },
+    "last_worn_months": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "resale_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "sentimental": {
+     "type": "boolean"
+    },
+    "logo": {
+     "type": "boolean"
+    },
+    "person_in_photo": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ProjectMatch": {
+   "type": "object",
+   "required": [
+    "project",
+    "name_th",
+    "emoji",
+    "score",
+    "minutes",
+    "sew",
+    "skill",
+    "cost_thb",
+    "buy_new_thb",
+    "save_thb"
+   ],
+   "properties": {
+    "project": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "score": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 1
+    },
+    "minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "sew": {
+     "enum": [
+      "none",
+      "hand",
+      "machine"
+     ]
+    },
+    "skill": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "cost_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "buy_new_thb": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "save_thb": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "additionalProperties": false
+  },
+  "MatchResult": {
+   "type": "object",
+   "required": [
+    "item_id",
+    "matches",
+    "total_fit",
+    "skipped",
+    "flags"
+   ],
+   "properties": {
+    "item_id": {
+     "type": "string"
+    },
+    "matches": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ProjectMatch"
+     },
+     "maxItems": 20
+    },
+    "total_fit": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "skipped": {
+     "type": "object",
+     "required": [
+      "garment",
+      "skill",
+      "tools",
+      "fabric"
+     ],
+     "properties": {
+      "garment": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "skill": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "tools": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "fabric": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "additionalProperties": false
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "render_preview",
+       "sentimental_item",
+       "kid_with_tools",
+       "heat_tool",
+       "brand_logo_resale",
+       "stain_unknown",
+       "pet_safety",
+       "face_in_photo",
+       "no_match",
+       "under_age"
+      ]
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "CutPlan": {
+   "type": "object",
+   "required": [
+    "item_id",
+    "project",
+    "panel_cm",
+    "panels",
+    "pieces",
+    "fits",
+    "fabric_cm2",
+    "used_cm2",
+    "waste_pct"
+   ],
+   "properties": {
+    "item_id": {
+     "type": "string"
+    },
+    "project": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    },
+    "panel_cm": {
+     "type": "array",
+     "items": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "panels": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "pieces": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "piece_th",
+       "panel",
+       "x",
+       "y",
+       "w",
+       "h",
+       "nx",
+       "ny",
+       "nw",
+       "nh"
+      ],
+      "properties": {
+       "piece_th": {
+        "type": "string"
+       },
+       "panel": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "x": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "y": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "w": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "h": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "nx": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+       },
+       "ny": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+       },
+       "nw": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+       },
+       "nh": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "fits": {
+     "type": "boolean"
+    },
+    "fabric_cm2": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "used_cm2": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "waste_pct": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 100
+    }
+   },
+   "additionalProperties": false
+  },
+  "StepGuide": {
+   "type": "object",
+   "required": [
+    "project",
+    "name_th",
+    "steps",
+    "total_minutes",
+    "tools",
+    "sew",
+    "flags"
+   ],
+   "properties": {
+    "project": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "steps": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "index",
+       "text_th",
+       "minutes"
+      ],
+      "properties": {
+       "index": {
+        "type": "integer",
+        "minimum": 1
+       },
+       "text_th": {
+        "type": "string"
+       },
+       "minutes": {
+        "type": "integer",
+        "minimum": 0
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 2
+    },
+    "total_minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "tools": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "scissors",
+       "needle",
+       "machine",
+       "chalk",
+       "pins",
+       "iron",
+       "glue_gun"
+      ]
+     }
+    },
+    "sew": {
+     "enum": [
+      "none",
+      "hand",
+      "machine"
+     ]
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "render_preview",
+       "sentimental_item",
+       "kid_with_tools",
+       "heat_tool",
+       "brand_logo_resale",
+       "stain_unknown",
+       "pet_safety",
+       "face_in_photo",
+       "no_match",
+       "under_age"
+      ]
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "RenderRequest": {
+   "type": "object",
+   "required": [
+    "item_id",
+    "project",
+    "prompt_en",
+    "keep",
+    "negative_en",
+    "size",
+    "crop_person",
+    "label_th",
+    "flags"
+   ],
+   "properties": {
+    "item_id": {
+     "type": "string"
+    },
+    "project": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    },
+    "prompt_en": {
+     "type": "string"
+    },
+    "keep": {
+     "type": "object",
+     "required": [
+      "color",
+      "pattern"
+     ],
+     "properties": {
+      "color": {
+       "type": "string"
+      },
+      "pattern": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "negative_en": {
+     "type": "string"
+    },
+    "size": {
+     "const": "1080x1350"
+    },
+    "crop_person": {
+     "type": "boolean"
+    },
+    "label_th": {
+     "type": "string"
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "render_preview",
+       "sentimental_item",
+       "kid_with_tools",
+       "heat_tool",
+       "brand_logo_resale",
+       "stain_unknown",
+       "pet_safety",
+       "face_in_photo",
+       "no_match",
+       "under_age"
+      ]
+     },
+     "minItems": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "ClosetSort": {
+   "type": "object",
+   "required": [
+    "items",
+    "counts",
+    "total",
+    "leaving_closet",
+    "space_freed_pct",
+    "sell_value_thb"
+   ],
+   "properties": {
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "item_id",
+       "label_th",
+       "decision",
+       "reason_th"
+      ],
+      "properties": {
+       "item_id": {
+        "type": "string"
+       },
+       "label_th": {
+        "type": "string"
+       },
+       "decision": {
+        "enum": [
+         "keep",
+         "sell",
+         "donate",
+         "upcycle",
+         "recycle"
+        ]
+       },
+       "reason_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "counts": {
+     "type": "object",
+     "required": [
+      "keep",
+      "sell",
+      "donate",
+      "upcycle",
+      "recycle"
+     ],
+     "properties": {
+      "keep": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "sell": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "donate": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "upcycle": {
+       "type": "integer",
+       "minimum": 0
+      },
+      "recycle": {
+       "type": "integer",
+       "minimum": 0
+      }
+     },
+     "additionalProperties": false
+    },
+    "total": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "leaving_closet": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "space_freed_pct": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "sell_value_thb": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "additionalProperties": false
+  },
+  "Savings": {
+   "type": "object",
+   "required": [
+    "projects",
+    "spent_thb",
+    "buy_new_thb",
+    "saved_thb",
+    "minutes"
+   ],
+   "properties": {
+    "projects": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "spent_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "buy_new_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "saved_thb": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "minutes": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "additionalProperties": false
+  },
+  "EcoImpact": {
+   "type": "object",
+   "required": [
+    "items",
+    "kg_diverted",
+    "water_l",
+    "co2_kg",
+    "showers_equiv",
+    "estimate",
+    "line_th"
+   ],
+   "properties": {
+    "items": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "kg_diverted": {
+     "type": "number",
+     "minimum": 0
+    },
+    "water_l": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "co2_kg": {
+     "type": "number",
+     "minimum": 0
+    },
+    "showers_equiv": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "estimate": {
+     "const": true
+    },
+    "line_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ProjectLog": {
+   "type": "object",
+   "required": [
+    "date",
+    "project"
+   ],
+   "properties": {
+    "date": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "project": {
+     "enum": [
+      "tote_bag",
+      "crop_top",
+      "scrunchie",
+      "pillow_cover",
+      "denim_shorts",
+      "jeans_tote",
+      "apron",
+      "pet_toy",
+      "rag_set",
+      "headband",
+      "plant_hanger",
+      "coaster_set",
+      "kid_dress",
+      "bucket_hat",
+      "cup_sleeve",
+      "phone_pouch",
+      "bandana",
+      "pet_bed"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "Challenge": {
+   "type": "object",
+   "required": [
+    "projects",
+    "week_streak",
+    "best_streak",
+    "this_week_done",
+    "badges",
+    "next_badge_th",
+    "to_next",
+    "nudge_th"
+   ],
+   "properties": {
+    "projects": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "week_streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "best_streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "this_week_done": {
+     "type": "boolean"
+    },
+    "badges": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "key",
+       "name_th"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "first_cut",
+         "trio",
+         "maker",
+         "zero_waste"
+        ]
+       },
+       "name_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "next_badge_th": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "to_next": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "nudge_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ShareCard": {
+   "type": "object",
+   "required": [
+    "kind",
+    "size",
+    "title_th",
+    "sub_th",
+    "faces_blurred",
+    "ai_preview_label",
+    "watermark"
+   ],
+   "properties": {
+    "kind": {
+     "enum": [
+      "before_after",
+      "closet_clear",
+      "eco"
+     ]
+    },
+    "size": {
+     "const": "1080x1350"
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "sub_th": {
+     "type": "string"
+    },
+    "faces_blurred": {
+     "const": true
+    },
+    "ai_preview_label": {
+     "type": "boolean"
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ReelPlan": {
+   "type": "object",
+   "required": [
+    "seconds",
+    "ratio",
+    "bpm",
+    "shots",
+    "watermark"
+   ],
+   "properties": {
+    "seconds": {
+     "type": "integer",
+     "minimum": 15,
+     "maximum": 30
+    },
+    "ratio": {
+     "const": "9:16"
+    },
+    "bpm": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "shots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "kind",
+       "start",
+       "end",
+       "caption_th"
+      ],
+      "properties": {
+       "kind": {
+        "enum": [
+         "hook",
+         "build",
+         "scan",
+         "reveal",
+         "cut",
+         "result",
+         "cta"
+        ]
+       },
+       "start": {
+        "type": "number",
+        "minimum": 0
+       },
+       "end": {
+        "type": "number"
+       },
+       "caption_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 3
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Quota": {
+   "type": "object",
+   "required": [
+    "plan",
+    "renders_per_day",
+    "used",
+    "left",
+    "blocked"
+   ],
+   "properties": {
+    "plan": {
+     "enum": [
+      "free",
+      "plus"
+     ]
+    },
+    "renders_per_day": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "used": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "left": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "blocked": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PrivacyCheck": {
+   "type": "object",
+   "required": [
+    "allowed",
+    "level",
+    "flags",
+    "messages_th",
+    "share_allowed"
+   ],
+   "properties": {
+    "allowed": {
+     "type": "boolean"
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "render_preview",
+       "sentimental_item",
+       "kid_with_tools",
+       "heat_tool",
+       "brand_logo_resale",
+       "stain_unknown",
+       "pet_safety",
+       "face_in_photo",
+       "no_match",
+       "under_age"
+      ]
+     }
+    },
+    "messages_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1
+    },
+    "share_allowed": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "SafetyGuard": {
+   "type": "object",
+   "required": [
+    "flag",
+    "level",
+    "message_th",
+    "block"
+   ],
+   "properties": {
+    "flag": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "message_th": {
+     "type": "string"
+    },
+    "block": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  }
+ }
+}
