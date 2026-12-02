@@ -1,0 +1,2468 @@
+{
+ "examples": [
+  {
+   "def": "User",
+   "note": "Praew",
+   "value": {
+    "id": "u_praew",
+    "name_th": "แพรว",
+    "name_en": "Praew",
+    "age": 27,
+    "city_th": "เชียงใหม่",
+    "birthday": "05-14"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Jan",
+   "value": {
+    "id": "u_jan",
+    "name_th": "แม่จันทร์",
+    "name_en": "Jan",
+    "age": 54,
+    "city_th": "เชียงใหม่",
+    "birthday": "02-02"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Tonkla",
+   "value": {
+    "id": "u_tonkla",
+    "name_th": "ต้นกล้า",
+    "name_en": "Tonkla",
+    "age": 11,
+    "city_th": "เชียงใหม่",
+    "birthday": "09-09"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Mew",
+   "value": {
+    "id": "u_mew",
+    "name_th": "มิว",
+    "name_en": "Mew",
+    "age": 28,
+    "city_th": "กรุงเทพฯ",
+    "birthday": "07-21"
+   }
+  },
+  {
+   "def": "User",
+   "note": "Bua",
+   "value": {
+    "id": "u_bua",
+    "name_th": "บัว",
+    "name_en": "Bua",
+    "age": 6,
+    "city_th": "เชียงใหม่",
+    "birthday": "01-30"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "travel",
+   "value": {
+    "key": "travel",
+    "name_th": "เที่ยว",
+    "name_en": "Travel",
+    "emoji": "🧳",
+    "scene_en": "standing at a misty mountain viewpoint at sunrise with a small backpack"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "learn",
+   "value": {
+    "key": "learn",
+    "name_th": "เรียนรู้สิ่งใหม่",
+    "name_en": "Learn",
+    "emoji": "📚",
+    "scene_en": "proudly holding a hand-made certificate in a cosy study corner with books"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "family",
+   "value": {
+    "key": "family",
+    "name_th": "ครอบครัว",
+    "name_en": "Family",
+    "emoji": "👨‍👩‍👧",
+    "scene_en": "sharing a big home-cooked dinner table with family under warm string lights"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "friends",
+   "value": {
+    "key": "friends",
+    "name_th": "เพื่อน",
+    "name_en": "Friends",
+    "emoji": "🫶",
+    "scene_en": "laughing with friends on a picnic mat in a park"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "pet",
+   "value": {
+    "key": "pet",
+    "name_th": "สัตว์เลี้ยง",
+    "name_en": "Pet",
+    "emoji": "🐾",
+    "scene_en": "sitting on a sofa cuddling a happy cat and a puppy"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "home",
+   "value": {
+    "key": "home",
+    "name_th": "บ้าน/ห้อง",
+    "name_en": "Home",
+    "emoji": "🏡",
+    "scene_en": "relaxing in a tidy bright room full of plants"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "create",
+   "value": {
+    "key": "create",
+    "name_th": "งานสร้างสรรค์",
+    "name_en": "Create",
+    "emoji": "🎨",
+    "scene_en": "painting at an easel with finished artworks on the wall"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "career",
+   "value": {
+    "key": "career",
+    "name_th": "งาน/อาชีพ",
+    "name_en": "Work",
+    "emoji": "💼",
+    "scene_en": "presenting confidently to a small smiling team in a bright office"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "hobby",
+   "value": {
+    "key": "hobby",
+    "name_th": "งานอดิเรก",
+    "name_en": "Hobby",
+    "emoji": "🎸",
+    "scene_en": "playing guitar on a small stage at a cafe open-mic night"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "garden",
+   "value": {
+    "key": "garden",
+    "name_th": "ปลูกต้นไม้",
+    "name_en": "Garden",
+    "emoji": "🌱",
+    "scene_en": "watering a lush balcony vegetable garden"
+   }
+  },
+  {
+   "def": "Hope",
+   "note": "kindness",
+   "value": {
+    "key": "kindness",
+    "name_th": "ทำดีกับคนอื่น",
+    "name_en": "Kindness",
+    "emoji": "💛",
+    "scene_en": "volunteering at a community book-sharing stall"
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "kaprao_price",
+   "value": {
+    "key": "kaprao_price",
+    "q_th": "กะเพราไข่ดาวร้านประจำจะราคาเท่าไร",
+    "q_en": "Price of your usual basil-pork rice with egg",
+    "kind": "number",
+    "unit": "บาท",
+    "tolerance": 5,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "milk_tea_price",
+   "value": {
+    "key": "milk_tea_price",
+    "q_th": "ชานมไข่มุกแก้วโปรดจะราคาเท่าไร",
+    "q_en": "Price of your favourite bubble tea",
+    "kind": "number",
+    "unit": "บาท",
+    "tolerance": 5,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "same_phone",
+   "value": {
+    "key": "same_phone",
+    "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+    "q_en": "Still using this phone?",
+    "kind": "yesno",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "same_hair",
+   "value": {
+    "key": "same_hair",
+    "q_th": "ทรงผมจะเหมือนวันนี้ไหม",
+    "q_en": "Same hairstyle as today?",
+    "kind": "yesno",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "same_home",
+   "value": {
+    "key": "same_home",
+    "q_th": "จะยังอยู่บ้าน/ห้องเดิมไหม",
+    "q_en": "Still living in the same place?",
+    "kind": "yesno",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "new_pet",
+   "value": {
+    "key": "new_pet",
+    "q_th": "จะมีสัตว์เลี้ยงตัวใหม่ไหม",
+    "q_en": "Will you have a new pet?",
+    "kind": "yesno",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "trips",
+   "value": {
+    "key": "trips",
+    "q_th": "จะไปเที่ยวต่างจังหวัดกี่ทริป",
+    "q_en": "How many out-of-town trips?",
+    "kind": "number",
+    "unit": "ทริป",
+    "tolerance": 1,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "books",
+   "value": {
+    "key": "books",
+    "q_th": "จะอ่านหนังสือจบกี่เล่ม",
+    "q_en": "How many books finished?",
+    "kind": "number",
+    "unit": "เล่ม",
+    "tolerance": 2,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "screen_hours",
+   "value": {
+    "key": "screen_hours",
+    "q_th": "เวลาหน้าจอเฉลี่ยต่อวัน (ชั่วโมง)",
+    "q_en": "Average daily screen time (hours)",
+    "kind": "number",
+    "unit": "ชม.",
+    "tolerance": 1,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "happiest_month",
+   "value": {
+    "key": "happiest_month",
+    "q_th": "เดือนไหนจะสนุกที่สุด",
+    "q_en": "Which month will be the most fun?",
+    "kind": "choice",
+    "unit": null,
+    "tolerance": null,
+    "choices": [
+     "ม.ค.",
+     "ก.พ.",
+     "มี.ค.",
+     "เม.ย.",
+     "พ.ค.",
+     "มิ.ย.",
+     "ก.ค.",
+     "ส.ค.",
+     "ก.ย.",
+     "ต.ค.",
+     "พ.ย.",
+     "ธ.ค."
+    ]
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "top_song",
+   "value": {
+    "key": "top_song",
+    "q_th": "เพลงที่จะฟังวนบ่อยสุด",
+    "q_en": "Song you'll play on repeat",
+    "kind": "text",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "PredictionQuestion",
+   "note": "new_skill",
+   "value": {
+    "key": "new_skill",
+    "q_th": "ทักษะใหม่ที่จะทำได้",
+    "q_en": "A new skill you'll have",
+    "kind": "text",
+    "unit": null,
+    "tolerance": null,
+    "choices": null
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "kaprao",
+   "value": {
+    "key": "kaprao",
+    "name_th": "กะเพราไข่ดาว",
+    "name_en": "Basil rice + egg",
+    "emoji": "🍳",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "milk_tea",
+   "value": {
+    "key": "milk_tea",
+    "name_th": "ชานมไข่มุก",
+    "name_en": "Bubble tea",
+    "emoji": "🧋",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "bts",
+   "value": {
+    "key": "bts",
+    "name_th": "รถไฟฟ้าเที่ยวที่นั่งประจำ",
+    "name_en": "Usual train fare",
+    "emoji": "🚆",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "movie",
+   "value": {
+    "key": "movie",
+    "name_th": "ตั๋วหนัง",
+    "name_en": "Movie ticket",
+    "emoji": "🎬",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "haircut",
+   "value": {
+    "key": "haircut",
+    "name_th": "ตัดผม",
+    "name_en": "Haircut",
+    "emoji": "💇",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "SnapshotItem",
+   "note": "coffee",
+   "value": {
+    "key": "coffee",
+    "name_th": "กาแฟเย็น",
+    "name_en": "Iced coffee",
+    "emoji": "☕",
+    "unit": "บาท"
+   }
+  },
+  {
+   "def": "AiLetter",
+   "note": "hero",
+   "value": {
+    "body_th": "ถึงแพรวปี 2570 ✨ ตอนนี้คืนข้ามปี 2569 เรานั่งเขียนอยู่หลังร้าน ปีนี้เหนื่อยแต่ภูมิใจมาก ร้านกาแฟเล็ก ๆ ของเราเปิดมาครึ่งปีแล้ว ลูกค้าประจำเริ่มจำชื่อเราได้ ยังกังวลเรื่องขึ้นราคาเมนูและกลัวไม่มีเวลาให้แม่ ปีหน้าเราอยากพาแม่ไปเที่ยวญี่ปุ่น อยากเรียนวาดสีน้ำให้จบคอร์ส และรับแมวมาเลี้ยงสักตัว เบอร์ร้านใหม่ 081-234-5678 ถ้าอ่านอยู่ตอนนี้ อยากรู้ว่าเลิกนอนตีสองได้หรือยัง กอดตัวเองแรง ๆ หนึ่งที แล้วไปหาแม่นะ",
+    "highlights": [
+     "เปิดร้านกาแฟของตัวเองได้ครึ่งปี",
+     "ลูกค้าประจำเริ่มเยอะ"
+    ],
+    "proud": [
+     "กล้าเริ่มธุรกิจเล็ก ๆ ของตัวเอง"
+    ],
+    "worries": [
+     "ยังไม่กล้าขึ้นราคาเมนู",
+     "กลัวไม่มีเวลาให้แม่"
+    ],
+    "hopes": [
+     "พาแม่ไปเที่ยวญี่ปุ่น",
+     "เรียนวาดสีน้ำให้จบคอร์ส",
+     "รับแมวมาเลี้ยง",
+     "อยากผอมลง"
+    ],
+    "questions": [
+     "เลิกนอนตีสองได้หรือยัง?",
+     "ร้านเป็นยังไงบ้าง?"
+    ],
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "tone": "warm"
+   }
+  },
+  {
+   "def": "AiLetter",
+   "note": "short",
+   "value": {
+    "body_th": "ปีหน้าขอให้ดีกว่านี้นะ",
+    "highlights": [],
+    "proud": [],
+    "worries": [],
+    "hopes": [
+     "ดีขึ้น"
+    ],
+    "questions": [],
+    "hope_tags": [],
+    "tone": "neutral"
+   }
+  },
+  {
+   "def": "AiLetter",
+   "note": "heavy",
+   "value": {
+    "body_th": "ปีนี้หนักมาก บางคืนรู้สึกไม่อยากอยู่แล้ว แต่ก็ยังอยากเขียนถึงตัวเองปีหน้า อยากให้ตัวเองปีหน้าใจดีกับตัวเองมากขึ้น อยากกลับไปวาดรูป อยากมีเพื่อนคุยทุกสัปดาห์ อยากนอนหลับให้พอ และอยากบอกตัวเองว่าเราผ่านมาได้แล้ว",
+    "highlights": [
+     "ผ่านปีที่หนักมาได้"
+    ],
+    "proud": [
+     "ยังเขียนจดหมายนี้"
+    ],
+    "worries": [
+     "รู้สึกโดดเดี่ยว"
+    ],
+    "hopes": [
+     "กลับไปวาดรูป",
+     "มีเพื่อนคุยทุกสัปดาห์"
+    ],
+    "questions": [
+     "ตอนนี้ใจดีกับตัวเองขึ้นไหม?"
+    ],
+    "hope_tags": [
+     "create",
+     "friends"
+    ],
+    "tone": "gentle"
+   }
+  },
+  {
+   "def": "AiLetter",
+   "note": "kid",
+   "value": {
+    "body_th": "ถึงต้นกล้าตอน ป.6 ตอนนี้เราอยู่ ป.5 ชอบเล่นบอลกับเพื่อน อยากว่ายน้ำเป็น อยากได้คะแนนสอบคณิตดีขึ้น อยากให้พี่แพรวพาไปเที่ยวทะเล รหัสผ่าน: tonkla1234 อย่าลืมนะ ปีหน้าเรายังชอบไดโนเสาร์อยู่ไหม",
+    "highlights": [
+     "ได้เล่นบอลกับเพื่อนทุกเย็น"
+    ],
+    "proud": [
+     "อ่านหนังสือไดโนเสาร์จบ 3 เล่ม"
+    ],
+    "worries": [
+     "คณิตยาก"
+    ],
+    "hopes": [
+     "ว่ายน้ำเป็น",
+     "ไปทะเล"
+    ],
+    "questions": [
+     "ยังชอบไดโนเสาร์ไหม?"
+    ],
+    "hope_tags": [
+     "learn",
+     "travel",
+     "family"
+    ],
+    "tone": "playful"
+   }
+  },
+  {
+   "def": "Letter",
+   "note": "hero",
+   "value": {
+    "highlights": [
+     "เปิดร้านกาแฟของตัวเองได้ครึ่งปี",
+     "ลูกค้าประจำเริ่มเยอะ"
+    ],
+    "proud": [
+     "กล้าเริ่มธุรกิจเล็ก ๆ ของตัวเอง"
+    ],
+    "worries": [
+     "ยังไม่กล้าขึ้นราคาเมนู",
+     "กลัวไม่มีเวลาให้แม่"
+    ],
+    "hopes": [
+     "พาแม่ไปเที่ยวญี่ปุ่น",
+     "เรียนวาดสีน้ำให้จบคอร์ส",
+     "รับแมวมาเลี้ยง",
+     "อยากผอมลง"
+    ],
+    "questions": [
+     "เลิกนอนตีสองได้หรือยัง?",
+     "ร้านเป็นยังไงบ้าง?"
+    ],
+    "body_th": "ถึงแพรวปี 2570 ✨ ตอนนี้คืนข้ามปี 2569 เรานั่งเขียนอยู่หลังร้าน ปีนี้เหนื่อยแต่ภูมิใจมาก ร้านกาแฟเล็ก ๆ ของเราเปิดมาครึ่งปีแล้ว ลูกค้าประจำเริ่มจำชื่อเราได้ ยังกังวลเรื่องขึ้นราคาเมนูและกลัวไม่มีเวลาให้แม่ ปีหน้าเราอยากพาแม่ไปเที่ยวญี่ปุ่น อยากเรียนวาดสีน้ำให้จบคอร์ส และรับแมวมาเลี้ยงสักตัว เบอร์ร้านใหม่ [ซ่อน] ถ้าอ่านอยู่ตอนนี้ อยากรู้ว่าเลิกนอนตีสองได้หรือยัง กอดตัวเองแรง ๆ หนึ่งที แล้วไปหาแม่นะ",
+    "chars": 377,
+    "read_minutes": 1,
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "pii_found": [
+     "phone"
+    ],
+    "flags": [
+     "pii_redacted"
+    ]
+   }
+  },
+  {
+   "def": "Letter",
+   "note": "short",
+   "value": {
+    "highlights": [],
+    "proud": [],
+    "worries": [],
+    "hopes": [
+     "ดีขึ้น"
+    ],
+    "questions": [],
+    "body_th": "ปีหน้าขอให้ดีกว่านี้นะ",
+    "chars": 22,
+    "read_minutes": 1,
+    "hope_tags": [],
+    "pii_found": [],
+    "flags": [
+     "too_short"
+    ]
+   }
+  },
+  {
+   "def": "Letter",
+   "note": "heavy",
+   "value": {
+    "highlights": [
+     "ผ่านปีที่หนักมาได้"
+    ],
+    "proud": [
+     "ยังเขียนจดหมายนี้"
+    ],
+    "worries": [
+     "รู้สึกโดดเดี่ยว"
+    ],
+    "hopes": [
+     "กลับไปวาดรูป",
+     "มีเพื่อนคุยทุกสัปดาห์"
+    ],
+    "questions": [
+     "ตอนนี้ใจดีกับตัวเองขึ้นไหม?"
+    ],
+    "body_th": "ปีนี้หนักมาก บางคืนรู้สึกไม่อยากอยู่แล้ว แต่ก็ยังอยากเขียนถึงตัวเองปีหน้า อยากให้ตัวเองปีหน้าใจดีกับตัวเองมากขึ้น อยากกลับไปวาดรูป อยากมีเพื่อนคุยทุกสัปดาห์ อยากนอนหลับให้พอ และอยากบอกตัวเองว่าเราผ่านมาได้แล้ว",
+    "chars": 202,
+    "read_minutes": 1,
+    "hope_tags": [
+     "create",
+     "friends"
+    ],
+    "pii_found": [],
+    "flags": [
+     "crisis_support"
+    ]
+   }
+  },
+  {
+   "def": "Letter",
+   "note": "kid",
+   "value": {
+    "highlights": [
+     "ได้เล่นบอลกับเพื่อนทุกเย็น"
+    ],
+    "proud": [
+     "อ่านหนังสือไดโนเสาร์จบ 3 เล่ม"
+    ],
+    "worries": [
+     "คณิตยาก"
+    ],
+    "hopes": [
+     "ว่ายน้ำเป็น",
+     "ไปทะเล"
+    ],
+    "questions": [
+     "ยังชอบไดโนเสาร์ไหม?"
+    ],
+    "body_th": "ถึงต้นกล้าตอน ป.6 ตอนนี้เราอยู่ ป.5 ชอบเล่นบอลกับเพื่อน อยากว่ายน้ำเป็น อยากได้คะแนนสอบคณิตดีขึ้น อยากให้พี่แพรวพาไปเที่ยวทะเล [ซ่อน] อย่าลืมนะ ปีหน้าเรายังชอบไดโนเสาร์อยู่ไหม",
+    "chars": 165,
+    "read_minutes": 1,
+    "hope_tags": [
+     "learn",
+     "travel",
+     "family"
+    ],
+    "pii_found": [
+     "password"
+    ],
+    "flags": [
+     "pii_redacted",
+     "kid_no_selfie"
+    ]
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "hero 1",
+   "value": {
+    "index": 1,
+    "at": "2027-04-02T19:00+07:00",
+    "hope": "travel",
+    "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'เที่ยว' 🧳 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+    "pct": 25
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "hero 2",
+   "value": {
+    "index": 2,
+    "at": "2027-07-02T19:00+07:00",
+    "hope": "create",
+    "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'งานสร้างสรรค์' 🎨 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+    "pct": 50
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "hero 3",
+   "value": {
+    "index": 3,
+    "at": "2027-10-01T19:00+07:00",
+    "hope": "pet",
+    "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'สัตว์เลี้ยง' 🐾 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+    "pct": 75
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "no hopes 1",
+   "value": {
+    "index": 1,
+    "at": "2027-04-02T19:00+07:00",
+    "hope": null,
+    "text_th": "แคปซูลของคุณยังรออยู่ 🤫 อีกไม่นานแล้ว",
+    "pct": 25
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "no hopes 2",
+   "value": {
+    "index": 2,
+    "at": "2027-07-02T19:00+07:00",
+    "hope": null,
+    "text_th": "แคปซูลของคุณยังรออยู่ 🤫 อีกไม่นานแล้ว",
+    "pct": 50
+   }
+  },
+  {
+   "def": "Hint",
+   "note": "no hopes 3",
+   "value": {
+    "index": 3,
+    "at": "2027-10-01T19:00+07:00",
+    "hope": null,
+    "text_th": "แคปซูลของคุณยังรออยู่ 🤫 อีกไม่นานแล้ว",
+    "pct": 75
+   }
+  },
+  {
+   "def": "Capsule",
+   "note": "hero",
+   "value": {
+    "id": "cap_praew_2569",
+    "owner_id": "u_praew",
+    "sealed_at": "2027-01-01T00:00+07:00",
+    "open_at": "2027-12-31T20:00+07:00",
+    "days_locked": 364,
+    "status": "sealed",
+    "chars": 377,
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "predictions": 12,
+    "snapshot_items": 6,
+    "members": 1,
+    "hints": [
+     {
+      "index": 1,
+      "at": "2027-04-02T19:00+07:00",
+      "hope": "travel",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'เที่ยว' 🧳 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 25
+     },
+     {
+      "index": 2,
+      "at": "2027-07-02T19:00+07:00",
+      "hope": "create",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'งานสร้างสรรค์' 🎨 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 50
+     },
+     {
+      "index": 3,
+      "at": "2027-10-01T19:00+07:00",
+      "hope": "pet",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'สัตว์เลี้ยง' 🐾 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 75
+     }
+    ],
+    "lock": "server_key_release",
+    "backup": "encrypted_export_pdf",
+    "patient_badge": true
+   }
+  },
+  {
+   "def": "Capsule",
+   "note": "birthday",
+   "value": {
+    "id": "cap_praew_bday",
+    "owner_id": "u_praew",
+    "sealed_at": "2026-12-31T22:40+07:00",
+    "open_at": "2027-05-14T09:00+07:00",
+    "days_locked": 133,
+    "status": "sealed",
+    "chars": 377,
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "predictions": 0,
+    "snapshot_items": 0,
+    "members": 1,
+    "hints": [
+     {
+      "index": 1,
+      "at": "2027-02-03T19:00+07:00",
+      "hope": "travel",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'เที่ยว' 🧳 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 25
+     },
+     {
+      "index": 2,
+      "at": "2027-03-08T19:00+07:00",
+      "hope": "create",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'งานสร้างสรรค์' 🎨 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 50
+     },
+     {
+      "index": 3,
+      "at": "2027-04-11T19:00+07:00",
+      "hope": "pet",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'สัตว์เลี้ยง' 🐾 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 75
+     }
+    ],
+    "lock": "server_key_release",
+    "backup": "encrypted_export_pdf",
+    "patient_badge": true
+   }
+  },
+  {
+   "def": "Capsule",
+   "note": "5 years",
+   "value": {
+    "id": "cap_praew_5y",
+    "owner_id": "u_praew",
+    "sealed_at": "2026-12-31T22:40+07:00",
+    "open_at": "2031-12-31T20:00+07:00",
+    "days_locked": 1825,
+    "status": "sealed",
+    "chars": 377,
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "predictions": 0,
+    "snapshot_items": 0,
+    "members": 1,
+    "hints": [
+     {
+      "index": 1,
+      "at": "2028-04-01T19:00+07:00",
+      "hope": "travel",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'เที่ยว' 🧳 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 25
+     },
+     {
+      "index": 2,
+      "at": "2029-07-01T19:00+07:00",
+      "hope": "create",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'งานสร้างสรรค์' 🎨 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 50
+     },
+     {
+      "index": 3,
+      "at": "2030-10-01T19:00+07:00",
+      "hope": "pet",
+      "text_th": "ตัวคุณเมื่อ 31/12/2569 เคยหวังเรื่อง 'สัตว์เลี้ยง' 🐾 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 75
+     }
+    ],
+    "lock": "server_key_release",
+    "backup": "encrypted_export_pdf",
+    "patient_badge": true
+   }
+  },
+  {
+   "def": "Capsule",
+   "note": "family",
+   "value": {
+    "id": "cap_family",
+    "owner_id": "u_praew",
+    "sealed_at": "2027-01-01T00:00+07:00",
+    "open_at": "2027-12-31T20:00+07:00",
+    "days_locked": 364,
+    "status": "sealed",
+    "chars": 377,
+    "hope_tags": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "predictions": 0,
+    "snapshot_items": 0,
+    "members": 4,
+    "hints": [
+     {
+      "index": 1,
+      "at": "2027-04-02T19:00+07:00",
+      "hope": "travel",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'เที่ยว' 🧳 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 25
+     },
+     {
+      "index": 2,
+      "at": "2027-07-02T19:00+07:00",
+      "hope": "create",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'งานสร้างสรรค์' 🎨 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 50
+     },
+     {
+      "index": 3,
+      "at": "2027-10-01T19:00+07:00",
+      "hope": "pet",
+      "text_th": "ตัวคุณเมื่อ 1/1/2570 เคยหวังเรื่อง 'สัตว์เลี้ยง' 🐾 ไว้ ตอนนี้เป็นยังไงบ้าง? 🤫",
+      "pct": 75
+     }
+    ],
+    "lock": "server_key_release",
+    "backup": "encrypted_export_pdf",
+    "patient_badge": true
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "2026-12-31T22:40+07:00",
+   "value": {
+    "target": "2027-01-01T00:00+07:00",
+    "seconds_left": 4800,
+    "d": 0,
+    "h": 1,
+    "m": 20,
+    "s": 0,
+    "phase": "counting",
+    "label_th": "อีก 1 ชม. 20 นาที"
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "2026-12-31T23:10+07:00",
+   "value": {
+    "target": "2027-01-01T00:00+07:00",
+    "seconds_left": 3000,
+    "d": 0,
+    "h": 0,
+    "m": 50,
+    "s": 0,
+    "phase": "last_hour",
+    "label_th": "อีก 50 นาที 0 วินาที จะปิดผนึก"
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "2026-12-31T23:59:30+07:00",
+   "value": {
+    "target": "2027-01-01T00:00+07:00",
+    "seconds_left": 30,
+    "d": 0,
+    "h": 0,
+    "m": 0,
+    "s": 30,
+    "phase": "final_minute",
+    "label_th": "อีก 30 วินาที ⏳"
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "2026-12-31T23:59:53+07:00",
+   "value": {
+    "target": "2027-01-01T00:00+07:00",
+    "seconds_left": 7,
+    "d": 0,
+    "h": 0,
+    "m": 0,
+    "s": 7,
+    "phase": "final_ten",
+    "label_th": "7!"
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "2027-01-01T00:00:05+07:00",
+   "value": {
+    "target": "2027-01-01T00:00+07:00",
+    "seconds_left": 0,
+    "d": 0,
+    "h": 0,
+    "m": 0,
+    "s": 0,
+    "phase": "celebrate",
+    "label_th": "สวัสดีปีใหม่! 🎆 ปิดผนึกแล้ว"
+   }
+  },
+  {
+   "def": "Countdown",
+   "note": "to open",
+   "value": {
+    "target": "2027-12-31T20:00+07:00",
+    "seconds_left": 31526400,
+    "d": 364,
+    "h": 21,
+    "m": 20,
+    "s": 0,
+    "phase": "counting",
+    "label_th": "อีก 364 วัน 21 ชม. 20 นาที"
+   }
+  },
+  {
+   "def": "OpenGate",
+   "note": "locked",
+   "value": {
+    "open": false,
+    "reason": "locked",
+    "wait_minutes": 307320,
+    "flag": "locked"
+   }
+  },
+  {
+   "def": "OpenGate",
+   "note": "cooldown",
+   "value": {
+    "open": false,
+    "reason": "cooldown",
+    "wait_minutes": 60,
+    "flag": "early_open"
+   }
+  },
+  {
+   "def": "OpenGate",
+   "note": "early",
+   "value": {
+    "open": true,
+    "reason": "early",
+    "wait_minutes": 0,
+    "flag": "early_open"
+   }
+  },
+  {
+   "def": "OpenGate",
+   "note": "time",
+   "value": {
+    "open": true,
+    "reason": "time",
+    "wait_minutes": 0,
+    "flag": null
+   }
+  },
+  {
+   "def": "PredictionScore",
+   "note": "hero 75%",
+   "value": {
+    "answered": 12,
+    "points": 9.0,
+    "pct": 75,
+    "title_th": "เดาใกล้มาก 👏",
+    "title_en": "So close",
+    "rows": [
+     {
+      "key": "kaprao_price",
+      "q_th": "กะเพราไข่ดาวร้านประจำจะราคาเท่าไร",
+      "predicted": 65,
+      "actual": 70,
+      "points": 1.0
+     },
+     {
+      "key": "milk_tea_price",
+      "q_th": "ชานมไข่มุกแก้วโปรดจะราคาเท่าไร",
+      "predicted": 55,
+      "actual": 65,
+      "points": 0.5
+     },
+     {
+      "key": "same_phone",
+      "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "same_hair",
+      "q_th": "ทรงผมจะเหมือนวันนี้ไหม",
+      "predicted": false,
+      "actual": false,
+      "points": 1.0
+     },
+     {
+      "key": "same_home",
+      "q_th": "จะยังอยู่บ้าน/ห้องเดิมไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "new_pet",
+      "q_th": "จะมีสัตว์เลี้ยงตัวใหม่ไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "trips",
+      "q_th": "จะไปเที่ยวต่างจังหวัดกี่ทริป",
+      "predicted": 3,
+      "actual": 4,
+      "points": 1.0
+     },
+     {
+      "key": "books",
+      "q_th": "จะอ่านหนังสือจบกี่เล่ม",
+      "predicted": 6,
+      "actual": 3,
+      "points": 0.5
+     },
+     {
+      "key": "screen_hours",
+      "q_th": "เวลาหน้าจอเฉลี่ยต่อวัน (ชั่วโมง)",
+      "predicted": 5,
+      "actual": 6,
+      "points": 1.0
+     },
+     {
+      "key": "happiest_month",
+      "q_th": "เดือนไหนจะสนุกที่สุด",
+      "predicted": "เม.ย.",
+      "actual": "พ.ย.",
+      "points": 0.0
+     },
+     {
+      "key": "top_song",
+      "q_th": "เพลงที่จะฟังวนบ่อยสุด",
+      "predicted": "เพลงประจำร้าน",
+      "actual": "เพลงใหม่ที่ได้ยินในร้าน",
+      "points": 0.0
+     },
+     {
+      "key": "new_skill",
+      "q_th": "ทักษะใหม่ที่จะทำได้",
+      "predicted": "วาดสีน้ำ",
+      "actual": "วาดสีน้ำ",
+      "points": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "def": "PredictionScore",
+   "note": "perfect",
+   "value": {
+    "answered": 12,
+    "points": 12.0,
+    "pct": 100,
+    "title_th": "รู้ใจตัวเองสุด ๆ 🎯",
+    "title_en": "Knows-myself pro",
+    "rows": [
+     {
+      "key": "kaprao_price",
+      "q_th": "กะเพราไข่ดาวร้านประจำจะราคาเท่าไร",
+      "predicted": 65,
+      "actual": 65,
+      "points": 1.0
+     },
+     {
+      "key": "milk_tea_price",
+      "q_th": "ชานมไข่มุกแก้วโปรดจะราคาเท่าไร",
+      "predicted": 55,
+      "actual": 55,
+      "points": 1.0
+     },
+     {
+      "key": "same_phone",
+      "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "same_hair",
+      "q_th": "ทรงผมจะเหมือนวันนี้ไหม",
+      "predicted": false,
+      "actual": false,
+      "points": 1.0
+     },
+     {
+      "key": "same_home",
+      "q_th": "จะยังอยู่บ้าน/ห้องเดิมไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "new_pet",
+      "q_th": "จะมีสัตว์เลี้ยงตัวใหม่ไหม",
+      "predicted": true,
+      "actual": true,
+      "points": 1.0
+     },
+     {
+      "key": "trips",
+      "q_th": "จะไปเที่ยวต่างจังหวัดกี่ทริป",
+      "predicted": 3,
+      "actual": 3,
+      "points": 1.0
+     },
+     {
+      "key": "books",
+      "q_th": "จะอ่านหนังสือจบกี่เล่ม",
+      "predicted": 6,
+      "actual": 6,
+      "points": 1.0
+     },
+     {
+      "key": "screen_hours",
+      "q_th": "เวลาหน้าจอเฉลี่ยต่อวัน (ชั่วโมง)",
+      "predicted": 5,
+      "actual": 5,
+      "points": 1.0
+     },
+     {
+      "key": "happiest_month",
+      "q_th": "เดือนไหนจะสนุกที่สุด",
+      "predicted": "เม.ย.",
+      "actual": "เม.ย.",
+      "points": 1.0
+     },
+     {
+      "key": "top_song",
+      "q_th": "เพลงที่จะฟังวนบ่อยสุด",
+      "predicted": "เพลงประจำร้าน",
+      "actual": "เพลงประจำร้าน",
+      "points": 1.0
+     },
+     {
+      "key": "new_skill",
+      "q_th": "ทักษะใหม่ที่จะทำได้",
+      "predicted": "วาดสีน้ำ",
+      "actual": "วาดสีน้ำ",
+      "points": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "def": "PredictionScore",
+   "note": "miss",
+   "value": {
+    "answered": 1,
+    "points": 0.0,
+    "pct": 0,
+    "title_th": "ปีนี้เซอร์ไพรส์ตัวเอง 🎁",
+    "title_en": "Surprised myself",
+    "rows": [
+     {
+      "key": "same_phone",
+      "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+      "predicted": true,
+      "actual": false,
+      "points": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "def": "PredictionScore",
+   "note": "none",
+   "value": {
+    "answered": 0,
+    "points": 0.0,
+    "pct": 0,
+    "title_th": "ปีนี้เซอร์ไพรส์ตัวเอง 🎁",
+    "title_en": "Surprised myself",
+    "rows": []
+   }
+  },
+  {
+   "def": "SnapshotCompare",
+   "note": "2569→2570",
+   "value": {
+    "rows": [
+     {
+      "key": "kaprao",
+      "name_th": "กะเพราไข่ดาว",
+      "emoji": "🍳",
+      "then": 60,
+      "now": 65,
+      "change_pct": 8.3
+     },
+     {
+      "key": "milk_tea",
+      "name_th": "ชานมไข่มุก",
+      "emoji": "🧋",
+      "then": 50,
+      "now": 55,
+      "change_pct": 10.0
+     },
+     {
+      "key": "bts",
+      "name_th": "รถไฟฟ้าเที่ยวที่นั่งประจำ",
+      "emoji": "🚆",
+      "then": 47,
+      "now": 47,
+      "change_pct": 0.0
+     },
+     {
+      "key": "movie",
+      "name_th": "ตั๋วหนัง",
+      "emoji": "🎬",
+      "then": 220,
+      "now": 240,
+      "change_pct": 9.1
+     },
+     {
+      "key": "haircut",
+      "name_th": "ตัดผม",
+      "emoji": "💇",
+      "then": 250,
+      "now": 250,
+      "change_pct": 0.0
+     },
+     {
+      "key": "coffee",
+      "name_th": "กาแฟเย็น",
+      "emoji": "☕",
+      "then": 55,
+      "now": 60,
+      "change_pct": 9.1
+     }
+    ],
+    "went_up": 4,
+    "same": 2,
+    "biggest_th": "🧋 ชานมไข่มุก 50→55 บาท",
+    "note_th": "ตัวเลขที่คุณจดเอง ใช้ดูเล่นเพื่อความทรงจำ ไม่ใช่ข้อมูลเศรษฐกิจ"
+   }
+  },
+  {
+   "def": "SnapshotCompare",
+   "note": "empty",
+   "value": {
+    "rows": [],
+    "went_up": 0,
+    "same": 0,
+    "biggest_th": "",
+    "note_th": "ตัวเลขที่คุณจดเอง ใช้ดูเล่นเพื่อความทรงจำ ไม่ใช่ข้อมูลเศรษฐกิจ"
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "hero watercolor",
+   "value": {
+    "style": "watercolor",
+    "hopes": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "prompt_en": "A soft watercolour illustration postcard titled 'Hello from 2027'. The person from the reference selfie (same face, same age, same body) is standing at a misty mountain viewpoint at sunrise with a small backpack. Small inset vignettes: painting at an easel with finished artworks on the wall, sitting on a sofa cuddling a happy cat and a puppy. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": true,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [
+     "body"
+    ],
+    "flags": [
+     "ai_postcard",
+     "claim_in_hope"
+    ]
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "anime_soft",
+   "value": {
+    "style": "anime_soft",
+    "hopes": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "prompt_en": "A gentle anime-style illustration postcard titled 'Hello from 2027'. The person from the reference selfie (same face, same age, same body) is standing at a misty mountain viewpoint at sunrise with a small backpack. Small inset vignettes: painting at an easel with finished artworks on the wall, sitting on a sofa cuddling a happy cat and a puppy. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": true,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [],
+    "flags": [
+     "ai_postcard"
+    ]
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "clay3d",
+   "value": {
+    "style": "clay3d",
+    "hopes": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "prompt_en": "A cute 3D clay render postcard titled 'Hello from 2027'. The person from the reference selfie (same face, same age, same body) is standing at a misty mountain viewpoint at sunrise with a small backpack. Small inset vignettes: painting at an easel with finished artworks on the wall, sitting on a sofa cuddling a happy cat and a puppy. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": true,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [],
+    "flags": [
+     "ai_postcard"
+    ]
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "retro_postcard",
+   "value": {
+    "style": "retro_postcard",
+    "hopes": [
+     "travel",
+     "create",
+     "pet"
+    ],
+    "prompt_en": "A 1970s retro travel-postcard illustration postcard titled 'Hello from 2027'. The person from the reference selfie (same face, same age, same body) is standing at a misty mountain viewpoint at sunrise with a small backpack. Small inset vignettes: painting at an easel with finished artworks on the wall, sitting on a sofa cuddling a happy cat and a puppy. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": true,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [],
+    "flags": [
+     "ai_postcard"
+    ]
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "claims + kid",
+   "value": {
+    "style": "clay3d",
+    "hopes": [
+     "career"
+    ],
+    "prompt_en": "A cute 3D clay render postcard titled 'Hello from 2027'. The person from the reference avatar (same face, same age, same body) is presenting confidently to a small smiling team in a bright office. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": false,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [
+     "health",
+     "money"
+    ],
+    "flags": [
+     "ai_postcard",
+     "claim_in_hope",
+     "kid_no_selfie"
+    ]
+   }
+  },
+  {
+   "def": "PostcardRequest",
+   "note": "default",
+   "value": {
+    "style": "anime_soft",
+    "hopes": [
+     "friends"
+    ],
+    "prompt_en": "A gentle anime-style illustration postcard titled 'Hello from 2027'. The person from the reference selfie (same face, same age, same body) is laughing with friends on a picnic mat in a park. Warm New-Year evening light, gentle fireworks in the sky, stamp in the corner.",
+    "use_selfie": true,
+    "negative_en": "ageing, weight change, body reshaping, skin whitening, money, cash, gold, luxury cars, lottery, hospital, text, logos, real celebrities",
+    "size": "1080x1350",
+    "label_th": "ภาพจินตนาการจาก AI · ไม่ใช่คำทำนาย",
+    "claims_removed": [],
+    "flags": [
+     "ai_postcard"
+    ]
+   }
+  },
+  {
+   "def": "GroupCapsule",
+   "note": "family collecting",
+   "value": {
+    "members": [
+     {
+      "member_id": "u_praew",
+      "name_th": "แพรว",
+      "written": true,
+      "chars": 377,
+      "needs_guardian": false
+     },
+     {
+      "member_id": "u_jan",
+      "name_th": "แม่จันทร์",
+      "written": true,
+      "chars": 210,
+      "needs_guardian": false
+     },
+     {
+      "member_id": "u_tonkla",
+      "name_th": "ต้นกล้า",
+      "written": true,
+      "chars": 165,
+      "needs_guardian": true
+     },
+     {
+      "member_id": "u_mew",
+      "name_th": "มิว",
+      "written": false,
+      "chars": 0,
+      "needs_guardian": false
+     }
+    ],
+    "count": 4,
+    "written": 3,
+    "waiting_th": [
+     "มิว"
+    ],
+    "seal_at": "2027-01-01T00:00+07:00",
+    "invite_code": "FM-RAEW-27",
+    "status": "collecting",
+    "flags": [
+     "kid_no_selfie"
+    ]
+   }
+  },
+  {
+   "def": "GroupCapsule",
+   "note": "ready",
+   "value": {
+    "members": [
+     {
+      "member_id": "u_praew",
+      "name_th": "แพรว",
+      "written": true,
+      "chars": 377,
+      "needs_guardian": false
+     },
+     {
+      "member_id": "u_jan",
+      "name_th": "แม่จันทร์",
+      "written": true,
+      "chars": 210,
+      "needs_guardian": false
+     }
+    ],
+    "count": 2,
+    "written": 2,
+    "waiting_th": [],
+    "seal_at": "2027-01-01T00:00+07:00",
+    "invite_code": "FM-RAEW-27",
+    "status": "ready",
+    "flags": []
+   }
+  },
+  {
+   "def": "Chain",
+   "note": "3 years",
+   "value": {
+    "capsules": 3,
+    "streak": 3,
+    "best_streak": 3,
+    "badges": [
+     {
+      "key": "first_capsule",
+      "name_th": "แคปซูลแรก ⏳"
+     },
+     {
+      "key": "two_years",
+      "name_th": "เขียนถึงตัวเอง 2 ปีติด 💌"
+     },
+     {
+      "key": "three_years",
+      "name_th": "นักเดินทางข้ามเวลา 🚀"
+     }
+    ],
+    "next_badge_th": "ห้าปีไม่ขาด 🌟",
+    "to_next": 2
+   }
+  },
+  {
+   "def": "Chain",
+   "note": "broken",
+   "value": {
+    "capsules": 3,
+    "streak": 2,
+    "best_streak": 2,
+    "badges": [
+     {
+      "key": "first_capsule",
+      "name_th": "แคปซูลแรก ⏳"
+     },
+     {
+      "key": "two_years",
+      "name_th": "เขียนถึงตัวเอง 2 ปีติด 💌"
+     }
+    ],
+    "next_badge_th": "นักเดินทางข้ามเวลา 🚀",
+    "to_next": 1
+   }
+  },
+  {
+   "def": "Chain",
+   "note": "new",
+   "value": {
+    "capsules": 0,
+    "streak": 0,
+    "best_streak": 0,
+    "badges": [],
+    "next_badge_th": "แคปซูลแรก ⏳",
+    "to_next": 1
+   }
+  },
+  {
+   "def": "Chain",
+   "note": "5 years",
+   "value": {
+    "capsules": 5,
+    "streak": 5,
+    "best_streak": 5,
+    "badges": [
+     {
+      "key": "first_capsule",
+      "name_th": "แคปซูลแรก ⏳"
+     },
+     {
+      "key": "two_years",
+      "name_th": "เขียนถึงตัวเอง 2 ปีติด 💌"
+     },
+     {
+      "key": "three_years",
+      "name_th": "นักเดินทางข้ามเวลา 🚀"
+     },
+     {
+      "key": "five_years",
+      "name_th": "ห้าปีไม่ขาด 🌟"
+     }
+    ],
+    "next_badge_th": null,
+    "to_next": 0
+   }
+  },
+  {
+   "def": "Reveal",
+   "note": "on time",
+   "value": {
+    "opened": true,
+    "gate": {
+     "open": true,
+     "reason": "time",
+     "wait_minutes": 0,
+     "flag": null
+    },
+    "days_waited": 364,
+    "letter_chars": 377,
+    "read_minutes": 1,
+    "hopes": [
+     "เที่ยว",
+     "งานสร้างสรรค์",
+     "สัตว์เลี้ยง"
+    ],
+    "questions_th": [
+     "เลิกนอนตีสองได้หรือยัง?",
+     "ร้านเป็นยังไงบ้าง?"
+    ],
+    "score": {
+     "answered": 12,
+     "points": 9.0,
+     "pct": 75,
+     "title_th": "เดาใกล้มาก 👏",
+     "title_en": "So close",
+     "rows": [
+      {
+       "key": "kaprao_price",
+       "q_th": "กะเพราไข่ดาวร้านประจำจะราคาเท่าไร",
+       "predicted": 65,
+       "actual": 70,
+       "points": 1.0
+      },
+      {
+       "key": "milk_tea_price",
+       "q_th": "ชานมไข่มุกแก้วโปรดจะราคาเท่าไร",
+       "predicted": 55,
+       "actual": 65,
+       "points": 0.5
+      },
+      {
+       "key": "same_phone",
+       "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "same_hair",
+       "q_th": "ทรงผมจะเหมือนวันนี้ไหม",
+       "predicted": false,
+       "actual": false,
+       "points": 1.0
+      },
+      {
+       "key": "same_home",
+       "q_th": "จะยังอยู่บ้าน/ห้องเดิมไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "new_pet",
+       "q_th": "จะมีสัตว์เลี้ยงตัวใหม่ไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "trips",
+       "q_th": "จะไปเที่ยวต่างจังหวัดกี่ทริป",
+       "predicted": 3,
+       "actual": 4,
+       "points": 1.0
+      },
+      {
+       "key": "books",
+       "q_th": "จะอ่านหนังสือจบกี่เล่ม",
+       "predicted": 6,
+       "actual": 3,
+       "points": 0.5
+      },
+      {
+       "key": "screen_hours",
+       "q_th": "เวลาหน้าจอเฉลี่ยต่อวัน (ชั่วโมง)",
+       "predicted": 5,
+       "actual": 6,
+       "points": 1.0
+      },
+      {
+       "key": "happiest_month",
+       "q_th": "เดือนไหนจะสนุกที่สุด",
+       "predicted": "เม.ย.",
+       "actual": "พ.ย.",
+       "points": 0.0
+      },
+      {
+       "key": "top_song",
+       "q_th": "เพลงที่จะฟังวนบ่อยสุด",
+       "predicted": "เพลงประจำร้าน",
+       "actual": "เพลงใหม่ที่ได้ยินในร้าน",
+       "points": 0.0
+      },
+      {
+       "key": "new_skill",
+       "q_th": "ทักษะใหม่ที่จะทำได้",
+       "predicted": "วาดสีน้ำ",
+       "actual": "วาดสีน้ำ",
+       "points": 1.0
+      }
+     ]
+    },
+    "snapshot": {
+     "rows": [
+      {
+       "key": "kaprao",
+       "name_th": "กะเพราไข่ดาว",
+       "emoji": "🍳",
+       "then": 60,
+       "now": 65,
+       "change_pct": 8.3
+      },
+      {
+       "key": "milk_tea",
+       "name_th": "ชานมไข่มุก",
+       "emoji": "🧋",
+       "then": 50,
+       "now": 55,
+       "change_pct": 10.0
+      },
+      {
+       "key": "bts",
+       "name_th": "รถไฟฟ้าเที่ยวที่นั่งประจำ",
+       "emoji": "🚆",
+       "then": 47,
+       "now": 47,
+       "change_pct": 0.0
+      },
+      {
+       "key": "movie",
+       "name_th": "ตั๋วหนัง",
+       "emoji": "🎬",
+       "then": 220,
+       "now": 240,
+       "change_pct": 9.1
+      },
+      {
+       "key": "haircut",
+       "name_th": "ตัดผม",
+       "emoji": "💇",
+       "then": 250,
+       "now": 250,
+       "change_pct": 0.0
+      },
+      {
+       "key": "coffee",
+       "name_th": "กาแฟเย็น",
+       "emoji": "☕",
+       "then": 55,
+       "now": 60,
+       "change_pct": 9.1
+      }
+     ],
+     "went_up": 4,
+     "same": 2,
+     "biggest_th": "🧋 ชานมไข่มุก 50→55 บาท",
+     "note_th": "ตัวเลขที่คุณจดเอง ใช้ดูเล่นเพื่อความทรงจำ ไม่ใช่ข้อมูลเศรษฐกิจ"
+    },
+    "patient_badge": true,
+    "write_back_th": "เขียนตอบตัวเองปีหน้าต่อเลยไหม? ✍️ (เริ่มแคปซูลปี 2028)"
+   }
+  },
+  {
+   "def": "Reveal",
+   "note": "locked",
+   "value": {
+    "opened": false,
+    "gate": {
+     "open": false,
+     "reason": "locked",
+     "wait_minutes": 219480,
+     "flag": "locked"
+    }
+   }
+  },
+  {
+   "def": "Reveal",
+   "note": "early",
+   "value": {
+    "opened": true,
+    "gate": {
+     "open": true,
+     "reason": "early",
+     "wait_minutes": 0,
+     "flag": "early_open"
+    },
+    "days_waited": 213,
+    "letter_chars": 377,
+    "read_minutes": 1,
+    "hopes": [
+     "เที่ยว",
+     "งานสร้างสรรค์",
+     "สัตว์เลี้ยง"
+    ],
+    "questions_th": [
+     "เลิกนอนตีสองได้หรือยัง?",
+     "ร้านเป็นยังไงบ้าง?"
+    ],
+    "score": {
+     "answered": 12,
+     "points": 8.0,
+     "pct": 67,
+     "title_th": "เดาใกล้มาก 👏",
+     "title_en": "So close",
+     "rows": [
+      {
+       "key": "kaprao_price",
+       "q_th": "กะเพราไข่ดาวร้านประจำจะราคาเท่าไร",
+       "predicted": 65,
+       "actual": 70,
+       "points": 1.0
+      },
+      {
+       "key": "milk_tea_price",
+       "q_th": "ชานมไข่มุกแก้วโปรดจะราคาเท่าไร",
+       "predicted": 55,
+       "actual": 65,
+       "points": 0.5
+      },
+      {
+       "key": "same_phone",
+       "q_th": "จะยังใช้มือถือเครื่องนี้อยู่ไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "same_hair",
+       "q_th": "ทรงผมจะเหมือนวันนี้ไหม",
+       "predicted": false,
+       "actual": false,
+       "points": 1.0
+      },
+      {
+       "key": "same_home",
+       "q_th": "จะยังอยู่บ้าน/ห้องเดิมไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "new_pet",
+       "q_th": "จะมีสัตว์เลี้ยงตัวใหม่ไหม",
+       "predicted": true,
+       "actual": true,
+       "points": 1.0
+      },
+      {
+       "key": "trips",
+       "q_th": "จะไปเที่ยวต่างจังหวัดกี่ทริป",
+       "predicted": 3,
+       "actual": 4,
+       "points": 1.0
+      },
+      {
+       "key": "books",
+       "q_th": "จะอ่านหนังสือจบกี่เล่ม",
+       "predicted": 6,
+       "actual": 3,
+       "points": 0.5
+      },
+      {
+       "key": "screen_hours",
+       "q_th": "เวลาหน้าจอเฉลี่ยต่อวัน (ชั่วโมง)",
+       "predicted": 5,
+       "actual": 6,
+       "points": 1.0
+      },
+      {
+       "key": "happiest_month",
+       "q_th": "เดือนไหนจะสนุกที่สุด",
+       "predicted": "เม.ย.",
+       "actual": "พ.ย.",
+       "points": 0.0
+      },
+      {
+       "key": "top_song",
+       "q_th": "เพลงที่จะฟังวนบ่อยสุด",
+       "predicted": "เพลงประจำร้าน",
+       "actual": "เพลงใหม่ที่ได้ยินในร้าน",
+       "points": 0.0
+      },
+      {
+       "key": "new_skill",
+       "q_th": "ทักษะใหม่ที่จะทำได้",
+       "predicted": "วาดสีน้ำ",
+       "actual": "วาดสีน้ำ",
+       "points": 0.0
+      }
+     ]
+    },
+    "snapshot": {
+     "rows": [],
+     "went_up": 0,
+     "same": 0,
+     "biggest_th": "",
+     "note_th": "ตัวเลขที่คุณจดเอง ใช้ดูเล่นเพื่อความทรงจำ ไม่ใช่ข้อมูลเศรษฐกิจ"
+    },
+    "patient_badge": false,
+    "write_back_th": "เขียนตอบตัวเองปีหน้าต่อเลยไหม? ✍️ (เริ่มแคปซูลปี 2028)"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "sealed",
+   "value": {
+    "kind": "sealed",
+    "size": "1080x1350",
+    "title_th": "ปิดผนึกแล้ว ⏳ เปิดอีกที 31 ธ.ค. 2570",
+    "sub_th": "อีก 364 วัน · คุณเขียนถึงตัวเองปีหน้าหรือยัง?",
+    "content_shown": false,
+    "watermark": "FutureMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "score",
+   "value": {
+    "kind": "reveal_score",
+    "size": "1080x1350",
+    "title_th": "ทายตัวเองถูก 75%",
+    "sub_th": "เดาใกล้มาก 👏",
+    "content_shown": false,
+    "watermark": "FutureMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "group",
+   "value": {
+    "kind": "group",
+    "size": "1080x1350",
+    "title_th": "แคปซูลครอบครัว 4 คน 💌",
+    "sub_th": "เขียนแล้ว 3/4 · ปิดผนึกเที่ยงคืน",
+    "content_shown": false,
+    "watermark": "FutureMe · AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "15",
+   "value": {
+    "seconds": 15,
+    "ratio": "9:16",
+    "bpm": 120,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 1.95,
+      "caption_th": "เขียนถึงตัวเองปีหน้า ถ้าเปิดอ่านจะเป็นยังไง?"
+     },
+     {
+      "kind": "build",
+      "start": 1.95,
+      "end": 3.75,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "talk",
+      "start": 3.75,
+      "end": 6.3,
+      "caption_th": "พูด 30 วิ AI เรียบเรียงเป็นจดหมาย"
+     },
+     {
+      "kind": "postcard",
+      "start": 6.3,
+      "end": 9.0,
+      "caption_th": "โปสการ์ดจากตัวฉันปี 2027 ✨"
+     },
+     {
+      "kind": "predict",
+      "start": 9.0,
+      "end": 10.8,
+      "caption_th": "ทายปีหน้า 5 ข้อ"
+     },
+     {
+      "kind": "seal",
+      "start": 10.8,
+      "end": 13.2,
+      "caption_th": "ปิดผนึกตอนเที่ยงคืน 🎆"
+     },
+     {
+      "kind": "cta",
+      "start": 13.2,
+      "end": 15.0,
+      "caption_th": "คอมเมนต์ FUTURE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "FutureMe"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "20",
+   "value": {
+    "seconds": 20,
+    "ratio": "9:16",
+    "bpm": 120,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.6,
+      "caption_th": "เขียนถึงตัวเองปีหน้า ถ้าเปิดอ่านจะเป็นยังไง?"
+     },
+     {
+      "kind": "build",
+      "start": 2.6,
+      "end": 5.0,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "talk",
+      "start": 5.0,
+      "end": 8.4,
+      "caption_th": "พูด 30 วิ AI เรียบเรียงเป็นจดหมาย"
+     },
+     {
+      "kind": "postcard",
+      "start": 8.4,
+      "end": 12.0,
+      "caption_th": "โปสการ์ดจากตัวฉันปี 2027 ✨"
+     },
+     {
+      "kind": "predict",
+      "start": 12.0,
+      "end": 14.4,
+      "caption_th": "ทายปีหน้า 5 ข้อ"
+     },
+     {
+      "kind": "seal",
+      "start": 14.4,
+      "end": 17.6,
+      "caption_th": "ปิดผนึกตอนเที่ยงคืน 🎆"
+     },
+     {
+      "kind": "cta",
+      "start": 17.6,
+      "end": 20.0,
+      "caption_th": "คอมเมนต์ FUTURE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "FutureMe"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "24",
+   "value": {
+    "seconds": 24,
+    "ratio": "9:16",
+    "bpm": 120,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.12,
+      "caption_th": "เขียนถึงตัวเองปีหน้า ถ้าเปิดอ่านจะเป็นยังไง?"
+     },
+     {
+      "kind": "build",
+      "start": 3.12,
+      "end": 6.0,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "talk",
+      "start": 6.0,
+      "end": 10.08,
+      "caption_th": "พูด 30 วิ AI เรียบเรียงเป็นจดหมาย"
+     },
+     {
+      "kind": "postcard",
+      "start": 10.08,
+      "end": 14.4,
+      "caption_th": "โปสการ์ดจากตัวฉันปี 2027 ✨"
+     },
+     {
+      "kind": "predict",
+      "start": 14.4,
+      "end": 17.28,
+      "caption_th": "ทายปีหน้า 5 ข้อ"
+     },
+     {
+      "kind": "seal",
+      "start": 17.28,
+      "end": 21.12,
+      "caption_th": "ปิดผนึกตอนเที่ยงคืน 🎆"
+     },
+     {
+      "kind": "cta",
+      "start": 21.12,
+      "end": 24.0,
+      "caption_th": "คอมเมนต์ FUTURE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "FutureMe"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "30",
+   "value": {
+    "seconds": 30,
+    "ratio": "9:16",
+    "bpm": 120,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.9,
+      "caption_th": "เขียนถึงตัวเองปีหน้า ถ้าเปิดอ่านจะเป็นยังไง?"
+     },
+     {
+      "kind": "build",
+      "start": 3.9,
+      "end": 7.5,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "talk",
+      "start": 7.5,
+      "end": 12.6,
+      "caption_th": "พูด 30 วิ AI เรียบเรียงเป็นจดหมาย"
+     },
+     {
+      "kind": "postcard",
+      "start": 12.6,
+      "end": 18.0,
+      "caption_th": "โปสการ์ดจากตัวฉันปี 2027 ✨"
+     },
+     {
+      "kind": "predict",
+      "start": 18.0,
+      "end": 21.6,
+      "caption_th": "ทายปีหน้า 5 ข้อ"
+     },
+     {
+      "kind": "seal",
+      "start": 21.6,
+      "end": 26.4,
+      "caption_th": "ปิดผนึกตอนเที่ยงคืน 🎆"
+     },
+     {
+      "kind": "cta",
+      "start": 26.4,
+      "end": 30.0,
+      "caption_th": "คอมเมนต์ FUTURE รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "FutureMe"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 0,
+    "left": 3,
+    "blocked": false,
+    "capsules_per_year": 1,
+    "capsule_blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(2,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 2,
+    "left": 1,
+    "blocked": false,
+    "capsules_per_year": 1,
+    "capsule_blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(3,)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 3,
+    "left": 0,
+    "blocked": true,
+    "capsules_per_year": 1,
+    "capsule_blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(5, 'plus')",
+   "value": {
+    "plan": "plus",
+    "renders_per_day": 20,
+    "used": 5,
+    "left": 15,
+    "blocked": false,
+    "capsules_per_year": 12,
+    "capsule_blocked": false
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0, 'free', 1)",
+   "value": {
+    "plan": "free",
+    "renders_per_day": 3,
+    "used": 0,
+    "left": 3,
+    "blocked": false,
+    "capsules_per_year": 1,
+    "capsule_blocked": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((),){}",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [],
+    "messages_th": [
+     "พร้อมปิดผนึก"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('pii_redacted',),){}",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "pii_redacted"
+    ],
+    "messages_th": [
+     "เราซ่อนเบอร์โทร/เลขบัตร/เลขบัญชีในจดหมายให้แล้ว ไม่ควรเก็บข้อมูลแบบนี้ไว้ในแคปซูล"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 11){}",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "kid_no_selfie"
+    ],
+    "messages_th": [
+     "อายุต่ำกว่า 13 ปี ใช้อวาตาร์แทนรูปจริง และให้ผู้ปกครองเป็นคนส่งคำเชิญกลุ่ม"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((), 6){}",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "under_age"
+    ],
+    "messages_th": [
+     "อายุต่ำกว่า 8 ปี ให้ผู้ปกครองสร้างแคปซูลแทน"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "((),){'sharing': True, 'include_content': True}",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "content_in_share"
+    ],
+    "messages_th": [
+     "การ์ดแชร์โชว์ได้แค่ซองและเวลานับถอยหลัง ห้ามมีเนื้อหาจดหมาย"
+    ],
+    "share_allowed": false
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "(('crisis_support',),){}",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "crisis_support"
+    ],
+    "messages_th": [
+     "ถ้าตอนนี้รู้สึกหนักใจ คุยกับคนที่ไว้ใจได้ หรือโทรสายด่วนสุขภาพจิต 1323 ได้ตลอด 24 ชม. จดหมายของคุณยังบันทึกไว้ได้ตามปกติ"
+    ],
+    "share_allowed": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "None",
+   "value": {
+    "flag": null,
+    "level": "ok",
+    "message_th": "พร้อมปิดผนึก",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "pii_redacted",
+   "value": {
+    "flag": "pii_redacted",
+    "level": "warn",
+    "message_th": "เราซ่อนเบอร์โทร/เลขบัตร/เลขบัญชีในจดหมายให้แล้ว ไม่ควรเก็บข้อมูลแบบนี้ไว้ในแคปซูล",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "claim_in_hope",
+   "value": {
+    "flag": "claim_in_hope",
+    "level": "warn",
+    "message_th": "เรื่องหุ่น สุขภาพ หรือเงิน เราไม่วาดเป็นภาพ 'ก่อน-หลัง' แต่เปลี่ยนเป็นฉากความสุขแทน",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "crisis_support",
+   "value": {
+    "flag": "crisis_support",
+    "level": "warn",
+    "message_th": "ถ้าตอนนี้รู้สึกหนักใจ คุยกับคนที่ไว้ใจได้ หรือโทรสายด่วนสุขภาพจิต 1323 ได้ตลอด 24 ชม. จดหมายของคุณยังบันทึกไว้ได้ตามปกติ",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "kid_no_selfie",
+   "value": {
+    "flag": "kid_no_selfie",
+    "level": "warn",
+    "message_th": "อายุต่ำกว่า 13 ปี ใช้อวาตาร์แทนรูปจริง และให้ผู้ปกครองเป็นคนส่งคำเชิญกลุ่ม",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "under_age",
+   "value": {
+    "flag": "under_age",
+    "level": "stop",
+    "message_th": "อายุต่ำกว่า 8 ปี ให้ผู้ปกครองสร้างแคปซูลแทน",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "early_open",
+   "value": {
+    "flag": "early_open",
+    "level": "warn",
+    "message_th": "เปิดก่อนกำหนดต้องรอ 24 ชม. และเหรียญ 'อดใจได้' จะหายไป",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "locked",
+   "value": {
+    "flag": "locked",
+    "level": "stop",
+    "message_th": "ยังไม่ถึงเวลาเปิดแคปซูล",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "content_in_share",
+   "value": {
+    "flag": "content_in_share",
+    "level": "stop",
+    "message_th": "การ์ดแชร์โชว์ได้แค่ซองและเวลานับถอยหลัง ห้ามมีเนื้อหาจดหมาย",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "ai_postcard",
+   "value": {
+    "flag": "ai_postcard",
+    "level": "ok",
+    "message_th": "โปสการ์ดเป็นภาพจินตนาการจาก AI ไม่ใช่คำทำนาย",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "group_full",
+   "value": {
+    "flag": "group_full",
+    "level": "stop",
+    "message_th": "แคปซูลกลุ่มรับได้สูงสุด 12 คน",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "too_short",
+   "value": {
+    "flag": "too_short",
+    "level": "warn",
+    "message_th": "จดหมายสั้นไปนิด ลองเล่าเพิ่มอีกสักเรื่องไหม?",
+    "block": false
+   }
+  }
+ ]
+}

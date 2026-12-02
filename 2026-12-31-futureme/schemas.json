@@ -1,0 +1,1275 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/arm-haha/ai-wanla-app/2026-12-31-futureme/schemas.json",
+ "title": "FutureMe",
+ "$defs": {
+  "User": {
+   "type": "object",
+   "required": [
+    "id",
+    "name_th",
+    "name_en",
+    "age",
+    "city_th",
+    "birthday"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "age": {
+     "type": "integer",
+     "minimum": 3,
+     "maximum": 120
+    },
+    "city_th": {
+     "type": "string"
+    },
+    "birthday": {
+     "type": "string",
+     "pattern": "^[0-9]{2}-[0-9]{2}$"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Hope": {
+   "type": "object",
+   "required": [
+    "key",
+    "name_th",
+    "name_en",
+    "emoji",
+    "scene_en"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "travel",
+      "learn",
+      "family",
+      "friends",
+      "pet",
+      "home",
+      "create",
+      "career",
+      "hobby",
+      "garden",
+      "kindness"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "scene_en": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PredictionQuestion": {
+   "type": "object",
+   "required": [
+    "key",
+    "q_th",
+    "q_en",
+    "kind",
+    "unit",
+    "tolerance",
+    "choices"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "kaprao_price",
+      "milk_tea_price",
+      "same_phone",
+      "same_hair",
+      "same_home",
+      "new_pet",
+      "trips",
+      "books",
+      "screen_hours",
+      "happiest_month",
+      "top_song",
+      "new_skill"
+     ]
+    },
+    "q_th": {
+     "type": "string"
+    },
+    "q_en": {
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "number",
+      "yesno",
+      "choice",
+      "text"
+     ]
+    },
+    "unit": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "tolerance": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "choices": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "SnapshotItem": {
+   "type": "object",
+   "required": [
+    "key",
+    "name_th",
+    "name_en",
+    "emoji",
+    "unit"
+   ],
+   "properties": {
+    "key": {
+     "enum": [
+      "kaprao",
+      "milk_tea",
+      "bts",
+      "movie",
+      "haircut",
+      "coffee"
+     ]
+    },
+    "name_th": {
+     "type": "string"
+    },
+    "name_en": {
+     "type": "string"
+    },
+    "emoji": {
+     "type": "string"
+    },
+    "unit": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "AiLetter": {
+   "type": "object",
+   "required": [
+    "body_th",
+    "highlights",
+    "proud",
+    "worries",
+    "hopes",
+    "questions",
+    "hope_tags",
+    "tone"
+   ],
+   "properties": {
+    "body_th": {
+     "type": "string"
+    },
+    "highlights": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "proud": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "worries": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "hopes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "questions": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "hope_tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "tone": {
+     "enum": [
+      "warm",
+      "playful",
+      "gentle",
+      "neutral"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "Letter": {
+   "type": "object",
+   "required": [
+    "highlights",
+    "proud",
+    "worries",
+    "hopes",
+    "questions",
+    "body_th",
+    "chars",
+    "read_minutes",
+    "hope_tags",
+    "pii_found",
+    "flags"
+   ],
+   "properties": {
+    "highlights": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "proud": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "worries": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "hopes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "questions": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 5
+    },
+    "body_th": {
+     "type": "string"
+    },
+    "chars": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "read_minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "hope_tags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "travel",
+       "learn",
+       "family",
+       "friends",
+       "pet",
+       "home",
+       "create",
+       "career",
+       "hobby",
+       "garden",
+       "kindness"
+      ]
+     },
+     "maxItems": 3
+    },
+    "pii_found": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "phone",
+       "id_card",
+       "bank",
+       "email",
+       "password"
+      ]
+     }
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "pii_redacted",
+       "claim_in_hope",
+       "crisis_support",
+       "kid_no_selfie",
+       "under_age",
+       "early_open",
+       "locked",
+       "content_in_share",
+       "ai_postcard",
+       "group_full",
+       "too_short"
+      ]
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "Hint": {
+   "type": "object",
+   "required": [
+    "index",
+    "at",
+    "hope",
+    "text_th",
+    "pct"
+   ],
+   "properties": {
+    "index": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 3
+    },
+    "at": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}\\+07:00$"
+    },
+    "hope": {
+     "enum": [
+      "travel",
+      "learn",
+      "family",
+      "friends",
+      "pet",
+      "home",
+      "create",
+      "career",
+      "hobby",
+      "garden",
+      "kindness",
+      null
+     ]
+    },
+    "text_th": {
+     "type": "string"
+    },
+    "pct": {
+     "enum": [
+      25,
+      50,
+      75
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "Capsule": {
+   "type": "object",
+   "required": [
+    "id",
+    "owner_id",
+    "sealed_at",
+    "open_at",
+    "days_locked",
+    "status",
+    "chars",
+    "hope_tags",
+    "predictions",
+    "snapshot_items",
+    "members",
+    "hints",
+    "lock",
+    "backup",
+    "patient_badge"
+   ],
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "owner_id": {
+     "type": "string"
+    },
+    "sealed_at": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}\\+07:00$"
+    },
+    "open_at": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}\\+07:00$"
+    },
+    "days_locked": {
+     "type": "integer",
+     "minimum": 30
+    },
+    "status": {
+     "enum": [
+      "sealed",
+      "opened"
+     ]
+    },
+    "chars": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "hope_tags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "travel",
+       "learn",
+       "family",
+       "friends",
+       "pet",
+       "home",
+       "create",
+       "career",
+       "hobby",
+       "garden",
+       "kindness"
+      ]
+     }
+    },
+    "predictions": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "snapshot_items": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "members": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "hints": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/Hint"
+     },
+     "minItems": 3,
+     "maxItems": 3
+    },
+    "lock": {
+     "const": "server_key_release"
+    },
+    "backup": {
+     "const": "encrypted_export_pdf"
+    },
+    "patient_badge": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Countdown": {
+   "type": "object",
+   "required": [
+    "target",
+    "seconds_left",
+    "d",
+    "h",
+    "m",
+    "s",
+    "phase",
+    "label_th"
+   ],
+   "properties": {
+    "target": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}\\+07:00$"
+    },
+    "seconds_left": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "d": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "h": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "m": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "s": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "phase": {
+     "enum": [
+      "counting",
+      "last_hour",
+      "final_minute",
+      "final_ten",
+      "celebrate"
+     ]
+    },
+    "label_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "OpenGate": {
+   "type": "object",
+   "required": [
+    "open",
+    "reason",
+    "wait_minutes",
+    "flag"
+   ],
+   "properties": {
+    "open": {
+     "type": "boolean"
+    },
+    "reason": {
+     "enum": [
+      "time",
+      "early",
+      "cooldown",
+      "locked"
+     ]
+    },
+    "wait_minutes": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "flag": {
+     "enum": [
+      "early_open",
+      "locked",
+      null
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "PredictionScore": {
+   "type": "object",
+   "required": [
+    "answered",
+    "points",
+    "pct",
+    "title_th",
+    "title_en",
+    "rows"
+   ],
+   "properties": {
+    "answered": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "points": {
+     "type": "number",
+     "minimum": 0
+    },
+    "pct": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "title_en": {
+     "type": "string"
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "key",
+       "q_th",
+       "predicted",
+       "actual",
+       "points"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "kaprao_price",
+         "milk_tea_price",
+         "same_phone",
+         "same_hair",
+         "same_home",
+         "new_pet",
+         "trips",
+         "books",
+         "screen_hours",
+         "happiest_month",
+         "top_song",
+         "new_skill"
+        ]
+       },
+       "q_th": {
+        "type": "string"
+       },
+       "predicted": {
+        "type": [
+         "number",
+         "boolean",
+         "string"
+        ]
+       },
+       "actual": {
+        "type": [
+         "number",
+         "boolean",
+         "string"
+        ]
+       },
+       "points": {
+        "enum": [
+         0,
+         0.5,
+         1
+        ]
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "SnapshotCompare": {
+   "type": "object",
+   "required": [
+    "rows",
+    "went_up",
+    "same",
+    "biggest_th",
+    "note_th"
+   ],
+   "properties": {
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "key",
+       "name_th",
+       "emoji",
+       "then",
+       "now",
+       "change_pct"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "kaprao",
+         "milk_tea",
+         "bts",
+         "movie",
+         "haircut",
+         "coffee"
+        ]
+       },
+       "name_th": {
+        "type": "string"
+       },
+       "emoji": {
+        "type": "string"
+       },
+       "then": {
+        "type": "number",
+        "minimum": 0
+       },
+       "now": {
+        "type": "number",
+        "minimum": 0
+       },
+       "change_pct": {
+        "type": "number"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "went_up": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "same": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "biggest_th": {
+     "type": "string"
+    },
+    "note_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PostcardRequest": {
+   "type": "object",
+   "required": [
+    "style",
+    "hopes",
+    "prompt_en",
+    "use_selfie",
+    "negative_en",
+    "size",
+    "label_th",
+    "claims_removed",
+    "flags"
+   ],
+   "properties": {
+    "style": {
+     "enum": [
+      "watercolor",
+      "anime_soft",
+      "clay3d",
+      "retro_postcard"
+     ]
+    },
+    "hopes": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "travel",
+       "learn",
+       "family",
+       "friends",
+       "pet",
+       "home",
+       "create",
+       "career",
+       "hobby",
+       "garden",
+       "kindness"
+      ]
+     },
+     "minItems": 1,
+     "maxItems": 3
+    },
+    "prompt_en": {
+     "type": "string"
+    },
+    "use_selfie": {
+     "type": "boolean"
+    },
+    "negative_en": {
+     "type": "string"
+    },
+    "size": {
+     "const": "1080x1350"
+    },
+    "label_th": {
+     "type": "string"
+    },
+    "claims_removed": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "body",
+       "health",
+       "money"
+      ]
+     }
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "pii_redacted",
+       "claim_in_hope",
+       "crisis_support",
+       "kid_no_selfie",
+       "under_age",
+       "early_open",
+       "locked",
+       "content_in_share",
+       "ai_postcard",
+       "group_full",
+       "too_short"
+      ]
+     },
+     "minItems": 1
+    }
+   },
+   "additionalProperties": false
+  },
+  "GroupCapsule": {
+   "type": "object",
+   "required": [
+    "members",
+    "count",
+    "written",
+    "waiting_th",
+    "seal_at",
+    "invite_code",
+    "status",
+    "flags"
+   ],
+   "properties": {
+    "members": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "member_id",
+       "name_th",
+       "written",
+       "chars",
+       "needs_guardian"
+      ],
+      "properties": {
+       "member_id": {
+        "type": "string"
+       },
+       "name_th": {
+        "type": "string"
+       },
+       "written": {
+        "type": "boolean"
+       },
+       "chars": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "needs_guardian": {
+        "type": "boolean"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 1,
+     "maxItems": 12
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 12
+    },
+    "written": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "waiting_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "seal_at": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}\\+07:00$"
+    },
+    "invite_code": {
+     "type": "string"
+    },
+    "status": {
+     "enum": [
+      "collecting",
+      "ready"
+     ]
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "pii_redacted",
+       "claim_in_hope",
+       "crisis_support",
+       "kid_no_selfie",
+       "under_age",
+       "early_open",
+       "locked",
+       "content_in_share",
+       "ai_postcard",
+       "group_full",
+       "too_short"
+      ]
+     }
+    }
+   },
+   "additionalProperties": false
+  },
+  "Chain": {
+   "type": "object",
+   "required": [
+    "capsules",
+    "streak",
+    "best_streak",
+    "badges",
+    "next_badge_th",
+    "to_next"
+   ],
+   "properties": {
+    "capsules": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "best_streak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "badges": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "key",
+       "name_th"
+      ],
+      "properties": {
+       "key": {
+        "enum": [
+         "first_capsule",
+         "two_years",
+         "three_years",
+         "five_years"
+        ]
+       },
+       "name_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "next_badge_th": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "to_next": {
+     "type": "integer",
+     "minimum": 0
+    }
+   },
+   "additionalProperties": false
+  },
+  "Reveal": {
+   "type": "object",
+   "required": [
+    "opened",
+    "gate"
+   ],
+   "properties": {
+    "opened": {
+     "type": "boolean"
+    },
+    "gate": {
+     "$ref": "#/$defs/OpenGate"
+    },
+    "days_waited": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "letter_chars": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "read_minutes": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "hopes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "questions_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "score": {
+     "$ref": "#/$defs/PredictionScore"
+    },
+    "snapshot": {
+     "$ref": "#/$defs/SnapshotCompare"
+    },
+    "patient_badge": {
+     "type": "boolean"
+    },
+    "write_back_th": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ShareCard": {
+   "type": "object",
+   "required": [
+    "kind",
+    "size",
+    "title_th",
+    "sub_th",
+    "content_shown",
+    "watermark"
+   ],
+   "properties": {
+    "kind": {
+     "enum": [
+      "sealed",
+      "reveal_score",
+      "group"
+     ]
+    },
+    "size": {
+     "const": "1080x1350"
+    },
+    "title_th": {
+     "type": "string"
+    },
+    "sub_th": {
+     "type": "string"
+    },
+    "content_shown": {
+     "const": false
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "ReelPlan": {
+   "type": "object",
+   "required": [
+    "seconds",
+    "ratio",
+    "bpm",
+    "shots",
+    "watermark"
+   ],
+   "properties": {
+    "seconds": {
+     "type": "integer",
+     "minimum": 15,
+     "maximum": 30
+    },
+    "ratio": {
+     "const": "9:16"
+    },
+    "bpm": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "shots": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "kind",
+       "start",
+       "end",
+       "caption_th"
+      ],
+      "properties": {
+       "kind": {
+        "enum": [
+         "hook",
+         "build",
+         "talk",
+         "postcard",
+         "predict",
+         "seal",
+         "cta"
+        ]
+       },
+       "start": {
+        "type": "number",
+        "minimum": 0
+       },
+       "end": {
+        "type": "number"
+       },
+       "caption_th": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "minItems": 3
+    },
+    "watermark": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false
+  },
+  "Quota": {
+   "type": "object",
+   "required": [
+    "plan",
+    "renders_per_day",
+    "used",
+    "left",
+    "blocked",
+    "capsules_per_year",
+    "capsule_blocked"
+   ],
+   "properties": {
+    "plan": {
+     "enum": [
+      "free",
+      "plus"
+     ]
+    },
+    "renders_per_day": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "used": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "left": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "blocked": {
+     "type": "boolean"
+    },
+    "capsules_per_year": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "capsule_blocked": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "PrivacyCheck": {
+   "type": "object",
+   "required": [
+    "allowed",
+    "level",
+    "flags",
+    "messages_th",
+    "share_allowed"
+   ],
+   "properties": {
+    "allowed": {
+     "type": "boolean"
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "flags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "pii_redacted",
+       "claim_in_hope",
+       "crisis_support",
+       "kid_no_selfie",
+       "under_age",
+       "early_open",
+       "locked",
+       "content_in_share",
+       "ai_postcard",
+       "group_full",
+       "too_short"
+      ]
+     }
+    },
+    "messages_th": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 1
+    },
+    "share_allowed": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  },
+  "SafetyGuard": {
+   "type": "object",
+   "required": [
+    "flag",
+    "level",
+    "message_th",
+    "block"
+   ],
+   "properties": {
+    "flag": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "level": {
+     "enum": [
+      "ok",
+      "warn",
+      "stop"
+     ]
+    },
+    "message_th": {
+     "type": "string"
+    },
+    "block": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": false
+  }
+ }
+}
