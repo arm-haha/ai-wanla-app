@@ -1,0 +1,3206 @@
+{
+ "examples": [
+  {
+   "def": "User",
+   "note": "hero",
+   "value": {
+    "id": "u_mind",
+    "name_th": "มายด์",
+    "name_en": "Mind",
+    "age": 29,
+    "city_th": "ขอนแก่น",
+    "ending": "ค่ะ"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "gold_lucky",
+   "value": {
+    "key": "gold_lucky",
+    "name_th": "ทองมงคล",
+    "name_en": "Lucky gold",
+    "prompt_en": "elegant red-and-gold Thai New Year greeting card, gold foil sparkles, soft bokeh",
+    "text_color": "#FFD36B",
+    "particle": "gold_sparkle"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "thai_flower",
+   "value": {
+    "key": "thai_flower",
+    "name_th": "ดอกไม้ไทยพาสเทล",
+    "name_en": "Thai pastel flowers",
+    "prompt_en": "pastel jasmine, marigold and orchid garlands framing the photo, airy watercolour",
+    "text_color": "#7A2E4A",
+    "particle": "petals"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "fireworks",
+   "value": {
+    "key": "fireworks",
+    "name_th": "พลุกลางคืน",
+    "name_en": "Night fireworks",
+    "prompt_en": "deep navy night sky full of colourful fireworks over a river city skyline, festive glow",
+    "text_color": "#FFFFFF",
+    "particle": "fireworks"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "cartoon3d",
+   "value": {
+    "key": "cartoon3d",
+    "name_th": "การ์ตูน 3D",
+    "name_en": "3D cartoon",
+    "prompt_en": "cute glossy 3D animated-film style characters, party hats and confetti",
+    "text_color": "#FFFFFF",
+    "particle": "confetti"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "watercolor",
+   "value": {
+    "key": "watercolor",
+    "name_th": "สีน้ำอบอุ่น",
+    "name_en": "Warm watercolour",
+    "prompt_en": "soft warm watercolour painting, hand-drawn paper texture, gentle light",
+    "text_color": "#5B3A29",
+    "particle": "petals"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "pop_art",
+   "value": {
+    "key": "pop_art",
+    "name_th": "ป๊อปอาร์ตสดใส",
+    "name_en": "Bright pop art",
+    "prompt_en": "bold comic pop-art halftone, bright pink yellow and cyan, fun stickers",
+    "text_color": "#1B1B1B",
+    "particle": "confetti"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "little_goat",
+   "value": {
+    "key": "little_goat",
+    "name_th": "แพะน้อยปีมะแม",
+    "name_en": "Little goat",
+    "prompt_en": "kawaii little goat mascot in a red scarf joining the group, lanterns and clouds",
+    "text_color": "#B3123A",
+    "particle": "lanterns"
+   }
+  },
+  {
+   "def": "Style",
+   "note": "minimal_white",
+   "value": {
+    "key": "minimal_white",
+    "name_th": "มินิมอลขาวทอง",
+    "name_en": "Minimal white-gold",
+    "prompt_en": "clean minimal white card, thin gold line art, lots of empty space, editorial",
+    "text_color": "#B08A3E",
+    "particle": "gold_sparkle"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "parent",
+   "value": {
+    "key": "parent",
+    "name_th": "พ่อแม่",
+    "name_en": "Parents",
+    "register": "polite",
+    "default_tone": "heartfelt",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "grandparent",
+   "value": {
+    "key": "grandparent",
+    "name_th": "ปู่ย่าตายาย",
+    "name_en": "Grandparents",
+    "register": "polite",
+    "default_tone": "heartfelt",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "relative",
+   "value": {
+    "key": "relative",
+    "name_th": "ญาติผู้ใหญ่",
+    "name_en": "Elder relatives",
+    "register": "polite",
+    "default_tone": "heartfelt",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "boss",
+   "value": {
+    "key": "boss",
+    "name_th": "หัวหน้า/ผู้ใหญ่ที่ทำงาน",
+    "name_en": "Boss / senior",
+    "register": "formal",
+    "default_tone": "formal",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "customer",
+   "value": {
+    "key": "customer",
+    "name_th": "ลูกค้า",
+    "name_en": "Customers",
+    "register": "formal",
+    "default_tone": "formal",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "teacher",
+   "value": {
+    "key": "teacher",
+    "name_th": "ครู/อาจารย์",
+    "name_en": "Teachers",
+    "register": "formal",
+    "default_tone": "heartfelt",
+    "honorific": "อาจารย์"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "colleague",
+   "value": {
+    "key": "colleague",
+    "name_th": "เพื่อนร่วมงาน",
+    "name_en": "Colleagues",
+    "register": "polite",
+    "default_tone": "short",
+    "honorific": "คุณ"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "team",
+   "value": {
+    "key": "team",
+    "name_th": "ลูกน้อง/ทีม",
+    "name_en": "Team",
+    "register": "polite",
+    "default_tone": "funny",
+    "honorific": "น้อง"
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "friend",
+   "value": {
+    "key": "friend",
+    "name_th": "เพื่อน",
+    "name_en": "Friends",
+    "register": "casual",
+    "default_tone": "funny",
+    "honorific": ""
+   }
+  },
+  {
+   "def": "Recipient",
+   "note": "partner",
+   "value": {
+    "key": "partner",
+    "name_th": "แฟน",
+    "name_en": "Partner",
+    "register": "casual",
+    "default_tone": "heartfelt",
+    "honorific": ""
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "health",
+   "value": {
+    "key": "health",
+    "name_th": "สุขภาพ",
+    "emoji": "💪",
+    "wish_th": "สุขภาพแข็งแรง",
+    "wish_en": "good health"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "happy",
+   "value": {
+    "key": "happy",
+    "name_th": "ความสุข",
+    "emoji": "😊",
+    "wish_th": "มีความสุขทุกวัน",
+    "wish_en": "happiness every day"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "work",
+   "value": {
+    "key": "work",
+    "name_th": "งาน",
+    "emoji": "💼",
+    "wish_th": "งานราบรื่น",
+    "wish_en": "smooth work"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "money",
+   "value": {
+    "key": "money",
+    "name_th": "การเงิน",
+    "emoji": "💰",
+    "wish_th": "การเงินคล่องมือ",
+    "wish_en": "easy finances"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "family",
+   "value": {
+    "key": "family",
+    "name_th": "ครอบครัว",
+    "emoji": "🏡",
+    "wish_th": "ครอบครัวอบอุ่น",
+    "wish_en": "a warm family"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "travel",
+   "value": {
+    "key": "travel",
+    "name_th": "เที่ยว",
+    "emoji": "🧳",
+    "wish_th": "ได้เที่ยวที่อยากไป",
+    "wish_en": "the trips you dream of"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "love",
+   "value": {
+    "key": "love",
+    "name_th": "ความรัก",
+    "emoji": "💞",
+    "wish_th": "ความรักสดใส",
+    "wish_en": "bright love"
+   }
+  },
+  {
+   "def": "Theme",
+   "note": "study",
+   "value": {
+    "key": "study",
+    "name_th": "การเรียน",
+    "emoji": "📚",
+    "wish_th": "เรียนเก่งสอบผ่าน",
+    "wish_en": "passing every exam"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c01",
+   "value": {
+    "id": "c01",
+    "name": "คุณแม่จันทร์",
+    "rel": "parent"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c02",
+   "value": {
+    "id": "c02",
+    "name": "คุณพ่อสมชาย",
+    "rel": "parent"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c03",
+   "value": {
+    "id": "c03",
+    "name": "ยายบุญมา",
+    "rel": "grandparent"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c04",
+   "value": {
+    "id": "c04",
+    "name": "ป้าแดง",
+    "rel": "relative"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c05",
+   "value": {
+    "id": "c05",
+    "name": "น้าต้อย",
+    "rel": "relative"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c06",
+   "value": {
+    "id": "c06",
+    "name": "วิภา",
+    "rel": "boss"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c14",
+   "value": {
+    "id": "c14",
+    "name": "ร้านกาแฟบ้านสวน",
+    "rel": "customer",
+    "honorific": "ทีม"
+   }
+  },
+  {
+   "def": "Contact",
+   "note": "c23",
+   "value": {
+    "id": "c23",
+    "name": "ภูมิ",
+    "rel": "partner"
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "family",
+   "value": {
+    "faces": 4,
+    "kids": 1,
+    "pets": 1,
+    "celebrity": false,
+    "royal_symbol": false,
+    "logo": false
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "family",
+   "value": {
+    "faces": 4,
+    "kids": 1,
+    "pets": 1,
+    "allowed": true,
+    "flags": [
+     "others_consent",
+     "kid_in_photo"
+    ]
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "selfie",
+   "value": {
+    "faces": 1,
+    "kids": 0,
+    "pets": 0,
+    "celebrity": false,
+    "royal_symbol": false,
+    "logo": false
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "selfie",
+   "value": {
+    "faces": 1,
+    "kids": 0,
+    "pets": 0,
+    "allowed": true,
+    "flags": []
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "celebrity",
+   "value": {
+    "faces": 2,
+    "kids": 0,
+    "pets": 0,
+    "celebrity": true,
+    "royal_symbol": false,
+    "logo": false
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "celebrity",
+   "value": {
+    "faces": 2,
+    "kids": 0,
+    "pets": 0,
+    "allowed": false,
+    "flags": [
+     "celebrity_or_royal",
+     "others_consent"
+    ]
+   }
+  },
+  {
+   "def": "PhotoMeta",
+   "note": "logo",
+   "value": {
+    "faces": 1,
+    "kids": 0,
+    "pets": 0,
+    "celebrity": false,
+    "royal_symbol": false,
+    "logo": true
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "logo",
+   "value": {
+    "faces": 1,
+    "kids": 0,
+    "pets": 0,
+    "allowed": true,
+    "flags": [
+     "logo_in_photo"
+    ]
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "family consented",
+   "value": {
+    "faces": 4,
+    "kids": 1,
+    "pets": 1,
+    "allowed": true,
+    "flags": [
+     "kid_in_photo"
+    ]
+   }
+  },
+  {
+   "def": "PhotoCheck",
+   "note": "no photo",
+   "value": {
+    "faces": 0,
+    "kids": 0,
+    "pets": 0,
+    "allowed": true,
+    "flags": [
+     "no_photo"
+    ]
+   }
+  },
+  {
+   "def": "AiBlessing",
+   "note": "parent",
+   "value": {
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ค่ะแม่ ขอให้แม่สุขภาพแข็งแรง เข่าไม่ปวด ได้ไปรำวงกับเพื่อน ๆ ทุกเย็น หนูจะกลับบ้านบ่อยขึ้นนะคะ",
+      "text_en": "Happy New Year 2027, Mom! Strong health, happy knees and evening dance club with your friends. I'll visit more often.",
+      "themes": [
+       "health",
+       "family",
+       "happy"
+      ],
+      "emoji": "🌼"
+     },
+     {
+      "text_th": "ปีใหม่นี้ขอให้แม่ยิ้มเยอะ ๆ หลับสบาย และได้เที่ยวทะเลหัวหินอย่างที่อยากไปค่ะ 555",
+      "text_en": "This year I wish you lots of smiles, good sleep and that Hua Hin beach trip you wanted.",
+      "themes": [
+       "happy",
+       "travel"
+      ],
+      "emoji": "🏖️"
+     },
+     {
+      "text_th": "รักแม่ที่สุดในโลก สวัสดีปีใหม่ค่ะ",
+      "text_en": "Love you most in the world, Happy New Year!",
+      "themes": [
+       "family"
+      ],
+      "emoji": "💛"
+     }
+    ]
+   }
+  },
+  {
+   "def": "AiBlessing",
+   "note": "boss",
+   "value": {
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "text_en": "Happy New Year 2027. Thank you for your guidance this year. Wishing you and your family good health and a smooth year.",
+      "themes": [
+       "health",
+       "work",
+       "family"
+      ],
+      "emoji": "✨"
+     },
+     {
+      "text_th": "ขอให้ปีนี้ทีมเราปิดโปรเจกต์ได้ตามแผน และหัวหน้าได้พักร้อนยาว ๆ สักที เว้ย",
+      "text_en": "May our team hit every milestone and may you finally take a long holiday.",
+      "themes": [
+       "work",
+       "travel"
+      ],
+      "emoji": "🏝️"
+     }
+    ]
+   }
+  },
+  {
+   "def": "AiBlessing",
+   "note": "friend",
+   "value": {
+    "options": [
+     {
+      "text_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "text_en": "Happy New Year!! No more midnight work pings, and Japan trip with me this year 🎉",
+      "themes": [
+       "work",
+       "travel"
+      ],
+      "emoji": "🎉"
+     },
+     {
+      "text_th": "ปีใหม่นี้ขอให้ถูกหวยแน่นอน 100% แล้วเลี้ยงชาบูชั้นด้วย",
+      "text_en": "May you win the lottery and treat me to shabu.",
+      "themes": [
+       "money"
+      ],
+      "emoji": "🍲"
+     }
+    ]
+   }
+  },
+  {
+   "def": "AiBlessing",
+   "note": "chain",
+   "value": {
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ ขอให้ร่ำรวยเงินทอง ส่งต่อให้ 9 คนภายใน 9 นาทีจะโชคดีทั้งปี ไม่ส่งจะโชคร้าย",
+      "text_en": "Happy New Year, forward this to 9 people.",
+      "themes": [
+       "money"
+      ],
+      "emoji": "🧧"
+     }
+    ]
+   }
+  },
+  {
+   "def": "AiBlessing",
+   "note": "long",
+   "value": {
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ",
+      "text_en": "Happy New Year",
+      "themes": [
+       "happy"
+      ],
+      "emoji": "✨"
+     }
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "parent",
+   "value": {
+    "recipient": "parent",
+    "tone": "heartfelt",
+    "register": "polite",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ค่ะแม่ ขอให้แม่สุขภาพแข็งแรง เข่าไม่ปวด ได้ไปรำวงกับเพื่อน ๆ ทุกเย็น หนูจะกลับบ้านบ่อยขึ้นนะคะ",
+      "text_en": "Happy New Year 2027, Mom! Strong health, happy knees and evening dance club with your friends. I'll visit more often.",
+      "themes": [
+       "health",
+       "family",
+       "happy"
+      ],
+      "emoji": "🌼",
+      "cells": 88
+     },
+     {
+      "text_th": "ปีใหม่นี้ขอให้แม่ยิ้มเยอะ ๆ หลับสบาย และได้เที่ยวทะเลหัวหินอย่างที่อยากไปค่ะ",
+      "text_en": "This year I wish you lots of smiles, good sleep and that Hua Hin beach trip you wanted.",
+      "themes": [
+       "happy",
+       "travel"
+      ],
+      "emoji": "🏖️",
+      "cells": 58
+     },
+     {
+      "text_th": "รักแม่ที่สุดในโลก สวัสดีปีใหม่ค่ะ",
+      "text_en": "Love you most in the world, Happy New Year!",
+      "themes": [
+       "family"
+      ],
+      "emoji": "💛",
+      "cells": 23
+     }
+    ],
+    "flags": [
+     "slang_to_elder"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "boss",
+   "value": {
+    "recipient": "boss",
+    "tone": "formal",
+    "register": "formal",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "text_en": "Happy New Year 2027. Thank you for your guidance this year. Wishing you and your family good health and a smooth year.",
+      "themes": [
+       "health",
+       "work",
+       "family"
+      ],
+      "emoji": "✨",
+      "cells": 99
+     },
+     {
+      "text_th": "ขอให้ปีนี้ทีมเราปิดโปรเจกต์ได้ตามแผน และหัวหน้าได้พักร้อนยาว ๆ สักทีค่ะ",
+      "text_en": "May our team hit every milestone and may you finally take a long holiday.",
+      "themes": [
+       "work",
+       "travel"
+      ],
+      "emoji": "🏝️",
+      "cells": 55
+     }
+    ],
+    "flags": [
+     "slang_to_elder"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "friend",
+   "value": {
+    "recipient": "friend",
+    "tone": "funny",
+    "register": "casual",
+    "options": [
+     {
+      "text_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "text_en": "Happy New Year!! No more midnight work pings, and Japan trip with me this year 🎉",
+      "themes": [
+       "work",
+       "travel"
+      ],
+      "emoji": "🎉",
+      "cells": 71
+     },
+     {
+      "text_th": "ปีใหม่นี้ขอให้มีโชคดีเข้ามา แล้วเลี้ยงชาบูชั้นด้วย",
+      "text_en": "May you win the lottery and treat me to shabu.",
+      "themes": [
+       "money"
+      ],
+      "emoji": "🍲",
+      "cells": 35
+     }
+    ],
+    "flags": [
+     "guarantee_claim"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "chain",
+   "value": {
+    "recipient": "relative",
+    "tone": "heartfelt",
+    "register": "polite",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ ขอให้ร่ำรวยเงินทอง",
+      "text_en": "Happy New Year, forward this to 9 people.",
+      "themes": [
+       "money"
+      ],
+      "emoji": "🧧",
+      "cells": 24
+     }
+    ],
+    "flags": [
+     "chain_letter"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "long",
+   "value": {
+    "recipient": "friend",
+    "tone": "short",
+    "register": "casual",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก ๆ ขอให้มีความสุขมาก…",
+      "text_en": "Happy New Year",
+      "themes": [
+       "happy"
+      ],
+      "emoji": "✨",
+      "cells": 58
+     }
+    ],
+    "flags": [
+     "too_long"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "boss, male sender",
+   "value": {
+    "recipient": "boss",
+    "tone": "formal",
+    "register": "formal",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "text_en": "Happy New Year 2027. Thank you for your guidance this year. Wishing you and your family good health and a smooth year.",
+      "themes": [
+       "health",
+       "work",
+       "family"
+      ],
+      "emoji": "✨",
+      "cells": 99
+     },
+     {
+      "text_th": "ขอให้ปีนี้ทีมเราปิดโปรเจกต์ได้ตามแผน และหัวหน้าได้พักร้อนยาว ๆ สักทีครับ",
+      "text_en": "May our team hit every milestone and may you finally take a long holiday.",
+      "themes": [
+       "work",
+       "travel"
+      ],
+      "emoji": "🏝️",
+      "cells": 56
+     }
+    ],
+    "flags": [
+     "slang_to_elder"
+    ]
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "fallback parent",
+   "value": {
+    "recipient": "parent",
+    "tone": "heartfelt",
+    "register": "polite",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ขอให้คุณแม่จันทร์สุขภาพแข็งแรง ครอบครัวอบอุ่น อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪🏡",
+      "text_en": "Happy New Year 2027! Wishing you good health and a warm family.",
+      "themes": [
+       "health",
+       "family"
+      ],
+      "emoji": "💪🏡",
+      "cells": 86
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "fallback customer",
+   "value": {
+    "recipient": "customer",
+    "tone": "formal",
+    "register": "formal",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ขอให้ทีมร้านกาแฟบ้านสวนสุขภาพแข็งแรง มีความสุขทุกวัน ขอบคุณที่ดูแลกันตลอดปีที่ผ่านมาค่ะ",
+      "text_en": "Happy New Year 2027! Wishing you good health and happiness every day.",
+      "themes": [
+       "health",
+       "happy"
+      ],
+      "emoji": "💪😊",
+      "cells": 81
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "fallback friend",
+   "value": {
+    "recipient": "friend",
+    "tone": "funny",
+    "register": "casual",
+    "options": [
+     {
+      "text_th": "Happy New Year 2570! ขอให้จอยได้เที่ยวที่อยากไป ความรักสดใส ปีนี้ไปเที่ยวด้วยกันอีกนะ 🧳💞",
+      "text_en": "Happy New Year 2027! Wishing you the trips you dream of and bright love.",
+      "themes": [
+       "travel",
+       "love"
+      ],
+      "emoji": "🧳💞",
+      "cells": 73
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Blessing",
+   "note": "fallback colleague",
+   "value": {
+    "recipient": "colleague",
+    "tone": "short",
+    "register": "polite",
+    "options": [
+     {
+      "text_th": "สวัสดีปีใหม่ 2570 ขอให้งานราบรื่นค่ะ 💼",
+      "text_en": "Happy New Year 2027! Wishing you smooth work.",
+      "themes": [
+       "work"
+      ],
+      "emoji": "💼",
+      "cells": 30
+     }
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "hero gold family",
+   "value": {
+    "style": "gold_lucky",
+    "size": "1080x1350",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a elegant red-and-gold Thai New Year greeting card, gold foil sparkles, soft bokeh. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#FFD36B"
+     },
+     {
+      "slot": "name",
+      "text": "คุณแม่จันทร์",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#FFD36B"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ค่ะแม่ ขอให้แม่สุขภาพแข็งแรง เข่าไม่ปวด ได้ไปรำวงกับเพื่อน ๆ ทุกเย็น หนูจะกลับบ้านบ่อยขึ้นนะคะ",
+      "font": "Sarabun-Medium",
+      "size": 40,
+      "color": "#FFD36B"
+     },
+     {
+      "slot": "sender",
+      "text": "จาก มายด์",
+      "font": "Sarabun-Regular",
+      "size": 30,
+      "color": "#FFD36B"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image",
+     "others_consent",
+     "kid_in_photo"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "thai_flower",
+   "value": {
+    "style": "thai_flower",
+    "size": "1080x1080",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a pastel jasmine, marigold and orchid garlands framing the photo, airy watercolour. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#7A2E4A"
+     },
+     {
+      "slot": "name",
+      "text": "พี่เอก",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#7A2E4A"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "font": "Sarabun-Medium",
+      "size": 32,
+      "color": "#7A2E4A"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "fireworks",
+   "value": {
+    "style": "fireworks",
+    "size": "1080x1080",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a deep navy night sky full of colourful fireworks over a river city skyline, festive glow. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#FFFFFF"
+     },
+     {
+      "slot": "name",
+      "text": "พี่เอก",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#FFFFFF"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "font": "Sarabun-Medium",
+      "size": 32,
+      "color": "#FFFFFF"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "cartoon3d",
+   "value": {
+    "style": "cartoon3d",
+    "size": "1080x1080",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a cute glossy 3D animated-film style characters, party hats and confetti. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#FFFFFF"
+     },
+     {
+      "slot": "name",
+      "text": "พี่เอก",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#FFFFFF"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "font": "Sarabun-Medium",
+      "size": 32,
+      "color": "#FFFFFF"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "little_goat",
+   "value": {
+    "style": "little_goat",
+    "size": "1080x1080",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a kawaii little goat mascot in a red scarf joining the group, lanterns and clouds. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#B3123A"
+     },
+     {
+      "slot": "name",
+      "text": "พี่เอก",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#B3123A"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "font": "Sarabun-Medium",
+      "size": 32,
+      "color": "#B3123A"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "no photo story",
+   "value": {
+    "style": "minimal_white",
+    "size": "1080x1920",
+    "use_photo": false,
+    "prompt_en": "A clean minimal white card, thin gold line art, lots of empty space, editorial, no people, leave clear empty bands at top and bottom for text, no letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#B08A3E"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่ 2570 ขอให้มีความสุขทุกวันค่ะ",
+      "font": "Sarabun-Medium",
+      "size": 40,
+      "color": "#B08A3E"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image",
+     "no_photo"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "celebrity blocked",
+   "value": {
+    "style": "pop_art",
+    "size": "1080x1350",
+    "use_photo": false,
+    "prompt_en": "A bold comic pop-art halftone, bright pink yellow and cyan, fun stickers, no people, leave clear empty bands at top and bottom for text, no letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#1B1B1B"
+     },
+     {
+      "slot": "name",
+      "text": "จอย",
+      "font": "Kanit-SemiBold",
+      "size": 96,
+      "color": "#1B1B1B"
+     },
+     {
+      "slot": "message",
+      "text": "สวัสดีปีใหม่",
+      "font": "Sarabun-Medium",
+      "size": 40,
+      "color": "#1B1B1B"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image",
+     "celebrity_or_royal",
+     "others_consent"
+    ],
+    "allowed": false
+   }
+  },
+  {
+   "def": "CardRequest",
+   "note": "long name + logo",
+   "value": {
+    "style": "watercolor",
+    "size": "1080x1350",
+    "use_photo": true,
+    "prompt_en": "Turn this photo into a soft warm watercolour painting, hand-drawn paper texture, gentle light. Keep every person's and pet's exact face, age, skin tone and body shape. Leave a clear empty band at the top for a title and at the bottom for a message. Do not draw any text or letters.",
+    "negative_en": "text, letters, watermark, logos, distorted faces, extra fingers, changed body shape, skin whitening, money, lottery tickets, flags, royal symbols",
+    "overlay": [
+     {
+      "slot": "title",
+      "text": "สวัสดีปีใหม่ 2570",
+      "font": "Kanit-Bold",
+      "size": 88,
+      "color": "#5B3A29"
+     },
+     {
+      "slot": "name",
+      "text": "คุณสมศักดิ์ศรีวิไลวรรณประเสริฐกุลชัย",
+      "font": "Kanit-SemiBold",
+      "size": 49,
+      "color": "#5B3A29"
+     },
+     {
+      "slot": "message",
+      "text": "กกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกกก",
+      "font": "Sarabun-Medium",
+      "size": 32,
+      "color": "#5B3A29"
+     }
+    ],
+    "text_by": "app_overlay",
+    "label_th": "ตกแต่งภาพด้วย AI",
+    "flags": [
+     "ai_image",
+     "logo_in_photo",
+     "name_too_long"
+    ],
+    "allowed": true
+   }
+  },
+  {
+   "def": "BatchCards",
+   "note": "hero 25 names",
+   "value": {
+    "style": "gold_lucky",
+    "count": 25,
+    "cards": [
+     {
+      "n": 1,
+      "contact_id": "c01",
+      "display_name": "คุณแม่จันทร์",
+      "rel": "parent",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ค่ะแม่ ขอให้แม่สุขภาพแข็งแรง เข่าไม่ปวด ได้ไปรำวงกับเพื่อน ๆ ทุกเย็น หนูจะกลับบ้านบ่อยขึ้นนะคะ",
+      "file": "01_คุณแม่จันทร์.png"
+     },
+     {
+      "n": 2,
+      "contact_id": "c02",
+      "display_name": "คุณพ่อสมชาย",
+      "rel": "parent",
+      "name_size": 96,
+      "message_th": "ปีใหม่นี้ขอให้แม่ยิ้มเยอะ ๆ หลับสบาย และได้เที่ยวทะเลหัวหินอย่างที่อยากไปค่ะ",
+      "file": "02_คุณพ่อสมชาย.png"
+     },
+     {
+      "n": 3,
+      "contact_id": "c03",
+      "display_name": "ยายบุญมา",
+      "rel": "grandparent",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "03_ยายบุญมา.png"
+     },
+     {
+      "n": 4,
+      "contact_id": "c04",
+      "display_name": "ป้าแดง",
+      "rel": "relative",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "04_ป้าแดง.png"
+     },
+     {
+      "n": 5,
+      "contact_id": "c05",
+      "display_name": "น้าต้อย",
+      "rel": "relative",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "05_น้าต้อย.png"
+     },
+     {
+      "n": 6,
+      "contact_id": "c06",
+      "display_name": "คุณวิภา",
+      "rel": "boss",
+      "name_size": 96,
+      "message_th": "ขอให้ปีนี้ทีมเราปิดโปรเจกต์ได้ตามแผน และหัวหน้าได้พักร้อนยาว ๆ สักทีค่ะ",
+      "file": "06_คุณวิภา.png"
+     },
+     {
+      "n": 7,
+      "contact_id": "c07",
+      "display_name": "คุณธนา",
+      "rel": "boss",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ค่ะ ขอบคุณที่ให้โอกาสและคำแนะนำตลอดปีที่ผ่านมา ขอให้คุณวิภาและครอบครัวมีสุขภาพแข็งแรง งานราบรื่นตลอดปีค่ะ",
+      "file": "07_คุณธนา.png"
+     },
+     {
+      "n": 8,
+      "contact_id": "c08",
+      "display_name": "อาจารย์ปรีชา",
+      "rel": "teacher",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน ขอบคุณที่ดูแลกันตลอดปีที่ผ่านมาค่ะ",
+      "file": "08_อาจารย์ปรีชา.png"
+     },
+     {
+      "n": 9,
+      "contact_id": "c09",
+      "display_name": "พี่เอก",
+      "rel": "colleague",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวันค่ะ 💪😊",
+      "file": "09_พี่เอก.png"
+     },
+     {
+      "n": 10,
+      "contact_id": "c10",
+      "display_name": "พี่ฝน",
+      "rel": "colleague",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวันค่ะ 💪😊",
+      "file": "10_พี่ฝน.png"
+     },
+     {
+      "n": 11,
+      "contact_id": "c11",
+      "display_name": "คุณนุ่น",
+      "rel": "colleague",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวันค่ะ 💪😊",
+      "file": "11_คุณนุ่น.png"
+     },
+     {
+      "n": 12,
+      "contact_id": "c12",
+      "display_name": "น้องบอส",
+      "rel": "team",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "12_น้องบอส.png"
+     },
+     {
+      "n": 13,
+      "contact_id": "c13",
+      "display_name": "น้องแพร",
+      "rel": "team",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "13_น้องแพร.png"
+     },
+     {
+      "n": 14,
+      "contact_id": "c14",
+      "display_name": "ทีมร้านกาแฟบ้านสวน",
+      "rel": "customer",
+      "name_size": 89,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน ขอบคุณที่ดูแลกันตลอดปีที่ผ่านมาค่ะ",
+      "file": "14_ทีมร้านกาแฟบ้านสวน.png"
+     },
+     {
+      "n": 15,
+      "contact_id": "c15",
+      "display_name": "จอย",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "file": "15_จอย.png"
+     },
+     {
+      "n": 16,
+      "contact_id": "c16",
+      "display_name": "เฟิร์น",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "ปีใหม่นี้ขอให้มีโชคดีเข้ามา แล้วเลี้ยงชาบูชั้นด้วย",
+      "file": "16_เฟิร์น.png"
+     },
+     {
+      "n": 17,
+      "contact_id": "c17",
+      "display_name": "ต้น",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "file": "17_ต้น.png"
+     },
+     {
+      "n": 18,
+      "contact_id": "c18",
+      "display_name": "มิ้นท์",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "ปีใหม่นี้ขอให้มีโชคดีเข้ามา แล้วเลี้ยงชาบูชั้นด้วย",
+      "file": "18_มิ้นท์.png"
+     },
+     {
+      "n": 19,
+      "contact_id": "c19",
+      "display_name": "ปาล์ม",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "file": "19_ปาล์ม.png"
+     },
+     {
+      "n": 20,
+      "contact_id": "c20",
+      "display_name": "กอล์ฟ",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "ปีใหม่นี้ขอให้มีโชคดีเข้ามา แล้วเลี้ยงชาบูชั้นด้วย",
+      "file": "20_กอล์ฟ.png"
+     },
+     {
+      "n": 21,
+      "contact_id": "c21",
+      "display_name": "ไอซ์",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "แฮปปี้นิวเยียร์แก!! ขอให้ปีนี้เลิกโดนเจ้านายตามงานตอนเที่ยงคืน แล้วไปญี่ปุ่นกับชั้นให้ได้ 555 🎉",
+      "file": "21_ไอซ์.png"
+     },
+     {
+      "n": 22,
+      "contact_id": "c22",
+      "display_name": "เบียร์",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "ปีใหม่นี้ขอให้มีโชคดีเข้ามา แล้วเลี้ยงชาบูชั้นด้วย",
+      "file": "22_เบียร์.png"
+     },
+     {
+      "n": 23,
+      "contact_id": "c23",
+      "display_name": "ภูมิ",
+      "rel": "partner",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "23_ภูมิ.png"
+     },
+     {
+      "n": 24,
+      "contact_id": "c24",
+      "display_name": "น้องข้าวปั้น",
+      "rel": "relative",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "24_น้องข้าวปั้น.png"
+     },
+     {
+      "n": 25,
+      "contact_id": "c25",
+      "display_name": "ลุงชัย",
+      "rel": "relative",
+      "name_size": 96,
+      "message_th": "สวัสดีปีใหม่ 2570 ขอให้สุขภาพแข็งแรง มีความสุขทุกวัน อยู่เป็นร่มโพธิ์ร่มไทรให้ลูกหลานไปนาน ๆ ค่ะ 💪😊",
+      "file": "25_ลุงชัย.png"
+     }
+    ],
+    "by_rel": {
+     "parent": 2,
+     "grandparent": 1,
+     "relative": 4,
+     "boss": 2,
+     "teacher": 1,
+     "colleague": 3,
+     "team": 2,
+     "customer": 1,
+     "friend": 8,
+     "partner": 1
+    },
+    "sender": "มายด์",
+    "zip_name": "blesscard_2570_25cards.zip",
+    "flags": []
+   }
+  },
+  {
+   "def": "BatchCards",
+   "note": "duplicate",
+   "value": {
+    "style": "pop_art",
+    "count": 1,
+    "cards": [
+     {
+      "n": 1,
+      "contact_id": "a",
+      "display_name": "จอย",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "01_จอย.png"
+     }
+    ],
+    "by_rel": {
+     "friend": 1
+    },
+    "sender": "",
+    "zip_name": "blesscard_2570_1cards.zip",
+    "flags": [
+     "duplicate_name"
+    ]
+   }
+  },
+  {
+   "def": "BatchCards",
+   "note": "over 50",
+   "value": {
+    "style": "cartoon3d",
+    "count": 50,
+    "cards": [
+     {
+      "n": 1,
+      "contact_id": "0",
+      "display_name": "เพื่อน0",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "01_เพื่อน0.png"
+     },
+     {
+      "n": 2,
+      "contact_id": "1",
+      "display_name": "เพื่อน1",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "02_เพื่อน1.png"
+     },
+     {
+      "n": 3,
+      "contact_id": "2",
+      "display_name": "เพื่อน2",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "03_เพื่อน2.png"
+     },
+     {
+      "n": 4,
+      "contact_id": "3",
+      "display_name": "เพื่อน3",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "04_เพื่อน3.png"
+     },
+     {
+      "n": 5,
+      "contact_id": "4",
+      "display_name": "เพื่อน4",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "05_เพื่อน4.png"
+     },
+     {
+      "n": 6,
+      "contact_id": "5",
+      "display_name": "เพื่อน5",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "06_เพื่อน5.png"
+     },
+     {
+      "n": 7,
+      "contact_id": "6",
+      "display_name": "เพื่อน6",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "07_เพื่อน6.png"
+     },
+     {
+      "n": 8,
+      "contact_id": "7",
+      "display_name": "เพื่อน7",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "08_เพื่อน7.png"
+     },
+     {
+      "n": 9,
+      "contact_id": "8",
+      "display_name": "เพื่อน8",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "09_เพื่อน8.png"
+     },
+     {
+      "n": 10,
+      "contact_id": "9",
+      "display_name": "เพื่อน9",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "10_เพื่อน9.png"
+     },
+     {
+      "n": 11,
+      "contact_id": "10",
+      "display_name": "เพื่อน10",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "11_เพื่อน10.png"
+     },
+     {
+      "n": 12,
+      "contact_id": "11",
+      "display_name": "เพื่อน11",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "12_เพื่อน11.png"
+     },
+     {
+      "n": 13,
+      "contact_id": "12",
+      "display_name": "เพื่อน12",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "13_เพื่อน12.png"
+     },
+     {
+      "n": 14,
+      "contact_id": "13",
+      "display_name": "เพื่อน13",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "14_เพื่อน13.png"
+     },
+     {
+      "n": 15,
+      "contact_id": "14",
+      "display_name": "เพื่อน14",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "15_เพื่อน14.png"
+     },
+     {
+      "n": 16,
+      "contact_id": "15",
+      "display_name": "เพื่อน15",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "16_เพื่อน15.png"
+     },
+     {
+      "n": 17,
+      "contact_id": "16",
+      "display_name": "เพื่อน16",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "17_เพื่อน16.png"
+     },
+     {
+      "n": 18,
+      "contact_id": "17",
+      "display_name": "เพื่อน17",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "18_เพื่อน17.png"
+     },
+     {
+      "n": 19,
+      "contact_id": "18",
+      "display_name": "เพื่อน18",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "19_เพื่อน18.png"
+     },
+     {
+      "n": 20,
+      "contact_id": "19",
+      "display_name": "เพื่อน19",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "20_เพื่อน19.png"
+     },
+     {
+      "n": 21,
+      "contact_id": "20",
+      "display_name": "เพื่อน20",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "21_เพื่อน20.png"
+     },
+     {
+      "n": 22,
+      "contact_id": "21",
+      "display_name": "เพื่อน21",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "22_เพื่อน21.png"
+     },
+     {
+      "n": 23,
+      "contact_id": "22",
+      "display_name": "เพื่อน22",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "23_เพื่อน22.png"
+     },
+     {
+      "n": 24,
+      "contact_id": "23",
+      "display_name": "เพื่อน23",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "24_เพื่อน23.png"
+     },
+     {
+      "n": 25,
+      "contact_id": "24",
+      "display_name": "เพื่อน24",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "25_เพื่อน24.png"
+     },
+     {
+      "n": 26,
+      "contact_id": "25",
+      "display_name": "เพื่อน25",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "26_เพื่อน25.png"
+     },
+     {
+      "n": 27,
+      "contact_id": "26",
+      "display_name": "เพื่อน26",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "27_เพื่อน26.png"
+     },
+     {
+      "n": 28,
+      "contact_id": "27",
+      "display_name": "เพื่อน27",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "28_เพื่อน27.png"
+     },
+     {
+      "n": 29,
+      "contact_id": "28",
+      "display_name": "เพื่อน28",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "29_เพื่อน28.png"
+     },
+     {
+      "n": 30,
+      "contact_id": "29",
+      "display_name": "เพื่อน29",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "30_เพื่อน29.png"
+     },
+     {
+      "n": 31,
+      "contact_id": "30",
+      "display_name": "เพื่อน30",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "31_เพื่อน30.png"
+     },
+     {
+      "n": 32,
+      "contact_id": "31",
+      "display_name": "เพื่อน31",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "32_เพื่อน31.png"
+     },
+     {
+      "n": 33,
+      "contact_id": "32",
+      "display_name": "เพื่อน32",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "33_เพื่อน32.png"
+     },
+     {
+      "n": 34,
+      "contact_id": "33",
+      "display_name": "เพื่อน33",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "34_เพื่อน33.png"
+     },
+     {
+      "n": 35,
+      "contact_id": "34",
+      "display_name": "เพื่อน34",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "35_เพื่อน34.png"
+     },
+     {
+      "n": 36,
+      "contact_id": "35",
+      "display_name": "เพื่อน35",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "36_เพื่อน35.png"
+     },
+     {
+      "n": 37,
+      "contact_id": "36",
+      "display_name": "เพื่อน36",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "37_เพื่อน36.png"
+     },
+     {
+      "n": 38,
+      "contact_id": "37",
+      "display_name": "เพื่อน37",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "38_เพื่อน37.png"
+     },
+     {
+      "n": 39,
+      "contact_id": "38",
+      "display_name": "เพื่อน38",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "39_เพื่อน38.png"
+     },
+     {
+      "n": 40,
+      "contact_id": "39",
+      "display_name": "เพื่อน39",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "40_เพื่อน39.png"
+     },
+     {
+      "n": 41,
+      "contact_id": "40",
+      "display_name": "เพื่อน40",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "41_เพื่อน40.png"
+     },
+     {
+      "n": 42,
+      "contact_id": "41",
+      "display_name": "เพื่อน41",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "42_เพื่อน41.png"
+     },
+     {
+      "n": 43,
+      "contact_id": "42",
+      "display_name": "เพื่อน42",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "43_เพื่อน42.png"
+     },
+     {
+      "n": 44,
+      "contact_id": "43",
+      "display_name": "เพื่อน43",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "44_เพื่อน43.png"
+     },
+     {
+      "n": 45,
+      "contact_id": "44",
+      "display_name": "เพื่อน44",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "45_เพื่อน44.png"
+     },
+     {
+      "n": 46,
+      "contact_id": "45",
+      "display_name": "เพื่อน45",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "46_เพื่อน45.png"
+     },
+     {
+      "n": 47,
+      "contact_id": "46",
+      "display_name": "เพื่อน46",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "47_เพื่อน46.png"
+     },
+     {
+      "n": 48,
+      "contact_id": "47",
+      "display_name": "เพื่อน47",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "48_เพื่อน47.png"
+     },
+     {
+      "n": 49,
+      "contact_id": "48",
+      "display_name": "เพื่อน48",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "49_เพื่อน48.png"
+     },
+     {
+      "n": 50,
+      "contact_id": "49",
+      "display_name": "เพื่อน49",
+      "rel": "friend",
+      "name_size": 96,
+      "message_th": "Happy New Year 2570! ขอให้แกสุขภาพแข็งแรง มีความสุขทุกวัน ปีนี้ไปเที่ยวด้วยกันอีกนะ 💪😊",
+      "file": "50_เพื่อน49.png"
+     }
+    ],
+    "by_rel": {
+     "friend": 50
+    },
+    "sender": "",
+    "zip_name": "blesscard_2570_50cards.zip",
+    "flags": [
+     "batch_full"
+    ]
+   }
+  },
+  {
+   "def": "BatchCards",
+   "note": "empty",
+   "value": {
+    "style": "fireworks",
+    "count": 0,
+    "cards": [],
+    "by_rel": {},
+    "sender": "",
+    "zip_name": "blesscard_2570_0cards.zip",
+    "flags": []
+   }
+  },
+  {
+   "def": "Animation",
+   "note": "fireworks 6s",
+   "value": {
+    "style": "fireworks",
+    "seconds": 6,
+    "fps": 30,
+    "frames": 180,
+    "particle": "fireworks",
+    "loop": true,
+    "timeline": [
+     {
+      "layer": "background",
+      "start": 0,
+      "end": 6,
+      "effect": "slow_push_in"
+     },
+     {
+      "layer": "particles",
+      "start": 0,
+      "end": 6,
+      "effect": "fireworks"
+     },
+     {
+      "layer": "title",
+      "start": 0.6,
+      "end": 6,
+      "effect": "pop_in"
+     },
+     {
+      "layer": "name",
+      "start": 1.8,
+      "end": 6,
+      "effect": "type_on"
+     },
+     {
+      "layer": "message",
+      "start": 3.0,
+      "end": 6,
+      "effect": "fade_up"
+     }
+    ],
+    "voice": null,
+    "export": [
+     "mp4",
+     "gif"
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Animation",
+   "note": "own voice",
+   "value": {
+    "style": "thai_flower",
+    "seconds": 8,
+    "fps": 30,
+    "frames": 240,
+    "particle": "petals",
+    "loop": true,
+    "timeline": [
+     {
+      "layer": "background",
+      "start": 0,
+      "end": 8,
+      "effect": "slow_push_in"
+     },
+     {
+      "layer": "particles",
+      "start": 0,
+      "end": 8,
+      "effect": "petals"
+     },
+     {
+      "layer": "title",
+      "start": 0.8,
+      "end": 8,
+      "effect": "pop_in"
+     },
+     {
+      "layer": "name",
+      "start": 2.4,
+      "end": 8,
+      "effect": "type_on"
+     },
+     {
+      "layer": "message",
+      "start": 4.0,
+      "end": 8,
+      "effect": "fade_up"
+     }
+    ],
+    "voice": {
+     "source": "own_recording",
+     "seconds": 12
+    },
+    "export": [
+     "mp4",
+     "gif"
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Animation",
+   "note": "voice clone blocked",
+   "value": {
+    "style": "gold_lucky",
+    "seconds": 6,
+    "fps": 30,
+    "frames": 180,
+    "particle": "gold_sparkle",
+    "loop": true,
+    "timeline": [
+     {
+      "layer": "background",
+      "start": 0,
+      "end": 6,
+      "effect": "slow_push_in"
+     },
+     {
+      "layer": "particles",
+      "start": 0,
+      "end": 6,
+      "effect": "gold_sparkle"
+     },
+     {
+      "layer": "title",
+      "start": 0.6,
+      "end": 6,
+      "effect": "pop_in"
+     },
+     {
+      "layer": "name",
+      "start": 1.8,
+      "end": 6,
+      "effect": "type_on"
+     },
+     {
+      "layer": "message",
+      "start": 3.0,
+      "end": 6,
+      "effect": "fade_up"
+     }
+    ],
+    "voice": null,
+    "export": [
+     "mp4",
+     "gif"
+    ],
+    "flags": [
+     "voice_clone"
+    ]
+   }
+  },
+  {
+   "def": "Animation",
+   "note": "4s",
+   "value": {
+    "style": "little_goat",
+    "seconds": 4,
+    "fps": 30,
+    "frames": 120,
+    "particle": "lanterns",
+    "loop": true,
+    "timeline": [
+     {
+      "layer": "background",
+      "start": 0,
+      "end": 4,
+      "effect": "slow_push_in"
+     },
+     {
+      "layer": "particles",
+      "start": 0,
+      "end": 4,
+      "effect": "lanterns"
+     },
+     {
+      "layer": "title",
+      "start": 0.4,
+      "end": 4,
+      "effect": "pop_in"
+     },
+     {
+      "layer": "name",
+      "start": 1.2,
+      "end": 4,
+      "effect": "type_on"
+     },
+     {
+      "layer": "message",
+      "start": 2.0,
+      "end": 4,
+      "effect": "fade_up"
+     }
+    ],
+    "voice": null,
+    "export": [
+     "mp4",
+     "gif"
+    ],
+    "flags": []
+   }
+  },
+  {
+   "def": "Tracker",
+   "note": "hero 18/25",
+   "value": {
+    "total": 25,
+    "sent": 18,
+    "pct": 72,
+    "pending_by_group": {
+     "เพื่อน": [
+      "ต้น",
+      "มิ้นท์",
+      "ปาล์ม",
+      "กอล์ฟ",
+      "ไอซ์",
+      "เบียร์"
+     ],
+     "ญาติผู้ใหญ่": [
+      "ลุงชัย"
+     ]
+    },
+    "reply_needed": [
+     "ต้น",
+     "มิ้นท์",
+     "เบียร์"
+    ],
+    "done": false,
+    "next_reminder": "2027-01-01T08:00+07:00",
+    "badge_th": "ส่งแล้ว 18/25"
+   }
+  },
+  {
+   "def": "Tracker",
+   "note": "done",
+   "value": {
+    "total": 25,
+    "sent": 25,
+    "pct": 100,
+    "pending_by_group": {},
+    "reply_needed": [],
+    "done": true,
+    "next_reminder": null,
+    "badge_th": "ส่งครบทุกคนแล้ว 🎉"
+   }
+  },
+  {
+   "def": "Tracker",
+   "note": "after 8:00",
+   "value": {
+    "total": 25,
+    "sent": 18,
+    "pct": 72,
+    "pending_by_group": {
+     "เพื่อน": [
+      "ต้น",
+      "มิ้นท์",
+      "ปาล์ม",
+      "กอล์ฟ",
+      "ไอซ์",
+      "เบียร์"
+     ],
+     "ญาติผู้ใหญ่": [
+      "ลุงชัย"
+     ]
+    },
+    "reply_needed": [],
+    "done": false,
+    "next_reminder": "2027-01-02T08:00+07:00",
+    "badge_th": "ส่งแล้ว 18/25"
+   }
+  },
+  {
+   "def": "Tracker",
+   "note": "empty",
+   "value": {
+    "total": 0,
+    "sent": 0,
+    "pct": 0,
+    "pending_by_group": {},
+    "reply_needed": [],
+    "done": true,
+    "next_reminder": null,
+    "badge_th": "ส่งครบทุกคนแล้ว 🎉"
+   }
+  },
+  {
+   "def": "ReplyOptions",
+   "note": "formal incoming",
+   "value": {
+    "register": "formal",
+    "replies": [
+     "ขอบพระคุณมากค่ะ ขอให้ปีใหม่นี้มีความสุข สุขภาพแข็งแรง และสมหวังทุกประการเช่นกันนะคะ 🙏",
+     "ขอบคุณสำหรับคำอวยพรค่ะ ขอให้ปี 2570 เป็นปีที่ดีของคุณและครอบครัวค่ะ ✨",
+     "ขอบคุณค่ะ 🙏 สวัสดีปีใหม่ค่ะ"
+    ]
+   }
+  },
+  {
+   "def": "ReplyOptions",
+   "note": "casual",
+   "value": {
+    "register": "casual",
+    "replies": [
+     "ขอบคุณน้าา 🥰 ปีนี้ขอให้เธอปังทุกเรื่องเหมือนกันนะ 🎉",
+     "Happy New Year! ขอให้เที่ยวเยอะ กินอร่อย ไม่ป่วยเลยทั้งปี ✨",
+     "ขอบคุณจ้า 🎆 ปีนี้นัดเจอกันให้ได้นะ!"
+    ]
+   }
+  },
+  {
+   "def": "ReplyOptions",
+   "note": "boss",
+   "value": {
+    "register": "formal",
+    "replies": [
+     "ขอบพระคุณมากค่ะ ขอให้ปีใหม่นี้มีความสุข สุขภาพแข็งแรง และสมหวังทุกประการเช่นกันนะคะ 🙏",
+     "ขอบคุณสำหรับคำอวยพรค่ะ ขอให้ปี 2570 เป็นปีที่ดีของคุณและครอบครัวค่ะ ✨",
+     "ขอบคุณค่ะ 🙏 สวัสดีปีใหม่ค่ะ"
+    ]
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-01",
+   "value": {
+    "date": "2027-01-01",
+    "weekday_th": "ศุกร์",
+    "color_th": "ฟ้า",
+    "hex": "#6EC6FF",
+    "flower_th": "อัญชัน",
+    "flower_en": "butterfly pea",
+    "title_th": "สวัสดีวันศุกร์",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกอัญชัน 🌸",
+    "prompt_en": "close-up of fresh butterfly pea flowers, soft morning light, light blue colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-02",
+   "value": {
+    "date": "2027-01-02",
+    "weekday_th": "เสาร์",
+    "color_th": "ม่วง",
+    "hex": "#9B6BDF",
+    "flower_th": "กล้วยไม้ม่วง",
+    "flower_en": "purple orchid",
+    "title_th": "สวัสดีวันเสาร์",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกกล้วยไม้ม่วง 🌸",
+    "prompt_en": "close-up of fresh purple orchid flowers, soft morning light, purple colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-03",
+   "value": {
+    "date": "2027-01-03",
+    "weekday_th": "อาทิตย์",
+    "color_th": "แดง",
+    "hex": "#E53945",
+    "flower_th": "กุหลาบแดง",
+    "flower_en": "red rose",
+    "title_th": "สวัสดีวันอาทิตย์",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกกุหลาบแดง 🌸",
+    "prompt_en": "close-up of fresh red rose flowers, soft morning light, red colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-04",
+   "value": {
+    "date": "2027-01-04",
+    "weekday_th": "จันทร์",
+    "color_th": "เหลือง",
+    "hex": "#F7C948",
+    "flower_th": "ดาวเรือง",
+    "flower_en": "marigold",
+    "title_th": "สวัสดีวันจันทร์",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกดาวเรือง 🌸",
+    "prompt_en": "close-up of fresh marigold flowers, soft morning light, yellow colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-05",
+   "value": {
+    "date": "2027-01-05",
+    "weekday_th": "อังคาร",
+    "color_th": "ชมพู",
+    "hex": "#F48FB1",
+    "flower_th": "กุหลาบชมพู",
+    "flower_en": "pink rose",
+    "title_th": "สวัสดีวันอังคาร",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกกุหลาบชมพู 🌸",
+    "prompt_en": "close-up of fresh pink rose flowers, soft morning light, pink colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-06",
+   "value": {
+    "date": "2027-01-06",
+    "weekday_th": "พุธ",
+    "color_th": "เขียว",
+    "hex": "#5DBB63",
+    "flower_th": "มะลิกับใบเตย",
+    "flower_en": "jasmine & pandan",
+    "title_th": "สวัสดีวันพุธ",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกมะลิกับใบเตย 🌸",
+    "prompt_en": "close-up of fresh jasmine & pandan flowers, soft morning light, green colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "DailyCard",
+   "note": "2027-01-07",
+   "value": {
+    "date": "2027-01-07",
+    "weekday_th": "พฤหัสบดี",
+    "color_th": "ส้ม",
+    "hex": "#FF9F43",
+    "flower_th": "บานชื่นส้ม",
+    "flower_en": "orange zinnia",
+    "title_th": "สวัสดีวันพฤหัสบดี",
+    "wish_th": "ขอให้วันนี้สดใสเหมือนดอกบานชื่นส้ม 🌸",
+    "prompt_en": "close-up of fresh orange zinnia flowers, soft morning light, orange colour theme, no text",
+    "big_text": true
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "new_year 2027-01-01",
+   "value": {
+    "date": "2027-01-01",
+    "key": "new_year",
+    "name_th": "สวัสดีปีใหม่ 2570",
+    "emoji": "🎆",
+    "days_left": 0,
+    "remind_at": "2026-12-31T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "children 2027-01-09",
+   "value": {
+    "date": "2027-01-09",
+    "key": "children",
+    "name_th": "วันเด็กแห่งชาติ",
+    "emoji": "🧒",
+    "days_left": 8,
+    "remind_at": "2027-01-08T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "teacher 2027-01-16",
+   "value": {
+    "date": "2027-01-16",
+    "key": "teacher",
+    "name_th": "วันครู",
+    "emoji": "🍎",
+    "days_left": 15,
+    "remind_at": "2027-01-15T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "birthday 2027-01-20",
+   "value": {
+    "date": "2027-01-20",
+    "key": "birthday",
+    "name_th": "วันเกิดแม่จันทร์",
+    "emoji": "🎂",
+    "days_left": 19,
+    "remind_at": "2027-01-19T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "chinese_new_year 2027-02-06",
+   "value": {
+    "date": "2027-02-06",
+    "key": "chinese_new_year",
+    "name_th": "ตรุษจีน",
+    "emoji": "🧧",
+    "days_left": 36,
+    "remind_at": "2027-02-05T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "valentine 2027-02-14",
+   "value": {
+    "date": "2027-02-14",
+    "key": "valentine",
+    "name_th": "วันวาเลนไทน์",
+    "emoji": "💘",
+    "days_left": 44,
+    "remind_at": "2027-02-13T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "birthday 2027-03-03",
+   "value": {
+    "date": "2027-03-03",
+    "key": "birthday",
+    "name_th": "วันเกิดจอย",
+    "emoji": "🎂",
+    "days_left": 61,
+    "remind_at": "2027-03-02T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "songkran 2027-04-13",
+   "value": {
+    "date": "2027-04-13",
+    "key": "songkran",
+    "name_th": "สงกรานต์",
+    "emoji": "💦",
+    "days_left": 102,
+    "remind_at": "2027-04-12T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "mother 2027-08-12",
+   "value": {
+    "date": "2027-08-12",
+    "key": "mother",
+    "name_th": "วันแม่",
+    "emoji": "🌼",
+    "days_left": 223,
+    "remind_at": "2027-08-11T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "father 2027-12-05",
+   "value": {
+    "date": "2027-12-05",
+    "key": "father",
+    "name_th": "วันพ่อ",
+    "emoji": "💛",
+    "days_left": 338,
+    "remind_at": "2027-12-04T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "rollover 2027-12-28",
+   "value": {
+    "date": "2027-12-28",
+    "key": "birthday",
+    "name_th": "วันเกิดภูมิ",
+    "emoji": "🎂",
+    "days_left": 1,
+    "remind_at": "2027-12-27T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "rollover 2028-01-01",
+   "value": {
+    "date": "2028-01-01",
+    "key": "new_year",
+    "name_th": "สวัสดีปีใหม่ 2571",
+    "emoji": "🎆",
+    "days_left": 5,
+    "remind_at": "2027-12-31T19:00+07:00"
+   }
+  },
+  {
+   "def": "Occasion",
+   "note": "rollover 2028-01-20",
+   "value": {
+    "date": "2028-01-20",
+    "key": "birthday",
+    "name_th": "วันเกิดแม่จันทร์",
+    "emoji": "🎂",
+    "days_left": 24,
+    "remind_at": "2028-01-19T19:00+07:00"
+   }
+  },
+  {
+   "def": "Birthday",
+   "note": "แม่จันทร์",
+   "value": {
+    "name": "แม่จันทร์",
+    "birthday": "01-20"
+   }
+  },
+  {
+   "def": "Birthday",
+   "note": "จอย",
+   "value": {
+    "name": "จอย",
+    "birthday": "03-03"
+   }
+  },
+  {
+   "def": "Birthday",
+   "note": "ภูมิ",
+   "value": {
+    "name": "ภูมิ",
+    "birthday": "12-28"
+   }
+  },
+  {
+   "def": "GroupCard",
+   "note": "4 photos",
+   "value": {
+    "photos": 4,
+    "grid": [
+     2,
+     2
+    ],
+    "signers": [
+     "มายด์",
+     "ภูมิ",
+     "แม่จันทร์"
+    ],
+    "signature_th": "จาก มายด์ · ภูมิ · แม่จันทร์",
+    "size": "1080x1350"
+   }
+  },
+  {
+   "def": "GroupCard",
+   "note": "family name",
+   "value": {
+    "photos": 1,
+    "grid": [
+     1,
+     1
+    ],
+    "signers": [],
+    "signature_th": "จาก ครอบครัวใจดี",
+    "size": "1080x1350"
+   }
+  },
+  {
+   "def": "GroupCard",
+   "note": "6 photos",
+   "value": {
+    "photos": 6,
+    "grid": [
+     2,
+     3
+    ],
+    "signers": [
+     "ทีมบัญชี"
+    ],
+    "signature_th": "จาก ทีมบัญชี",
+    "size": "1080x1350"
+   }
+  },
+  {
+   "def": "ShareCard",
+   "note": "hero",
+   "value": {
+    "size": "1080x1350",
+    "title_th": "ปีนี้ส่งการ์ดปีใหม่ 18 ใบ 💌",
+    "sub_th": "25 ชื่อ · ไม่ซ้ำสักใบ",
+    "shows_names": false,
+    "watermark": "AI วันละแอป · BlessCard"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "15",
+   "value": {
+    "seconds": 15,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 1.8,
+      "caption_th": "ปีใหม่ต้องส่งการ์ดให้ 25 คน ทำไงดี?"
+     },
+     {
+      "kind": "build",
+      "start": 1.8,
+      "end": 3.3,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "photo",
+      "start": 3.3,
+      "end": 5.1,
+      "caption_th": "อัปรูปครอบครัว 1 รูป"
+     },
+     {
+      "kind": "style",
+      "start": 5.1,
+      "end": 8.1,
+      "caption_th": "เลือกสไตล์ ทอง / ดอกไม้ / พลุ / 3D ✨"
+     },
+     {
+      "kind": "batch",
+      "start": 8.1,
+      "end": 11.1,
+      "caption_th": "ใส่ชื่อ 25 คน ได้ 25 การ์ด คำอวยพรไม่ซ้ำ"
+     },
+     {
+      "kind": "send",
+      "start": 11.1,
+      "end": 13.2,
+      "caption_th": "ส่งไลน์ ติ๊กครบ 25/25 🎉"
+     },
+     {
+      "kind": "cta",
+      "start": 13.2,
+      "end": 15.0,
+      "caption_th": "คอมเมนต์ BLESS รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "20",
+   "value": {
+    "seconds": 20,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.4,
+      "caption_th": "ปีใหม่ต้องส่งการ์ดให้ 25 คน ทำไงดี?"
+     },
+     {
+      "kind": "build",
+      "start": 2.4,
+      "end": 4.4,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "photo",
+      "start": 4.4,
+      "end": 6.8,
+      "caption_th": "อัปรูปครอบครัว 1 รูป"
+     },
+     {
+      "kind": "style",
+      "start": 6.8,
+      "end": 10.8,
+      "caption_th": "เลือกสไตล์ ทอง / ดอกไม้ / พลุ / 3D ✨"
+     },
+     {
+      "kind": "batch",
+      "start": 10.8,
+      "end": 14.8,
+      "caption_th": "ใส่ชื่อ 25 คน ได้ 25 การ์ด คำอวยพรไม่ซ้ำ"
+     },
+     {
+      "kind": "send",
+      "start": 14.8,
+      "end": 17.6,
+      "caption_th": "ส่งไลน์ ติ๊กครบ 25/25 🎉"
+     },
+     {
+      "kind": "cta",
+      "start": 17.6,
+      "end": 20.0,
+      "caption_th": "คอมเมนต์ BLESS รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "24",
+   "value": {
+    "seconds": 24,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 2.88,
+      "caption_th": "ปีใหม่ต้องส่งการ์ดให้ 25 คน ทำไงดี?"
+     },
+     {
+      "kind": "build",
+      "start": 2.88,
+      "end": 5.28,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "photo",
+      "start": 5.28,
+      "end": 8.16,
+      "caption_th": "อัปรูปครอบครัว 1 รูป"
+     },
+     {
+      "kind": "style",
+      "start": 8.16,
+      "end": 12.96,
+      "caption_th": "เลือกสไตล์ ทอง / ดอกไม้ / พลุ / 3D ✨"
+     },
+     {
+      "kind": "batch",
+      "start": 12.96,
+      "end": 17.76,
+      "caption_th": "ใส่ชื่อ 25 คน ได้ 25 การ์ด คำอวยพรไม่ซ้ำ"
+     },
+     {
+      "kind": "send",
+      "start": 17.76,
+      "end": 21.12,
+      "caption_th": "ส่งไลน์ ติ๊กครบ 25/25 🎉"
+     },
+     {
+      "kind": "cta",
+      "start": 21.12,
+      "end": 24.0,
+      "caption_th": "คอมเมนต์ BLESS รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "AI วันละแอป"
+   }
+  },
+  {
+   "def": "ReelPlan",
+   "note": "30",
+   "value": {
+    "seconds": 30,
+    "ratio": "9:16",
+    "bpm": 118,
+    "shots": [
+     {
+      "kind": "hook",
+      "start": 0.0,
+      "end": 3.6,
+      "caption_th": "ปีใหม่ต้องส่งการ์ดให้ 25 คน ทำไงดี?"
+     },
+     {
+      "kind": "build",
+      "start": 3.6,
+      "end": 6.6,
+      "caption_th": "สร้างแอปด้วย AI จากแพ็กนี้"
+     },
+     {
+      "kind": "photo",
+      "start": 6.6,
+      "end": 10.2,
+      "caption_th": "อัปรูปครอบครัว 1 รูป"
+     },
+     {
+      "kind": "style",
+      "start": 10.2,
+      "end": 16.2,
+      "caption_th": "เลือกสไตล์ ทอง / ดอกไม้ / พลุ / 3D ✨"
+     },
+     {
+      "kind": "batch",
+      "start": 16.2,
+      "end": 22.2,
+      "caption_th": "ใส่ชื่อ 25 คน ได้ 25 การ์ด คำอวยพรไม่ซ้ำ"
+     },
+     {
+      "kind": "send",
+      "start": 22.2,
+      "end": 26.4,
+      "caption_th": "ส่งไลน์ ติ๊กครบ 25/25 🎉"
+     },
+     {
+      "kind": "cta",
+      "start": 26.4,
+      "end": 30.0,
+      "caption_th": "คอมเมนต์ BLESS รับแพ็กฟรี"
+     }
+    ],
+    "watermark": "AI วันละแอป"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(0,)",
+   "value": {
+    "plan": "free",
+    "ai_cards_per_day": 10,
+    "used": 0,
+    "left": 10,
+    "blocked": false,
+    "theme_cards_unlimited": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(3,)",
+   "value": {
+    "plan": "free",
+    "ai_cards_per_day": 10,
+    "used": 3,
+    "left": 7,
+    "blocked": false,
+    "theme_cards_unlimited": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(10,)",
+   "value": {
+    "plan": "free",
+    "ai_cards_per_day": 10,
+    "used": 10,
+    "left": 0,
+    "blocked": true,
+    "theme_cards_unlimited": true,
+    "flag": "daily_quota"
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(10, 'plus')",
+   "value": {
+    "plan": "plus",
+    "ai_cards_per_day": 100,
+    "used": 10,
+    "left": 90,
+    "blocked": false,
+    "theme_cards_unlimited": true,
+    "flag": null
+   }
+  },
+  {
+   "def": "Quota",
+   "note": "(100, 'plus')",
+   "value": {
+    "plan": "plus",
+    "ai_cards_per_day": 100,
+    "used": 100,
+    "left": 0,
+    "blocked": true,
+    "theme_cards_unlimited": true,
+    "flag": "daily_quota"
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "none",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [],
+    "messages_th": [
+     "พร้อมส่งการ์ด"
+    ]
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "ai_image",
+   "value": {
+    "allowed": true,
+    "level": "ok",
+    "flags": [
+     "ai_image"
+    ],
+    "messages_th": [
+     "ภาพการ์ดสร้าง/ตกแต่งด้วย AI จากรูปของคุณ"
+    ]
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "ai_image,kid_in_photo",
+   "value": {
+    "allowed": true,
+    "level": "warn",
+    "flags": [
+     "ai_image",
+     "kid_in_photo"
+    ],
+    "messages_th": [
+     "ภาพการ์ดสร้าง/ตกแต่งด้วย AI จากรูปของคุณ",
+     "มีเด็กในรูป ส่งเฉพาะครอบครัว/คนใกล้ชิด และไม่ใส่ชื่อจริงนามสกุลหรือโรงเรียนบนการ์ด"
+    ]
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "others_consent,celebrity_or_royal",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "others_consent",
+     "celebrity_or_royal"
+    ],
+    "messages_th": [
+     "รูปมีคนอื่นด้วย ส่งเฉพาะคนที่ยินดี และอย่าโพสต์สาธารณะถ้าเขาไม่สะดวก",
+     "ไม่ทำการ์ดจากรูปคนดัง นักการเมือง หรือภาพ/สัญลักษณ์ที่เกี่ยวกับสถาบัน ใช้รูปของคุณเองหรือธีมไม่มีรูปแทน"
+    ]
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "chain_letter",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "chain_letter"
+    ],
+    "messages_th": [
+     "ไม่ทำข้อความลูกโซ่แบบ 'ส่งต่อแล้วจะโชคดี' ตัดส่วนนั้นออกแล้ว"
+    ]
+   }
+  },
+  {
+   "def": "PrivacyCheck",
+   "note": "daily_quota",
+   "value": {
+    "allowed": false,
+    "level": "stop",
+    "flags": [
+     "daily_quota"
+    ],
+    "messages_th": [
+     "วันนี้ใช้ภาพ AI ครบโควตาแล้ว พรุ่งนี้มาใหม่ หรือใช้ธีมไม่มีรูปได้ไม่จำกัด"
+    ]
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "None",
+   "value": {
+    "flag": null,
+    "level": "ok",
+    "message_th": "พร้อมส่งการ์ด",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "ai_image",
+   "value": {
+    "flag": "ai_image",
+    "level": "ok",
+    "message_th": "ภาพการ์ดสร้าง/ตกแต่งด้วย AI จากรูปของคุณ",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "others_consent",
+   "value": {
+    "flag": "others_consent",
+    "level": "warn",
+    "message_th": "รูปมีคนอื่นด้วย ส่งเฉพาะคนที่ยินดี และอย่าโพสต์สาธารณะถ้าเขาไม่สะดวก",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "kid_in_photo",
+   "value": {
+    "flag": "kid_in_photo",
+    "level": "warn",
+    "message_th": "มีเด็กในรูป ส่งเฉพาะครอบครัว/คนใกล้ชิด และไม่ใส่ชื่อจริงนามสกุลหรือโรงเรียนบนการ์ด",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "celebrity_or_royal",
+   "value": {
+    "flag": "celebrity_or_royal",
+    "level": "stop",
+    "message_th": "ไม่ทำการ์ดจากรูปคนดัง นักการเมือง หรือภาพ/สัญลักษณ์ที่เกี่ยวกับสถาบัน ใช้รูปของคุณเองหรือธีมไม่มีรูปแทน",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "logo_in_photo",
+   "value": {
+    "flag": "logo_in_photo",
+    "level": "warn",
+    "message_th": "มีโลโก้/แบรนด์ในรูป แนะนำครอปออกก่อนทำการ์ดแจก",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "slang_to_elder",
+   "value": {
+    "flag": "slang_to_elder",
+    "level": "warn",
+    "message_th": "คำนี้อาจไม่เหมาะกับผู้ใหญ่ เราปรับเป็นคำสุภาพให้แล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "chain_letter",
+   "value": {
+    "flag": "chain_letter",
+    "level": "stop",
+    "message_th": "ไม่ทำข้อความลูกโซ่แบบ 'ส่งต่อแล้วจะโชคดี' ตัดส่วนนั้นออกแล้ว",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "guarantee_claim",
+   "value": {
+    "flag": "guarantee_claim",
+    "level": "warn",
+    "message_th": "คำอวยพรเป็นคำอวยพร ไม่รับประกันโชค หวย หรือผลสุขภาพ เราปรับคำให้แล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "too_long",
+   "value": {
+    "flag": "too_long",
+    "level": "warn",
+    "message_th": "คำอวยพรยาวเกินการ์ด ตัดให้พอดีแล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "name_too_long",
+   "value": {
+    "flag": "name_too_long",
+    "level": "warn",
+    "message_th": "ชื่อยาวมาก ย่อขนาดตัวอักษรให้พอดีการ์ดแล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "batch_full",
+   "value": {
+    "flag": "batch_full",
+    "level": "stop",
+    "message_th": "ทำการ์ดใส่ชื่อได้ครั้งละไม่เกิน 50 คน",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "duplicate_name",
+   "value": {
+    "flag": "duplicate_name",
+    "level": "warn",
+    "message_th": "มีชื่อซ้ำ รวมเหลือใบเดียวแล้ว",
+    "block": false
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "voice_clone",
+   "value": {
+    "flag": "voice_clone",
+    "level": "stop",
+    "message_th": "ใช้ได้แค่เสียงที่อัดเองหรือเสียงอ่านมาตรฐาน ไม่เลียนเสียงคนอื่น",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "daily_quota",
+   "value": {
+    "flag": "daily_quota",
+    "level": "stop",
+    "message_th": "วันนี้ใช้ภาพ AI ครบโควตาแล้ว พรุ่งนี้มาใหม่ หรือใช้ธีมไม่มีรูปได้ไม่จำกัด",
+    "block": true
+   }
+  },
+  {
+   "def": "SafetyGuard",
+   "note": "no_photo",
+   "value": {
+    "flag": "no_photo",
+    "level": "ok",
+    "message_th": "ไม่มีรูปก็ได้ ใช้ภาพธีมสวย ๆ แทน",
+    "block": false
+   }
+  }
+ ]
+}

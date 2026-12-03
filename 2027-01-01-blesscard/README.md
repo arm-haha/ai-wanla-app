@@ -1,0 +1,23 @@
+# BlessCard — รูปเดียว ได้การ์ดสวัสดีปีใหม่ ใส่ชื่อทุกคน (AI วันละแอป · 2027-01-01)
+
+เช้าวันปีใหม่ ต้องส่งคำอวยพรให้พ่อแม่ ญาติผู้ใหญ่ หัวหน้า ลูกค้า เพื่อน แฟน รวม ๆ 20–50 คน แต่รูป "สวัสดีปีใหม่" ในไลน์ก็ซ้ำกันหมด อัป **รูปครอบครัว/เซลฟี่ 1 รูป** (หรือไม่ใส่รูปก็ได้) → ⭐ AI (A2) แต่งรูปเป็น **การ์ดปีใหม่ 8 สไตล์** (ทองมงคล ดอกไม้ไทยพาสเทล พลุกลางคืน การ์ตูน 3D สีน้ำ ป๊อปอาร์ต แพะน้อยปีมะแม มินิมอลขาวทอง) หน้าเดิม ผิวเดิม หุ่นเดิม → แอป **พิมพ์ตัวหนังสือไทยเองด้วยฟอนต์จริง** (โมเดลภาพเขียนไทยเพี้ยน) → AI (A1) เขียน **คำอวยพรตามคนรับ 10 แบบ × 4 โทน** (ซึ้ง / ขำ / ทางการ / สั้น) จากรายละเอียดที่คุณพิมพ์เอง เช่น "แม่ชอบรำวง เข่าไม่ค่อยดี" → โค้ดเติม **ค่ะ/ครับ** ให้ผู้ใหญ่ ตัดคำแสลงออก ตัด **ข้อความลูกโซ่ "ส่งต่อ 9 คน"** และคำรับประกัน "ถูกหวยแน่นอน" → **ใส่ชื่อทีละคนได้ 50 ชื่อในคลิกเดียว** (ปรับขนาดชื่อยาวให้พอดี คำอวยพรไม่ซ้ำ ไฟล์ zip พร้อมส่ง) → **การ์ดขยับได้ 6 วิ** (พลุ กลีบดอกไม้ ประกายทอง) + เสียงอวยพรที่อัดเอง → **เช็กลิสต์ส่งครบยัง** "ส่งแล้ว 18/25 · ต้องตอบกลับ ต้น มิ้นท์ เบียร์" → **ตอบกลับคำอวยพร 3 แบบ** ตามโทนของคนส่ง → หลังปีใหม่ยังเปิดทุกเช้า: **การ์ดสวัสดีวันนี้ตามสีประจำวัน** (ศุกร์สีฟ้า + ดอกอัญชัน) ตัวหนังสือใหญ่ถูกใจผู้ใหญ่ → **ปฏิทินวันสำคัญ** (วันเด็ก วันครู วันเกิดแม่ ตรุษจีน วาเลนไทน์ สงกรานต์ วันแม่ วันพ่อ) เตือนล่วงหน้า 1 วัน → **การ์ดในนามครอบครัว/ทีม** รวม 1–6 รูป + ลายเซ็นทุกคน
+
+**EN:** On New Year's morning you owe greetings to parents, elders, your boss, customers, friends and your partner — 20–50 people — and every "Happy New Year" image in the family chat looks the same. Upload **one family photo or selfie** (or none) → ⭐ AI (A2) restyles it into **greeting-card art in 8 styles** (lucky gold, Thai pastel flowers, night fireworks, 3D cartoon, watercolour, pop art, little goat, minimal white-gold) keeping the same faces, skin tone and bodies → the app **draws the Thai text itself with real fonts** (image models garble Thai) → AI (A1) writes **blessings for 10 recipient types × 4 tones** (heartfelt / funny / formal / short) using only details you typed → code adds polite endings for elders, strips slang, **cuts chain-letter "forward to 9 people" text** and "guaranteed lottery win" claims → **one card per name, up to 50 names in one tap** (long names auto-fit, messages vary, zip ready to send) → a **6-second animated card** (fireworks, petals, gold sparkle) + your own recorded voice → a **"did I send to everyone?" tracker** ("sent 18/25 · reply to Ton, Mint, Beer") → **3 reply suggestions** that match the sender's tone → after New Year, a reason to open it every morning: **weekday-colour good-morning cards** (Friday light blue + butterfly pea) in big elder-friendly text → an **occasions calendar** (Children's Day, Teachers' Day, Mom's birthday, Chinese New Year, Valentine's, Songkran, Mother's / Father's Day) with reminders the evening before → **group cards "from all of us"** with 1–6 photos and everyone's signatures.
+
+## ในแพ็ก / Pack contents
+- `prd.md` — ปัญหา, must-have / nice-to-have (10 ฟีเจอร์), หน้าจอ, demo fixture, design tokens, Reel shot list, build plan, risks / traps, guardrails, metrics
+- `prompts.md` — work-order prompts P0–P12 + AI prompts A0–A4
+- `schemas.json` — JSON Schema 2020-12 (23 defs)
+- `examples.json` — 141 ตัวอย่าง (ข้อมูลสมมติ) validate ผ่านหมด
+- `reference/` — `blesscard.py` logic deterministic (8 สไตล์ / 10 ประเภทคนรับ / 4 โทน / 8 หมวดคำอวยพร / 7 สีประจำวัน / 10 วันสำคัญ, นับความกว้างตัวอักษรไทย (สระบน-ล่าง วรรณยุกต์ไม่กินที่), คำนำหน้าชื่อ, ปรับขนาดชื่อ, ค่ะ/ครับ ก่อนอีโมจิ, ตัดคำแสลงเฉพาะคำเดี่ยว, ตัดข้อความลูกโซ่, แก้คำรับประกันโชค, คำอวยพรสำรองตอนออฟไลน์, ตรวจรูป (คนอื่น/เด็ก/คนดัง/สถาบัน/โลโก้), prompt การ์ด + ข้อความ overlay, การ์ด 50 ชื่อ, การ์ดขยับ 6 วิ, เช็กลิสต์ส่ง, ตอบกลับ, การ์ดสวัสดีรายวัน, ปฏิทินวันสำคัญ, การ์ดกลุ่ม, การ์ดแชร์, Reel, quota, guard), `fixtures.py` (มายด์ 29 ปี ขอนแก่น + 25 รายชื่อ — ข้อมูลสมมติ), `tests.py` (36 tests), `build.py`
+- `social/` — `make_cover.py`, ปก 1080×1350 / 1080×1080, `fb_post.md`, `caption_fb.txt`
+
+## รัน / Run
+```
+cd reference && python3 tests.py && python3 build.py   # ต้องมี jsonschema
+```
+
+## หมายเหตุ / Notes
+- AI ทำแค่ 3 อย่าง: อ่านรูปเป็น JSON (A0), เขียนคำอวยพร (A1) และแต่งภาพการ์ดแบบไม่มีตัวหนังสือ (A2) ส่วนตัวหนังสือบนการ์ด ความสุภาพ การตัดข้อความลูกโซ่ การ์ด 50 ชื่อ เช็กลิสต์ ปฏิทิน และการ์ดรายวัน เป็นโค้ด deterministic ทดสอบได้
+- ไม่ทำการ์ดจากรูปคนดัง นักการเมือง หรือภาพ/สัญลักษณ์ที่เกี่ยวกับสถาบัน; รูปที่มีคนอื่น/เด็กจะเตือนก่อนส่ง; เสียงใช้ได้แค่เสียงที่อัดเอง ไม่เลียนเสียงใคร; ทุกการ์ดติดป้าย "ตกแต่งภาพด้วย AI"
+- คำอวยพรเป็นคำอวยพร ไม่ใช่คำทำนายหรือการรับประกันโชค/สุขภาพ; วันสำคัญทางจันทรคติ (เช่น ตรุษจีน) ต้องตรวจกับปฏิทินทางการทุกปี
